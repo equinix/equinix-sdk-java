@@ -76,6 +76,19 @@ Step 3 creates a new file `config/services/<service>.mk`.
 
 If initial generation fails, you may need to add custom templates (in `templates/services/<service>/`) or output patches (`patches/services/<service>/*.patch`) for your service.  Create these directories when you need them.  Do not patch the spec for a new service.  Ask the API owner to fix the published spec.
 
+## Umbrella poms:
+
+The root `pom.xml` lists every service module. `equinix-sdk-java/pom.xml` lists every service dependency.
+The text between the `BEGIN GENERATED` and `END GENERATED` comments in these files comes from the
+directories under `services/`. The script `script/generate_poms.sh` writes it.
+
+* The release job runs the script through `make generate-all`.
+* The PR test workflow runs the script before `mvn clean install`.
+* To build a new service from the root pom on your computer, run `make generate-poms`.
+
+Do not commit changes to these generated blocks in a service PR.
+If you do, PRs for other services conflict with yours.
+
 ## Running sample:
 
 Build generated client (The Makefile command `make generate` includes these commands as well):
