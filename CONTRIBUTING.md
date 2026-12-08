@@ -15,5 +15,5 @@ through patches. The patching process is detailed below.
    cd ..
    ```
 3. ``patchfilename`` should be in format: ``<patch_index>-<short_patch_decription_or_identifier>.patch``
-4. Run ``make -f Makefile.fabricv4 generate`` to reapply the changes to oas spec.
+4. Run ``make service=fabricv4 patch generate`` to reapply the changes to oas spec.
 5. Before pushing changes, commit ``spec/services/fabricv4/oas3.patched/swagger.yaml`` along with the patch file.
