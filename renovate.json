@@ -2,14 +2,23 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
     "config:recommended",
-    "helpers:pinGitHubActionDigests"
+    "helpers:pinGitHubActionDigestsToSemver"
   ],
+  "minimumReleaseAge": "3 days",
   "packageRules": [
     {
-      "enabled": false,
+      "description": "Disable all updates. Security updates re-enable themselves through vulnerabilityAlerts.",
       "matchPackageNames": [
         "*"
-      ]
+      ],
+      "enabled": false
+    },
+    {
+      "description": "GitHub Actions cannot be limited to security updates. Enable all updates for them.",
+      "matchManagers": [
+        "github-actions"
+      ],
+      "enabled": true
     }
   ],
   "vulnerabilityAlerts": {
