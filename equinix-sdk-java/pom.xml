@@ -21,6 +21,11 @@
         </dependency>
         <dependency>
             <groupId>com.equinix.sdk</groupId>
+            <artifactId>billingv2</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>com.equinix.sdk</groupId>
             <artifactId>fabricv4</artifactId>
             <version>${project.version}</version>
         </dependency>
