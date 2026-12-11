@@ -24,6 +24,7 @@
         <module>services/getprojectsv2</module>
         <module>services/internetaccessv1</module>
         <module>services/internetaccessv2</module>
+        <module>services/networkedgev1</module>
         <module>services/quotesv2</module>
         <module>services/shipmentsv2</module>
         <module>services/smartviewv2</module>
