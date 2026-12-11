@@ -127,7 +127,8 @@ jobs:
           API_NAME: ${{ matrix.api.name }}
         run: |
           make service="${API_NAME}" generate
-          git add "services/${API_NAME}"
+          # The generate target also updates the umbrella poms, so add them to the commit.
+          git add "services/${API_NAME}" pom.xml equinix-sdk-java/pom.xml
           git diff --cached --quiet || git commit -m "sync: generate ${API_NAME} client"
       # The Makefile generate target does not compile the client, so this step does.
       # A failed build does not stop the job. It makes the PR a draft.

@@ -56,7 +56,7 @@ The SDK follows the [Equinix API catalog](https://docs.equinix.com/.well-known/a
 
 Each make target runs in its own workflow step.  The job then builds the generated client with Maven.  A PR is a draft if the spec patch (for older APIs), the code generation or the Maven build fails, and the PR comment names the step that failed.  If the scaffolding or the spec fetch fails, the job fails and no PR opens.  If an API already has an open PR from a previous run, the job refreshes that PR with the current catalog spec.  The job changes the PR branch only when the generated result differs.  The job skips the API when a person added commits to the PR branch, so that it does not overwrite manual fixes.  The draft status of an existing PR does not change.  A person must change it.  It never removes an API that is in the SDK but not in the catalog.  It only reports that API in the run log.
 
-The job does not add a new service to the Maven modules in `pom.xml` or to the dependencies in `equinix-sdk-java/pom.xml`.  Add them in the onboarding PR.
+The `generate` target adds a new service to the Maven modules in `pom.xml` and to the dependencies in `equinix-sdk-java/pom.xml`.  The job commits both files with the generated code.
 
 Run `script/plan_catalog_sync.sh` locally to preview the work.
 
@@ -70,11 +70,22 @@ To add support for a new Equinix service to this SDK, you first need to publish 
     - The OpenAPI spec must be served on a URL that is publicly available and does not require authentication
 3. Run `make onboard-service service=<service> spec_url=<url>`, where `<service>` is the name from (1) and `<url>` is the URL from (2)
 4. Run `make service=<service> all` to download the spec and generate the initial client
-5. Add the service to the `modules` in `pom.xml` and to the dependencies in `equinix-sdk-java/pom.xml`
+5. Check that step 4 added the service to the `modules` in `pom.xml` and to the dependencies in `equinix-sdk-java/pom.xml`, and commit both files
 
 Step 3 creates a new file `config/services/<service>.mk`.
 
 If initial generation fails, you may need to add custom templates (in `templates/services/<service>/`) or output patches (`patches/services/<service>/*.patch`) for your service.  Create these directories when you need them.  Do not patch the spec for a new service.  Ask the API owner to fix the published spec.
+
+## Umbrella poms:
+
+The root `pom.xml` lists every service module. `equinix-sdk-java/pom.xml` lists every service dependency.
+The text between the `BEGIN GENERATED` and `END GENERATED` comments in these files comes from the
+directories under `services/`. The script `script/generate_poms.sh` writes it.
+
+* The `generate` make target runs the script. `make service=<service> generate` adds the service to both poms.
+* `make generate-poms` runs the script without generating code.
+* Do not edit the generated blocks by hand.
+* Commit the changes to both poms with the generated code.
 
 ## Running sample:
 
