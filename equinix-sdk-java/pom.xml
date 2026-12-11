@@ -24,6 +24,11 @@
             <artifactId>fabricv4</artifactId>
             <version>${project.version}</version>
         </dependency>
+        <dependency>
+            <groupId>com.equinix.sdk</groupId>
+            <artifactId>internetaccessv1</artifactId>
+            <version>${project.version}</version>
+        </dependency>
         <!-- END GENERATED: dependencies -->
     </dependencies>
 </project>
