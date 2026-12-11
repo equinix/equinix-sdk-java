@@ -1,6 +1,7 @@
 **/api/openapi.yaml
 **/git_push.sh
 **/.gitignore
+**/.github/
 **/.travis.yml
 **/.openapi-generator-ignore
 **/test/
