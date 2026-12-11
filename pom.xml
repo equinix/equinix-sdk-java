@@ -27,6 +27,7 @@
         <module>services/networkedgev1</module>
         <module>services/quotesv2</module>
         <module>services/shipmentsv2</module>
+        <module>services/smarthandsv1</module>
         <module>services/smartviewv2</module>
         <module>services/supportv2</module>
         <module>services/workvisitv1</module>
