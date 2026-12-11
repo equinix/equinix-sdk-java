@@ -99,7 +99,7 @@ jobs:
       # Each target has its own step and its own commit, so that the PR comment
       # says what failed and the PR history shows what each step changed.
       # A failed patch or generate step does not stop the job. A draft PR is opened for
-      # someone to fix up (for example by adding custom templates or output patches).
+      # someone to fix up (for example by adding output patches or changing the shared templates).
       - name: Fetch latest spec
         id: fetch
         env:
@@ -175,14 +175,14 @@ jobs:
         with:
           number: ${{ steps.cpr.outputs.pull-request-number }}
           header: sync-generate-failed
-          message: Failed to generate code from the latest spec.  Someone with write access must fix this PR manually (see DEVELOPMENT.md for custom templates and output patches) and then convert it from Draft status to Ready for Review.
+          message: Failed to generate code from the latest spec.  Someone with write access must fix this PR manually (see DEVELOPMENT.md for shared templates and output patches) and then convert it from Draft status to Ready for Review.
       - name: Comment for failed build
         if: ${{ always() && steps.build.outcome == 'failure' && steps.cpr.outputs.pull-request-number != '' }}
         uses: marocchino/sticky-pull-request-comment@5770ad5eb8f42dd2c4f34da00c94c5381e49af88 # v3.0.5
         with:
           number: ${{ steps.cpr.outputs.pull-request-number }}
           header: sync-build-failed
-          message: Failed to build the generated client with Maven.  Someone with write access must fix this PR manually (see DEVELOPMENT.md for custom templates and output patches) and then convert it from Draft status to Ready for Review.
+          message: Failed to build the generated client with Maven.  Someone with write access must fix this PR manually (see DEVELOPMENT.md for shared templates and output patches) and then convert it from Draft status to Ready for Review.
       # A comment is stale when its problem is gone. The blocked comment is stale because this
       # run updated the PR, which happens only when the PR has no manual commits.
       # The cpr step has no PR number when it changed nothing, so look the PR up by branch.

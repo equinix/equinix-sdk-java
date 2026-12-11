@@ -44,7 +44,8 @@ To do all of these steps, run `make service=fabricv4 all`.
 - `spec/services/<service>/oas3.patched` a directory of the latest patched OpenAPI spec for a single service (only for services onboarded before spec patching was removed)
 - `spec/services/<service>/patches/*.patch` patch files to apply against the fetched OpenAPI spec for a single service (only for services onboarded before spec patching was removed)
 - `patches/services/<service>/*.patch` patch files to apply against the generated code of a single service
-- `templates/services/<service>` custom openapi-generator templates for a single service
+- `templates` openapi-generator templates that every service uses, except fabricv4
+- `templates/services/fabricv4` service-specific openapi-generator templates. Only fabricv4 has them. Do not add service-specific templates for other services.
 - `services/<service>` generated Java client for a single service
 
 ## Automatic sync with the API catalog
@@ -74,7 +75,7 @@ To add support for a new Equinix service to this SDK, you first need to publish 
 
 Step 3 creates a new file `config/services/<service>.mk`.
 
-If initial generation fails, you may need to add custom templates (in `templates/services/<service>/`) or output patches (`patches/services/<service>/*.patch`) for your service.  Create these directories when you need them.  Do not patch the spec for a new service.  Ask the API owner to fix the published spec.
+If initial generation fails, you may need to change the shared templates (in `templates/`) or add output patches (`patches/services/<service>/*.patch`) for your service.  Create the patch directory when you need it.  A change to a shared template changes the generated code of every service, so regenerate all services (`make generate-all`) in the same PR.  Do not patch the spec for a new service.  Ask the API owner to fix the published spec.
 
 ## Umbrella poms:
 
