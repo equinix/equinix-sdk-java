@@ -1,0 +1,25 @@
+
+
+# METROCONNECT0012XXXX
+
+
+## Properties
+
+| Name | Type | Description | Notes |
+|------------ | ------------- | ------------- | -------------|
+|**callFromCage** | **Boolean** | Requirement for the IBX technician to call the technical contact from the cage. If true, IBX technician will call the technical contact from the cage. |  [optional] |
+|**availability** | [**AvailabilityEnum**](#AvailabilityEnum) | Availability type if call from cage is set as true. |  [optional] |
+|**timezone** | **TIMEZONELIST** |  |  [optional] |
+|**submarineEngineerRequired** | **Boolean** | Requirement for submarine cable station engineering support. |  [optional] |
+
+
+
+## Enum: AvailabilityEnum
+
+| Name | Value |
+|---- | -----|
+| WORK_HOURS | &quot;WORK_HOURS&quot; |
+| ANYTIME | &quot;ANYTIME&quot; |
+
+
+

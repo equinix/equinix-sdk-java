@@ -126,6 +126,11 @@
         </dependency>
         <dependency>
             <groupId>com.equinix.sdk</groupId>
+            <artifactId>ticketsv2</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>com.equinix.sdk</groupId>
             <artifactId>troubleticketv1</artifactId>
             <version>${project.version}</version>
         </dependency>
