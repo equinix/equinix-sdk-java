@@ -27,6 +27,7 @@
         <module>services/internetaccessv2</module>
         <module>services/lookupv2</module>
         <module>services/networkedgev1</module>
+        <module>services/orderhistoryv1</module>
         <module>services/ordersv2</module>
         <module>services/quotesv2</module>
         <module>services/securecabinetv1</module>
