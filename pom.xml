@@ -40,6 +40,7 @@
         <module>services/supportv2</module>
         <module>services/ticketsv2</module>
         <module>services/troubleticketv1</module>
+        <module>services/unifiednotificationv2</module>
         <module>services/workvisitsv2</module>
         <module>services/workvisitv1</module>
         <!-- END GENERATED: modules -->
