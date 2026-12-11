@@ -96,6 +96,11 @@
         </dependency>
         <dependency>
             <groupId>com.equinix.sdk</groupId>
+            <artifactId>stsv1</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>com.equinix.sdk</groupId>
             <artifactId>supportv2</artifactId>
             <version>${project.version}</version>
         </dependency>
