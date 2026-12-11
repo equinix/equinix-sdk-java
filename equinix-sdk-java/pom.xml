@@ -81,6 +81,11 @@
         </dependency>
         <dependency>
             <groupId>com.equinix.sdk</groupId>
+            <artifactId>securecabinetv1</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>com.equinix.sdk</groupId>
             <artifactId>shipmentsv2</artifactId>
             <version>${project.version}</version>
         </dependency>
