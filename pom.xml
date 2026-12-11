@@ -21,6 +21,7 @@
         <module>services/internetaccessv1</module>
         <module>services/quotesv2</module>
         <module>services/smartviewv2</module>
+        <module>services/supportv2</module>
         <!-- END GENERATED: modules -->
         <module>equinix-sdk-java</module>
     </modules>
