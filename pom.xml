@@ -17,6 +17,7 @@
         <module>services/accesstokenv1</module>
         <module>services/fabricv4</module>
         <module>services/internetaccessv1</module>
+        <module>services/smartviewv2</module>
         <!-- END GENERATED: modules -->
         <module>equinix-sdk-java</module>
     </modules>
