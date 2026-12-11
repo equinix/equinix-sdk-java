@@ -15,6 +15,7 @@
     <modules>
         <!-- BEGIN GENERATED: modules -->
         <module>services/fabricv4</module>
+        <module>services/internetaccessv1</module>
         <!-- END GENERATED: modules -->
         <module>equinix-sdk-java</module>
     </modules>
