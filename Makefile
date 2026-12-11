@@ -112,7 +112,7 @@ onboard-service:
 
 all: pull fetch patch generate stage
 
-generate: clean codegen patch-post fmt test
+generate: clean codegen patch-post fmt test generate-poms
 
 pull:
 	${CRI} pull ${OPENAPI_IMAGE}
@@ -177,11 +177,11 @@ generate-all: update-manual-versions
 	for s in $(SERVICES); do \
 		$(MAKE) --no-print-directory service=$$s generate || exit 1; \
 	done
-	$(MAKE) generate-poms
 
 # Regenerate the service lists in the umbrella poms (pom.xml and
 # equinix-sdk-java/pom.xml) from the directories under services/.
-# Service PRs do not commit these changes. The release job does.
+# The generate target runs this task, so "make service=<name> generate"
+# adds a new service to both poms. Commit the changes to both poms.
 generate-poms:
 	script/generate_poms.sh
 

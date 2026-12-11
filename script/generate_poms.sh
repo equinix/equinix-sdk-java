@@ -7,8 +7,9 @@
 #   - pom.xml                   (the <module> entries)
 #   - equinix-sdk-java/pom.xml  (the <dependency> entries)
 #
-# Service PRs must not edit those blocks. The release job runs this script
-# through "make generate-all". Run "make generate-poms" to update them locally.
+# Do not edit those blocks by hand. The "generate" make target runs this
+# script, so generating a service updates both poms. Commit the changes.
+# Run "make generate-poms" to update them without generating code.
 
 set -eu
 
