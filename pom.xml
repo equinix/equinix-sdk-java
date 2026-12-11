@@ -15,6 +15,7 @@
     <modules>
         <!-- BEGIN GENERATED: modules -->
         <module>services/accesstokenv1</module>
+        <module>services/assetsv1</module>
         <module>services/billingv2</module>
         <module>services/fabricv4</module>
         <module>services/getprojectsv2</module>
