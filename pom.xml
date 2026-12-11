@@ -32,6 +32,7 @@
         <module>services/smarthandsv1</module>
         <module>services/smartviewv2</module>
         <module>services/stsv1</module>
+        <module>services/supportplansv2</module>
         <module>services/supportv2</module>
         <module>services/workvisitsv2</module>
         <module>services/workvisitv1</module>
