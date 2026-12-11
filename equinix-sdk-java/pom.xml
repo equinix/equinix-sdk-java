@@ -86,6 +86,11 @@
         </dependency>
         <dependency>
             <groupId>com.equinix.sdk</groupId>
+            <artifactId>workvisitsv2</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>com.equinix.sdk</groupId>
             <artifactId>workvisitv1</artifactId>
             <version>${project.version}</version>
         </dependency>
