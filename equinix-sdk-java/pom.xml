@@ -44,6 +44,11 @@
             <artifactId>smartviewv2</artifactId>
             <version>${project.version}</version>
         </dependency>
+        <dependency>
+            <groupId>com.equinix.sdk</groupId>
+            <artifactId>supportv2</artifactId>
+            <version>${project.version}</version>
+        </dependency>
         <!-- END GENERATED: dependencies -->
     </dependencies>
 </project>
