@@ -37,6 +37,7 @@
         <module>services/stsv1</module>
         <module>services/supportplansv2</module>
         <module>services/supportv2</module>
+        <module>services/ticketsv2</module>
         <module>services/troubleticketv1</module>
         <module>services/workvisitsv2</module>
         <module>services/workvisitv1</module>
