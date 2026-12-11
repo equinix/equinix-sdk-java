@@ -31,6 +31,7 @@
         <module>services/ordersv2</module>
         <module>services/quotesv2</module>
         <module>services/securecabinetv1</module>
+        <module>services/shipmentsv1</module>
         <module>services/shipmentsv2</module>
         <module>services/smarthandsv1</module>
         <module>services/smartviewv2</module>
