@@ -2,7 +2,7 @@ lazy val root = (project in file(".")).
   settings(
     organization := "com.equinix.sdk",
     name := "shipmentsv2",
-    version := "0.13.0",
+    version := "0.14.0",
     scalaVersion := "2.11.12",
     scalacOptions ++= Seq("-feature"),
     compile / javacOptions ++= Seq("-Xlint:deprecation"),

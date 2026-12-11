@@ -5,7 +5,7 @@
     <artifactId>supportv2</artifactId>
     <packaging>jar</packaging>
     <name>supportv2</name>
-    <version>0.13.0</version>
+    <version>0.14.0</version>
     <url>https://github.com/equinix/equinix-sdk-java</url>
     <description>Equinix Java SDK</description>
     <scm>

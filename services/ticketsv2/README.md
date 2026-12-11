@@ -41,7 +41,7 @@ Add this dependency to your project's POM:
 <dependency>
   <groupId>com.equinix.sdk</groupId>
   <artifactId>ticketsv2</artifactId>
-  <version>0.13.0</version>
+  <version>0.14.0</version>
   <scope>compile</scope>
 </dependency>
 ```
@@ -57,7 +57,7 @@ Add this dependency to your project's build file:
   }
 
   dependencies {
-     implementation "com.equinix.sdk:ticketsv2:0.13.0"
+     implementation "com.equinix.sdk:ticketsv2:0.14.0"
   }
 ```
 
@@ -71,7 +71,7 @@ mvn clean package
 
 Then manually install the following JARs:
 
-* `target/ticketsv2-0.13.0.jar`
+* `target/ticketsv2-0.14.0.jar`
 * `target/lib/*.jar`
 
 ## Getting Started
