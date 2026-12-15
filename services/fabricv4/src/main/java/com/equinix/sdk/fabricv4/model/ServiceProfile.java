@@ -65,10 +65,35 @@ import java.util.Locale;
 import com.equinix.sdk.fabricv4.JSON;
 
 /**
- * ServiceProfile
+ * Service Profile is a software definition for a named provider service and it&#39;s network connectivity requirements. This includes the basic marketing information and one or more sets of access points (a set per each access point type) fulfilling the provider service. 
  */
 
 public class ServiceProfile {
+  public static final String SERIALIZED_NAME_STATE = "state";
+  @SerializedName(SERIALIZED_NAME_STATE)
+  @javax.annotation.Nullable
+  private ServiceProfileStateEnum state;
+
+  public static final String SERIALIZED_NAME_ACCOUNT = "account";
+  @SerializedName(SERIALIZED_NAME_ACCOUNT)
+  @javax.annotation.Nullable
+  private SimplifiedAccount account;
+
+  public static final String SERIALIZED_NAME_PROJECT = "project";
+  @SerializedName(SERIALIZED_NAME_PROJECT)
+  @javax.annotation.Nullable
+  private Project project;
+
+  public static final String SERIALIZED_NAME_CHANGE = "change";
+  @SerializedName(SERIALIZED_NAME_CHANGE)
+  @javax.annotation.Nullable
+  private ServiceProfileChange change;
+
+  public static final String SERIALIZED_NAME_CHANGE_LOG = "changeLog";
+  @SerializedName(SERIALIZED_NAME_CHANGE_LOG)
+  @javax.annotation.Nullable
+  private Changelog changeLog;
+
   public static final String SERIALIZED_NAME_HREF = "href";
   @SerializedName(SERIALIZED_NAME_HREF)
   @javax.annotation.Nullable
@@ -164,31 +189,6 @@ public class ServiceProfile {
   @javax.annotation.Nullable
   private ServiceProfileLastMileConfig lastMileConfig;
 
-  public static final String SERIALIZED_NAME_STATE = "state";
-  @SerializedName(SERIALIZED_NAME_STATE)
-  @javax.annotation.Nullable
-  private ServiceProfileStateEnum state;
-
-  public static final String SERIALIZED_NAME_ACCOUNT = "account";
-  @SerializedName(SERIALIZED_NAME_ACCOUNT)
-  @javax.annotation.Nullable
-  private SimplifiedAccount account;
-
-  public static final String SERIALIZED_NAME_PROJECT = "project";
-  @SerializedName(SERIALIZED_NAME_PROJECT)
-  @javax.annotation.Nullable
-  private Project project;
-
-  public static final String SERIALIZED_NAME_CHANGE = "change";
-  @SerializedName(SERIALIZED_NAME_CHANGE)
-  @javax.annotation.Nullable
-  private ServiceProfileChange change;
-
-  public static final String SERIALIZED_NAME_CHANGE_LOG = "changeLog";
-  @SerializedName(SERIALIZED_NAME_CHANGE_LOG)
-  @javax.annotation.Nullable
-  private Changelog changeLog;
-
   public ServiceProfile() {
   }
 
@@ -200,6 +200,101 @@ public class ServiceProfile {
     this.href = href;
     this.selfProfile = selfProfile;
   }
+
+  public ServiceProfile state(@javax.annotation.Nullable ServiceProfileStateEnum state) {
+    this.state = state;
+    return this;
+  }
+
+  /**
+   * Get state
+   * @return state
+   */
+  @javax.annotation.Nullable
+  public ServiceProfileStateEnum getState() {
+    return state;
+  }
+
+  public void setState(@javax.annotation.Nullable ServiceProfileStateEnum state) {
+    this.state = state;
+  }
+
+
+  public ServiceProfile account(@javax.annotation.Nullable SimplifiedAccount account) {
+    this.account = account;
+    return this;
+  }
+
+  /**
+   * Get account
+   * @return account
+   */
+  @javax.annotation.Nullable
+  public SimplifiedAccount getAccount() {
+    return account;
+  }
+
+  public void setAccount(@javax.annotation.Nullable SimplifiedAccount account) {
+    this.account = account;
+  }
+
+
+  public ServiceProfile project(@javax.annotation.Nullable Project project) {
+    this.project = project;
+    return this;
+  }
+
+  /**
+   * Get project
+   * @return project
+   */
+  @javax.annotation.Nullable
+  public Project getProject() {
+    return project;
+  }
+
+  public void setProject(@javax.annotation.Nullable Project project) {
+    this.project = project;
+  }
+
+
+  public ServiceProfile change(@javax.annotation.Nullable ServiceProfileChange change) {
+    this.change = change;
+    return this;
+  }
+
+  /**
+   * Get change
+   * @return change
+   */
+  @javax.annotation.Nullable
+  public ServiceProfileChange getChange() {
+    return change;
+  }
+
+  public void setChange(@javax.annotation.Nullable ServiceProfileChange change) {
+    this.change = change;
+  }
+
+
+  public ServiceProfile changeLog(@javax.annotation.Nullable Changelog changeLog) {
+    this.changeLog = changeLog;
+    return this;
+  }
+
+  /**
+   * Get changeLog
+   * @return changeLog
+   */
+  @javax.annotation.Nullable
+  public Changelog getChangeLog() {
+    return changeLog;
+  }
+
+  public void setChangeLog(@javax.annotation.Nullable Changelog changeLog) {
+    this.changeLog = changeLog;
+  }
+
 
   /**
    * Service Profile URI response attribute
@@ -617,101 +712,6 @@ public class ServiceProfile {
     this.lastMileConfig = lastMileConfig;
   }
 
-
-  public ServiceProfile state(@javax.annotation.Nullable ServiceProfileStateEnum state) {
-    this.state = state;
-    return this;
-  }
-
-  /**
-   * Get state
-   * @return state
-   */
-  @javax.annotation.Nullable
-  public ServiceProfileStateEnum getState() {
-    return state;
-  }
-
-  public void setState(@javax.annotation.Nullable ServiceProfileStateEnum state) {
-    this.state = state;
-  }
-
-
-  public ServiceProfile account(@javax.annotation.Nullable SimplifiedAccount account) {
-    this.account = account;
-    return this;
-  }
-
-  /**
-   * Get account
-   * @return account
-   */
-  @javax.annotation.Nullable
-  public SimplifiedAccount getAccount() {
-    return account;
-  }
-
-  public void setAccount(@javax.annotation.Nullable SimplifiedAccount account) {
-    this.account = account;
-  }
-
-
-  public ServiceProfile project(@javax.annotation.Nullable Project project) {
-    this.project = project;
-    return this;
-  }
-
-  /**
-   * Get project
-   * @return project
-   */
-  @javax.annotation.Nullable
-  public Project getProject() {
-    return project;
-  }
-
-  public void setProject(@javax.annotation.Nullable Project project) {
-    this.project = project;
-  }
-
-
-  public ServiceProfile change(@javax.annotation.Nullable ServiceProfileChange change) {
-    this.change = change;
-    return this;
-  }
-
-  /**
-   * Get change
-   * @return change
-   */
-  @javax.annotation.Nullable
-  public ServiceProfileChange getChange() {
-    return change;
-  }
-
-  public void setChange(@javax.annotation.Nullable ServiceProfileChange change) {
-    this.change = change;
-  }
-
-
-  public ServiceProfile changeLog(@javax.annotation.Nullable Changelog changeLog) {
-    this.changeLog = changeLog;
-    return this;
-  }
-
-  /**
-   * Get changeLog
-   * @return changeLog
-   */
-  @javax.annotation.Nullable
-  public Changelog getChangeLog() {
-    return changeLog;
-  }
-
-  public void setChangeLog(@javax.annotation.Nullable Changelog changeLog) {
-    this.changeLog = changeLog;
-  }
-
   /**
    * A container for additional, undeclared properties.
    * This is a holder for any undeclared properties as specified with
@@ -767,7 +767,12 @@ public class ServiceProfile {
       return false;
     }
     ServiceProfile serviceProfile = (ServiceProfile) o;
-    return Objects.equals(this.href, serviceProfile.href) &&
+    return Objects.equals(this.state, serviceProfile.state) &&
+        Objects.equals(this.account, serviceProfile.account) &&
+        Objects.equals(this.project, serviceProfile.project) &&
+        Objects.equals(this.change, serviceProfile.change) &&
+        Objects.equals(this.changeLog, serviceProfile.changeLog) &&
+        Objects.equals(this.href, serviceProfile.href) &&
         Objects.equals(this.type, serviceProfile.type) &&
         Objects.equals(this.name, serviceProfile.name) &&
         Objects.equals(this.uuid, serviceProfile.uuid) &&
@@ -785,24 +790,24 @@ public class ServiceProfile {
         Objects.equals(this.environments, serviceProfile.environments) &&
         Objects.equals(this.selfProfile, serviceProfile.selfProfile) &&
         Objects.equals(this.projectId, serviceProfile.projectId) &&
-        Objects.equals(this.lastMileConfig, serviceProfile.lastMileConfig) &&
-        Objects.equals(this.state, serviceProfile.state) &&
-        Objects.equals(this.account, serviceProfile.account) &&
-        Objects.equals(this.project, serviceProfile.project) &&
-        Objects.equals(this.change, serviceProfile.change) &&
-        Objects.equals(this.changeLog, serviceProfile.changeLog)&&
+        Objects.equals(this.lastMileConfig, serviceProfile.lastMileConfig)&&
         Objects.equals(this.additionalProperties, serviceProfile.additionalProperties);
   }
 
   @Override
   public int hashCode() {
-    return Objects.hash(href, type, name, uuid, description, notifications, tags, visibility, allowedEmails, accessPointTypeConfigs, customFields, marketingInfo, ports, virtualDevices, metros, environments, selfProfile, projectId, lastMileConfig, state, account, project, change, changeLog, additionalProperties);
+    return Objects.hash(state, account, project, change, changeLog, href, type, name, uuid, description, notifications, tags, visibility, allowedEmails, accessPointTypeConfigs, customFields, marketingInfo, ports, virtualDevices, metros, environments, selfProfile, projectId, lastMileConfig, additionalProperties);
   }
 
   @Override
   public String toString() {
     StringBuilder sb = new StringBuilder();
     sb.append("class ServiceProfile {\n");
+    sb.append("    state: ").append(toIndentedString(state)).append("\n");
+    sb.append("    account: ").append(toIndentedString(account)).append("\n");
+    sb.append("    project: ").append(toIndentedString(project)).append("\n");
+    sb.append("    change: ").append(toIndentedString(change)).append("\n");
+    sb.append("    changeLog: ").append(toIndentedString(changeLog)).append("\n");
     sb.append("    href: ").append(toIndentedString(href)).append("\n");
     sb.append("    type: ").append(toIndentedString(type)).append("\n");
     sb.append("    name: ").append(toIndentedString(name)).append("\n");
@@ -822,11 +827,6 @@ public class ServiceProfile {
     sb.append("    selfProfile: ").append(toIndentedString(selfProfile)).append("\n");
     sb.append("    projectId: ").append(toIndentedString(projectId)).append("\n");
     sb.append("    lastMileConfig: ").append(toIndentedString(lastMileConfig)).append("\n");
-    sb.append("    state: ").append(toIndentedString(state)).append("\n");
-    sb.append("    account: ").append(toIndentedString(account)).append("\n");
-    sb.append("    project: ").append(toIndentedString(project)).append("\n");
-    sb.append("    change: ").append(toIndentedString(change)).append("\n");
-    sb.append("    changeLog: ").append(toIndentedString(changeLog)).append("\n");
     sb.append("    additionalProperties: ").append(toIndentedString(additionalProperties)).append("\n");
     sb.append("}");
     return sb.toString();
@@ -849,7 +849,7 @@ public class ServiceProfile {
 
   static {
     // a set of all properties/fields (JSON key names)
-    openapiFields = new HashSet<String>(Arrays.asList("href", "type", "name", "uuid", "description", "notifications", "tags", "visibility", "allowedEmails", "accessPointTypeConfigs", "customFields", "marketingInfo", "ports", "virtualDevices", "metros", "environments", "selfProfile", "projectId", "lastMileConfig", "state", "account", "project", "change", "changeLog"));
+    openapiFields = new HashSet<String>(Arrays.asList("href", "type", "name", "uuid", "description", "notifications", "tags", "visibility", "allowedEmails", "accessPointTypeConfigs", "customFields", "marketingInfo", "ports", "virtualDevices", "metros", "environments", "selfProfile", "projectId", "lastMileConfig"));
 
     // a set of required properties/fields (JSON key names)
     openapiRequiredFields = new HashSet<String>(0);
@@ -868,6 +868,26 @@ public class ServiceProfile {
         }
       }
         JsonObject jsonObj = jsonElement.getAsJsonObject();
+      // validate the optional field `state`
+      if (jsonObj.get("state") != null && !jsonObj.get("state").isJsonNull()) {
+        ServiceProfileStateEnum.validateJsonElement(jsonObj.get("state"));
+      }
+      // validate the optional field `account`
+      if (jsonObj.get("account") != null && !jsonObj.get("account").isJsonNull()) {
+        SimplifiedAccount.validateJsonElement(jsonObj.get("account"));
+      }
+      // validate the optional field `project`
+      if (jsonObj.get("project") != null && !jsonObj.get("project").isJsonNull()) {
+        Project.validateJsonElement(jsonObj.get("project"));
+      }
+      // validate the optional field `change`
+      if (jsonObj.get("change") != null && !jsonObj.get("change").isJsonNull()) {
+        ServiceProfileChange.validateJsonElement(jsonObj.get("change"));
+      }
+      // validate the optional field `changeLog`
+      if (jsonObj.get("changeLog") != null && !jsonObj.get("changeLog").isJsonNull()) {
+        Changelog.validateJsonElement(jsonObj.get("changeLog"));
+      }
       if ((jsonObj.get("href") != null && !jsonObj.get("href").isJsonNull()) && !jsonObj.get("href").isJsonPrimitive()) {
         throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `href` to be a primitive type in the JSON string but got `%s`", jsonObj.get("href").toString()));
       }
@@ -1004,26 +1024,6 @@ public class ServiceProfile {
       // validate the optional field `lastMileConfig`
       if (jsonObj.get("lastMileConfig") != null && !jsonObj.get("lastMileConfig").isJsonNull()) {
         ServiceProfileLastMileConfig.validateJsonElement(jsonObj.get("lastMileConfig"));
-      }
-      // validate the optional field `state`
-      if (jsonObj.get("state") != null && !jsonObj.get("state").isJsonNull()) {
-        ServiceProfileStateEnum.validateJsonElement(jsonObj.get("state"));
-      }
-      // validate the optional field `account`
-      if (jsonObj.get("account") != null && !jsonObj.get("account").isJsonNull()) {
-        SimplifiedAccount.validateJsonElement(jsonObj.get("account"));
-      }
-      // validate the optional field `project`
-      if (jsonObj.get("project") != null && !jsonObj.get("project").isJsonNull()) {
-        Project.validateJsonElement(jsonObj.get("project"));
-      }
-      // validate the optional field `change`
-      if (jsonObj.get("change") != null && !jsonObj.get("change").isJsonNull()) {
-        ServiceProfileChange.validateJsonElement(jsonObj.get("change"));
-      }
-      // validate the optional field `changeLog`
-      if (jsonObj.get("changeLog") != null && !jsonObj.get("changeLog").isJsonNull()) {
-        Changelog.validateJsonElement(jsonObj.get("changeLog"));
       }
   }
 

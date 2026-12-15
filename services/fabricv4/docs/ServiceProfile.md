@@ -2,11 +2,17 @@
 
 # ServiceProfile
 
+Service Profile is a software definition for a named provider service and it's network connectivity requirements. This includes the basic marketing information and one or more sets of access points (a set per each access point type) fulfilling the provider service. 
 
 ## Properties
 
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
+|**state** | **ServiceProfileStateEnum** |  |  [optional] |
+|**account** | [**SimplifiedAccount**](SimplifiedAccount.md) |  |  [optional] |
+|**project** | [**Project**](Project.md) |  |  [optional] |
+|**change** | [**ServiceProfileChange**](ServiceProfileChange.md) |  |  [optional] |
+|**changeLog** | [**Changelog**](Changelog.md) |  |  [optional] |
 |**href** | **URI** | Service Profile URI response attribute |  [optional] [readonly] |
 |**type** | **ServiceProfileTypeEnum** |  |  [optional] |
 |**name** | **String** | Customer-assigned service profile name |  [optional] |
@@ -26,11 +32,6 @@
 |**selfProfile** | **Boolean** | response attribute indicates whether the profile belongs to the same organization as the api-invoker. |  [optional] [readonly] |
 |**projectId** | **String** |  |  [optional] |
 |**lastMileConfig** | [**ServiceProfileLastMileConfig**](ServiceProfileLastMileConfig.md) |  |  [optional] |
-|**state** | **ServiceProfileStateEnum** |  |  [optional] |
-|**account** | [**SimplifiedAccount**](SimplifiedAccount.md) |  |  [optional] |
-|**project** | [**Project**](Project.md) |  |  [optional] |
-|**change** | [**ServiceProfileChange**](ServiceProfileChange.md) |  |  [optional] |
-|**changeLog** | [**Changelog**](Changelog.md) |  |  [optional] |
 
 
 

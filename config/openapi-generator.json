@@ -15,5 +15,8 @@
   "disallowAdditionalPropertiesIfNotPresent": false,
   "legacyDiscriminatorBehavior": true,
   "removeEnumValuePrefix": true,
-  "enumPropertyNaming": "legacy"
+  "enumPropertyNaming": "legacy",
+  "openapiNormalizer": {
+    "REFACTOR_ALLOF_WITH_PROPERTIES_ONLY": "false"
+  }
 }

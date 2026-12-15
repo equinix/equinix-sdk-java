@@ -59,10 +59,55 @@ import java.util.Locale;
 import com.equinix.sdk.fabricv4.JSON;
 
 /**
- * CloudRouter
+ * Fabric Cloud Router object
  */
 
 public class CloudRouter {
+  public static final String SERIALIZED_NAME_HREF = "href";
+  @SerializedName(SERIALIZED_NAME_HREF)
+  @javax.annotation.Nullable
+  private URI href;
+
+  public static final String SERIALIZED_NAME_UUID = "uuid";
+  @SerializedName(SERIALIZED_NAME_UUID)
+  @javax.annotation.Nullable
+  private UUID uuid;
+
+  public static final String SERIALIZED_NAME_NAME = "name";
+  @SerializedName(SERIALIZED_NAME_NAME)
+  @javax.annotation.Nullable
+  private String name;
+
+  public static final String SERIALIZED_NAME_STATE = "state";
+  @SerializedName(SERIALIZED_NAME_STATE)
+  @javax.annotation.Nullable
+  private CloudRouterAccessPointState state;
+
+  public static final String SERIALIZED_NAME_EQUINIX_ASN = "equinixAsn";
+  @SerializedName(SERIALIZED_NAME_EQUINIX_ASN)
+  @javax.annotation.Nullable
+  private Long equinixAsn;
+
+  public static final String SERIALIZED_NAME_CONNECTIONS_COUNT = "connectionsCount";
+  @SerializedName(SERIALIZED_NAME_CONNECTIONS_COUNT)
+  @javax.annotation.Nullable
+  private Integer connectionsCount;
+
+  public static final String SERIALIZED_NAME_MARKETPLACE_SUBSCRIPTION = "marketplaceSubscription";
+  @SerializedName(SERIALIZED_NAME_MARKETPLACE_SUBSCRIPTION)
+  @javax.annotation.Nullable
+  private MarketplaceSubscription marketplaceSubscription;
+
+  public static final String SERIALIZED_NAME_CHANGE_LOG = "changeLog";
+  @SerializedName(SERIALIZED_NAME_CHANGE_LOG)
+  @javax.annotation.Nullable
+  private Changelog changeLog;
+
+  public static final String SERIALIZED_NAME_CHANGE = "change";
+  @SerializedName(SERIALIZED_NAME_CHANGE)
+  @javax.annotation.Nullable
+  private CloudRouterChange change;
+
   /**
    * Gets or Sets type
    */
@@ -118,11 +163,6 @@ public class CloudRouter {
   @javax.annotation.Nullable
   private TypeEnum type;
 
-  public static final String SERIALIZED_NAME_NAME = "name";
-  @SerializedName(SERIALIZED_NAME_NAME)
-  @javax.annotation.Nullable
-  private String name;
-
   public static final String SERIALIZED_NAME_LOCATION = "location";
   @SerializedName(SERIALIZED_NAME_LOCATION)
   @javax.annotation.Nullable
@@ -153,46 +193,6 @@ public class CloudRouter {
   @javax.annotation.Nullable
   private List<SimplifiedNotification> notifications = new ArrayList<>();
 
-  public static final String SERIALIZED_NAME_MARKETPLACE_SUBSCRIPTION = "marketplaceSubscription";
-  @SerializedName(SERIALIZED_NAME_MARKETPLACE_SUBSCRIPTION)
-  @javax.annotation.Nullable
-  private MarketplaceSubscription marketplaceSubscription;
-
-  public static final String SERIALIZED_NAME_HREF = "href";
-  @SerializedName(SERIALIZED_NAME_HREF)
-  @javax.annotation.Nullable
-  private URI href;
-
-  public static final String SERIALIZED_NAME_UUID = "uuid";
-  @SerializedName(SERIALIZED_NAME_UUID)
-  @javax.annotation.Nullable
-  private UUID uuid;
-
-  public static final String SERIALIZED_NAME_STATE = "state";
-  @SerializedName(SERIALIZED_NAME_STATE)
-  @javax.annotation.Nullable
-  private CloudRouterAccessPointState state;
-
-  public static final String SERIALIZED_NAME_EQUINIX_ASN = "equinixAsn";
-  @SerializedName(SERIALIZED_NAME_EQUINIX_ASN)
-  @javax.annotation.Nullable
-  private Long equinixAsn;
-
-  public static final String SERIALIZED_NAME_CONNECTIONS_COUNT = "connectionsCount";
-  @SerializedName(SERIALIZED_NAME_CONNECTIONS_COUNT)
-  @javax.annotation.Nullable
-  private Integer connectionsCount;
-
-  public static final String SERIALIZED_NAME_CHANGE_LOG = "changeLog";
-  @SerializedName(SERIALIZED_NAME_CHANGE_LOG)
-  @javax.annotation.Nullable
-  private Changelog changeLog;
-
-  public static final String SERIALIZED_NAME_CHANGE = "change";
-  @SerializedName(SERIALIZED_NAME_CHANGE)
-  @javax.annotation.Nullable
-  private CloudRouterChange change;
-
   public CloudRouter() {
   }
 
@@ -203,22 +203,33 @@ public class CloudRouter {
     this.href = href;
   }
 
-  public CloudRouter type(@javax.annotation.Nullable TypeEnum type) {
-    this.type = type;
+  /**
+   * Cloud Routers URI
+   * @return href
+   */
+  @javax.annotation.Nullable
+  public URI getHref() {
+    return href;
+  }
+
+
+
+  public CloudRouter uuid(@javax.annotation.Nullable UUID uuid) {
+    this.uuid = uuid;
     return this;
   }
 
   /**
-   * Get type
-   * @return type
+   * Equinix-assigned access point identifier
+   * @return uuid
    */
   @javax.annotation.Nullable
-  public TypeEnum getType() {
-    return type;
+  public UUID getUuid() {
+    return uuid;
   }
 
-  public void setType(@javax.annotation.Nullable TypeEnum type) {
-    this.type = type;
+  public void setUuid(@javax.annotation.Nullable UUID uuid) {
+    this.uuid = uuid;
   }
 
 
@@ -238,6 +249,140 @@ public class CloudRouter {
 
   public void setName(@javax.annotation.Nullable String name) {
     this.name = name;
+  }
+
+
+  public CloudRouter state(@javax.annotation.Nullable CloudRouterAccessPointState state) {
+    this.state = state;
+    return this;
+  }
+
+  /**
+   * Get state
+   * @return state
+   */
+  @javax.annotation.Nullable
+  public CloudRouterAccessPointState getState() {
+    return state;
+  }
+
+  public void setState(@javax.annotation.Nullable CloudRouterAccessPointState state) {
+    this.state = state;
+  }
+
+
+  public CloudRouter equinixAsn(@javax.annotation.Nullable Long equinixAsn) {
+    this.equinixAsn = equinixAsn;
+    return this;
+  }
+
+  /**
+   * Equinix ASN
+   * @return equinixAsn
+   */
+  @javax.annotation.Nullable
+  public Long getEquinixAsn() {
+    return equinixAsn;
+  }
+
+  public void setEquinixAsn(@javax.annotation.Nullable Long equinixAsn) {
+    this.equinixAsn = equinixAsn;
+  }
+
+
+  public CloudRouter connectionsCount(@javax.annotation.Nullable Integer connectionsCount) {
+    this.connectionsCount = connectionsCount;
+    return this;
+  }
+
+  /**
+   * Number of connections associated with this Access point
+   * minimum: 0
+   * @return connectionsCount
+   */
+  @javax.annotation.Nullable
+  public Integer getConnectionsCount() {
+    return connectionsCount;
+  }
+
+  public void setConnectionsCount(@javax.annotation.Nullable Integer connectionsCount) {
+    this.connectionsCount = connectionsCount;
+  }
+
+
+  public CloudRouter marketplaceSubscription(@javax.annotation.Nullable MarketplaceSubscription marketplaceSubscription) {
+    this.marketplaceSubscription = marketplaceSubscription;
+    return this;
+  }
+
+  /**
+   * Get marketplaceSubscription
+   * @return marketplaceSubscription
+   */
+  @javax.annotation.Nullable
+  public MarketplaceSubscription getMarketplaceSubscription() {
+    return marketplaceSubscription;
+  }
+
+  public void setMarketplaceSubscription(@javax.annotation.Nullable MarketplaceSubscription marketplaceSubscription) {
+    this.marketplaceSubscription = marketplaceSubscription;
+  }
+
+
+  public CloudRouter changeLog(@javax.annotation.Nullable Changelog changeLog) {
+    this.changeLog = changeLog;
+    return this;
+  }
+
+  /**
+   * Get changeLog
+   * @return changeLog
+   */
+  @javax.annotation.Nullable
+  public Changelog getChangeLog() {
+    return changeLog;
+  }
+
+  public void setChangeLog(@javax.annotation.Nullable Changelog changeLog) {
+    this.changeLog = changeLog;
+  }
+
+
+  public CloudRouter change(@javax.annotation.Nullable CloudRouterChange change) {
+    this.change = change;
+    return this;
+  }
+
+  /**
+   * Get change
+   * @return change
+   */
+  @javax.annotation.Nullable
+  public CloudRouterChange getChange() {
+    return change;
+  }
+
+  public void setChange(@javax.annotation.Nullable CloudRouterChange change) {
+    this.change = change;
+  }
+
+
+  public CloudRouter type(@javax.annotation.Nullable TypeEnum type) {
+    this.type = type;
+    return this;
+  }
+
+  /**
+   * Get type
+   * @return type
+   */
+  @javax.annotation.Nullable
+  public TypeEnum getType() {
+    return type;
+  }
+
+  public void setType(@javax.annotation.Nullable TypeEnum type) {
+    this.type = type;
   }
 
 
@@ -362,151 +507,6 @@ public class CloudRouter {
     this.notifications = notifications;
   }
 
-
-  public CloudRouter marketplaceSubscription(@javax.annotation.Nullable MarketplaceSubscription marketplaceSubscription) {
-    this.marketplaceSubscription = marketplaceSubscription;
-    return this;
-  }
-
-  /**
-   * Get marketplaceSubscription
-   * @return marketplaceSubscription
-   */
-  @javax.annotation.Nullable
-  public MarketplaceSubscription getMarketplaceSubscription() {
-    return marketplaceSubscription;
-  }
-
-  public void setMarketplaceSubscription(@javax.annotation.Nullable MarketplaceSubscription marketplaceSubscription) {
-    this.marketplaceSubscription = marketplaceSubscription;
-  }
-
-
-  /**
-   * Cloud Routers URI
-   * @return href
-   */
-  @javax.annotation.Nullable
-  public URI getHref() {
-    return href;
-  }
-
-
-
-  public CloudRouter uuid(@javax.annotation.Nullable UUID uuid) {
-    this.uuid = uuid;
-    return this;
-  }
-
-  /**
-   * Equinix-assigned access point identifier
-   * @return uuid
-   */
-  @javax.annotation.Nullable
-  public UUID getUuid() {
-    return uuid;
-  }
-
-  public void setUuid(@javax.annotation.Nullable UUID uuid) {
-    this.uuid = uuid;
-  }
-
-
-  public CloudRouter state(@javax.annotation.Nullable CloudRouterAccessPointState state) {
-    this.state = state;
-    return this;
-  }
-
-  /**
-   * Get state
-   * @return state
-   */
-  @javax.annotation.Nullable
-  public CloudRouterAccessPointState getState() {
-    return state;
-  }
-
-  public void setState(@javax.annotation.Nullable CloudRouterAccessPointState state) {
-    this.state = state;
-  }
-
-
-  public CloudRouter equinixAsn(@javax.annotation.Nullable Long equinixAsn) {
-    this.equinixAsn = equinixAsn;
-    return this;
-  }
-
-  /**
-   * Equinix ASN
-   * @return equinixAsn
-   */
-  @javax.annotation.Nullable
-  public Long getEquinixAsn() {
-    return equinixAsn;
-  }
-
-  public void setEquinixAsn(@javax.annotation.Nullable Long equinixAsn) {
-    this.equinixAsn = equinixAsn;
-  }
-
-
-  public CloudRouter connectionsCount(@javax.annotation.Nullable Integer connectionsCount) {
-    this.connectionsCount = connectionsCount;
-    return this;
-  }
-
-  /**
-   * Number of connections associated with this Access point
-   * minimum: 0
-   * @return connectionsCount
-   */
-  @javax.annotation.Nullable
-  public Integer getConnectionsCount() {
-    return connectionsCount;
-  }
-
-  public void setConnectionsCount(@javax.annotation.Nullable Integer connectionsCount) {
-    this.connectionsCount = connectionsCount;
-  }
-
-
-  public CloudRouter changeLog(@javax.annotation.Nullable Changelog changeLog) {
-    this.changeLog = changeLog;
-    return this;
-  }
-
-  /**
-   * Get changeLog
-   * @return changeLog
-   */
-  @javax.annotation.Nullable
-  public Changelog getChangeLog() {
-    return changeLog;
-  }
-
-  public void setChangeLog(@javax.annotation.Nullable Changelog changeLog) {
-    this.changeLog = changeLog;
-  }
-
-
-  public CloudRouter change(@javax.annotation.Nullable CloudRouterChange change) {
-    this.change = change;
-    return this;
-  }
-
-  /**
-   * Get change
-   * @return change
-   */
-  @javax.annotation.Nullable
-  public CloudRouterChange getChange() {
-    return change;
-  }
-
-  public void setChange(@javax.annotation.Nullable CloudRouterChange change) {
-    this.change = change;
-  }
-
   /**
    * A container for additional, undeclared properties.
    * This is a holder for any undeclared properties as specified with
@@ -562,50 +562,50 @@ public class CloudRouter {
       return false;
     }
     CloudRouter cloudRouter = (CloudRouter) o;
-    return Objects.equals(this.type, cloudRouter.type) &&
+    return Objects.equals(this.href, cloudRouter.href) &&
+        Objects.equals(this.uuid, cloudRouter.uuid) &&
         Objects.equals(this.name, cloudRouter.name) &&
+        Objects.equals(this.state, cloudRouter.state) &&
+        Objects.equals(this.equinixAsn, cloudRouter.equinixAsn) &&
+        Objects.equals(this.connectionsCount, cloudRouter.connectionsCount) &&
+        Objects.equals(this.marketplaceSubscription, cloudRouter.marketplaceSubscription) &&
+        Objects.equals(this.changeLog, cloudRouter.changeLog) &&
+        Objects.equals(this.change, cloudRouter.change) &&
+        Objects.equals(this.type, cloudRouter.type) &&
         Objects.equals(this.location, cloudRouter.location) &&
         Objects.equals(this._package, cloudRouter._package) &&
         Objects.equals(this.order, cloudRouter.order) &&
         Objects.equals(this.project, cloudRouter.project) &&
         Objects.equals(this.account, cloudRouter.account) &&
-        Objects.equals(this.notifications, cloudRouter.notifications) &&
-        Objects.equals(this.marketplaceSubscription, cloudRouter.marketplaceSubscription) &&
-        Objects.equals(this.href, cloudRouter.href) &&
-        Objects.equals(this.uuid, cloudRouter.uuid) &&
-        Objects.equals(this.state, cloudRouter.state) &&
-        Objects.equals(this.equinixAsn, cloudRouter.equinixAsn) &&
-        Objects.equals(this.connectionsCount, cloudRouter.connectionsCount) &&
-        Objects.equals(this.changeLog, cloudRouter.changeLog) &&
-        Objects.equals(this.change, cloudRouter.change)&&
+        Objects.equals(this.notifications, cloudRouter.notifications)&&
         Objects.equals(this.additionalProperties, cloudRouter.additionalProperties);
   }
 
   @Override
   public int hashCode() {
-    return Objects.hash(type, name, location, _package, order, project, account, notifications, marketplaceSubscription, href, uuid, state, equinixAsn, connectionsCount, changeLog, change, additionalProperties);
+    return Objects.hash(href, uuid, name, state, equinixAsn, connectionsCount, marketplaceSubscription, changeLog, change, type, location, _package, order, project, account, notifications, additionalProperties);
   }
 
   @Override
   public String toString() {
     StringBuilder sb = new StringBuilder();
     sb.append("class CloudRouter {\n");
-    sb.append("    type: ").append(toIndentedString(type)).append("\n");
+    sb.append("    href: ").append(toIndentedString(href)).append("\n");
+    sb.append("    uuid: ").append(toIndentedString(uuid)).append("\n");
     sb.append("    name: ").append(toIndentedString(name)).append("\n");
+    sb.append("    state: ").append(toIndentedString(state)).append("\n");
+    sb.append("    equinixAsn: ").append(toIndentedString(equinixAsn)).append("\n");
+    sb.append("    connectionsCount: ").append(toIndentedString(connectionsCount)).append("\n");
+    sb.append("    marketplaceSubscription: ").append(toIndentedString(marketplaceSubscription)).append("\n");
+    sb.append("    changeLog: ").append(toIndentedString(changeLog)).append("\n");
+    sb.append("    change: ").append(toIndentedString(change)).append("\n");
+    sb.append("    type: ").append(toIndentedString(type)).append("\n");
     sb.append("    location: ").append(toIndentedString(location)).append("\n");
     sb.append("    _package: ").append(toIndentedString(_package)).append("\n");
     sb.append("    order: ").append(toIndentedString(order)).append("\n");
     sb.append("    project: ").append(toIndentedString(project)).append("\n");
     sb.append("    account: ").append(toIndentedString(account)).append("\n");
     sb.append("    notifications: ").append(toIndentedString(notifications)).append("\n");
-    sb.append("    marketplaceSubscription: ").append(toIndentedString(marketplaceSubscription)).append("\n");
-    sb.append("    href: ").append(toIndentedString(href)).append("\n");
-    sb.append("    uuid: ").append(toIndentedString(uuid)).append("\n");
-    sb.append("    state: ").append(toIndentedString(state)).append("\n");
-    sb.append("    equinixAsn: ").append(toIndentedString(equinixAsn)).append("\n");
-    sb.append("    connectionsCount: ").append(toIndentedString(connectionsCount)).append("\n");
-    sb.append("    changeLog: ").append(toIndentedString(changeLog)).append("\n");
-    sb.append("    change: ").append(toIndentedString(change)).append("\n");
     sb.append("    additionalProperties: ").append(toIndentedString(additionalProperties)).append("\n");
     sb.append("}");
     return sb.toString();
@@ -628,7 +628,7 @@ public class CloudRouter {
 
   static {
     // a set of all properties/fields (JSON key names)
-    openapiFields = new HashSet<String>(Arrays.asList("type", "name", "location", "package", "order", "project", "account", "notifications", "marketplaceSubscription", "href", "uuid", "state", "equinixAsn", "connectionsCount", "changeLog", "change"));
+    openapiFields = new HashSet<String>(Arrays.asList("type", "name", "location", "package", "order", "project", "account", "notifications", "marketplaceSubscription"));
 
     // a set of required properties/fields (JSON key names)
     openapiRequiredFields = new HashSet<String>(0);
@@ -647,15 +647,37 @@ public class CloudRouter {
         }
       }
         JsonObject jsonObj = jsonElement.getAsJsonObject();
+      if ((jsonObj.get("href") != null && !jsonObj.get("href").isJsonNull()) && !jsonObj.get("href").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `href` to be a primitive type in the JSON string but got `%s`", jsonObj.get("href").toString()));
+      }
+      if ((jsonObj.get("uuid") != null && !jsonObj.get("uuid").isJsonNull()) && !jsonObj.get("uuid").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `uuid` to be a primitive type in the JSON string but got `%s`", jsonObj.get("uuid").toString()));
+      }
+      if ((jsonObj.get("name") != null && !jsonObj.get("name").isJsonNull()) && !jsonObj.get("name").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `name` to be a primitive type in the JSON string but got `%s`", jsonObj.get("name").toString()));
+      }
+      // validate the optional field `state`
+      if (jsonObj.get("state") != null && !jsonObj.get("state").isJsonNull()) {
+        CloudRouterAccessPointState.validateJsonElement(jsonObj.get("state"));
+      }
+      // validate the optional field `marketplaceSubscription`
+      if (jsonObj.get("marketplaceSubscription") != null && !jsonObj.get("marketplaceSubscription").isJsonNull()) {
+        MarketplaceSubscription.validateJsonElement(jsonObj.get("marketplaceSubscription"));
+      }
+      // validate the optional field `changeLog`
+      if (jsonObj.get("changeLog") != null && !jsonObj.get("changeLog").isJsonNull()) {
+        Changelog.validateJsonElement(jsonObj.get("changeLog"));
+      }
+      // validate the optional field `change`
+      if (jsonObj.get("change") != null && !jsonObj.get("change").isJsonNull()) {
+        CloudRouterChange.validateJsonElement(jsonObj.get("change"));
+      }
       if ((jsonObj.get("type") != null && !jsonObj.get("type").isJsonNull()) && !jsonObj.get("type").isJsonPrimitive()) {
         throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `type` to be a primitive type in the JSON string but got `%s`", jsonObj.get("type").toString()));
       }
       // validate the optional field `type`
       if (jsonObj.get("type") != null && !jsonObj.get("type").isJsonNull()) {
         TypeEnum.validateJsonElement(jsonObj.get("type"));
-      }
-      if ((jsonObj.get("name") != null && !jsonObj.get("name").isJsonNull()) && !jsonObj.get("name").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `name` to be a primitive type in the JSON string but got `%s`", jsonObj.get("name").toString()));
       }
       // validate the optional field `location`
       if (jsonObj.get("location") != null && !jsonObj.get("location").isJsonNull()) {
@@ -690,28 +712,6 @@ public class CloudRouter {
             SimplifiedNotification.validateJsonElement(jsonArraynotifications.get(i));
           };
         }
-      }
-      // validate the optional field `marketplaceSubscription`
-      if (jsonObj.get("marketplaceSubscription") != null && !jsonObj.get("marketplaceSubscription").isJsonNull()) {
-        MarketplaceSubscription.validateJsonElement(jsonObj.get("marketplaceSubscription"));
-      }
-      if ((jsonObj.get("href") != null && !jsonObj.get("href").isJsonNull()) && !jsonObj.get("href").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `href` to be a primitive type in the JSON string but got `%s`", jsonObj.get("href").toString()));
-      }
-      if ((jsonObj.get("uuid") != null && !jsonObj.get("uuid").isJsonNull()) && !jsonObj.get("uuid").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `uuid` to be a primitive type in the JSON string but got `%s`", jsonObj.get("uuid").toString()));
-      }
-      // validate the optional field `state`
-      if (jsonObj.get("state") != null && !jsonObj.get("state").isJsonNull()) {
-        CloudRouterAccessPointState.validateJsonElement(jsonObj.get("state"));
-      }
-      // validate the optional field `changeLog`
-      if (jsonObj.get("changeLog") != null && !jsonObj.get("changeLog").isJsonNull()) {
-        Changelog.validateJsonElement(jsonObj.get("changeLog"));
-      }
-      // validate the optional field `change`
-      if (jsonObj.get("change") != null && !jsonObj.get("change").isJsonNull()) {
-        CloudRouterChange.validateJsonElement(jsonObj.get("change"));
       }
   }
 
