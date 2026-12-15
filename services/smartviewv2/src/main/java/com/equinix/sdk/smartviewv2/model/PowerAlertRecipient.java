@@ -49,7 +49,7 @@ import com.equinix.sdk.smartviewv2.JSON;
 /**
  * A recipient to be notified when a power alert condition is met
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class PowerAlertRecipient {
   public static final String SERIALIZED_NAME_FIRST_NAME = "firstName";
   @SerializedName(SERIALIZED_NAME_FIRST_NAME)

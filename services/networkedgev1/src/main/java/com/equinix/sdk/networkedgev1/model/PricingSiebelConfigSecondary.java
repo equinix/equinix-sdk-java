@@ -51,7 +51,7 @@ import com.equinix.sdk.networkedgev1.JSON;
 /**
  * An object that has the charges associated with the secondary device.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class PricingSiebelConfigSecondary {
   public static final String SERIALIZED_NAME_CURRENCY = "currency";
   @SerializedName(SERIALIZED_NAME_CURRENCY)

@@ -49,7 +49,7 @@ import com.equinix.sdk.networkedgev1.JSON;
 /**
  * Basic interface information
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class InterfaceBasicInfoResponse {
   public static final String SERIALIZED_NAME_ID = "id";
   @SerializedName(SERIALIZED_NAME_ID)

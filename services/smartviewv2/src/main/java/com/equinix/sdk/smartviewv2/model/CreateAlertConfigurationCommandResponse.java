@@ -49,7 +49,7 @@ import com.equinix.sdk.smartviewv2.JSON;
 /**
  * Response returned after successfully creating a power alert configuration
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class CreateAlertConfigurationCommandResponse {
   public static final String SERIALIZED_NAME_ALERT_CONFIGURATION_UID = "alertConfigurationUid";
   @SerializedName(SERIALIZED_NAME_ALERT_CONFIGURATION_UID)

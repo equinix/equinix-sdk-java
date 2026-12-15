@@ -53,7 +53,7 @@ import com.equinix.sdk.unifiednotificationv2.JSON;
 /**
  * Event search request object containing filter, sort and pagination criteria.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class EventSearchRequest {
   public static final String SERIALIZED_NAME_FILTER = "filter";
   @SerializedName(SERIALIZED_NAME_FILTER)

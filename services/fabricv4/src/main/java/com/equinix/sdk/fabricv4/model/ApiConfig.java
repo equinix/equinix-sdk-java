@@ -48,7 +48,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * Configuration for API based Integration for Service Profile
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ApiConfig {
   public static final String SERIALIZED_NAME_API_AVAILABLE = "apiAvailable";
   @SerializedName(SERIALIZED_NAME_API_AVAILABLE)

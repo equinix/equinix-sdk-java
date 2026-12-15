@@ -48,7 +48,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * External error information from subscription sink
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class StreamSubscriptionOperationAdditionalInfo {
   public static final String SERIALIZED_NAME_PROPERTY = "property";
   @SerializedName(SERIALIZED_NAME_PROPERTY)

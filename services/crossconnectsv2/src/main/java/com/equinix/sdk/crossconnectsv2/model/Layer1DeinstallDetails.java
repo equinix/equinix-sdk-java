@@ -49,7 +49,7 @@ import com.equinix.sdk.crossconnectsv2.JSON;
 /**
  * Layer1DeinstallDetails
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class Layer1DeinstallDetails {
   public static final String SERIALIZED_NAME_ASSET_ID = "assetId";
   @SerializedName(SERIALIZED_NAME_ASSET_ID)

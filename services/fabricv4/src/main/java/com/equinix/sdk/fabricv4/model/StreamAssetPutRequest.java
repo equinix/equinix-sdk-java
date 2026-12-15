@@ -48,7 +48,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * Update Stream Asset
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class StreamAssetPutRequest {
   public static final String SERIALIZED_NAME_METRICS_ENABLED = "metricsEnabled";
   @SerializedName(SERIALIZED_NAME_METRICS_ENABLED)

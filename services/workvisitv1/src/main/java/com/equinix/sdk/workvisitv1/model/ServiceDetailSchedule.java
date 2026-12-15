@@ -49,7 +49,7 @@ import com.equinix.sdk.workvisitv1.JSON;
 /**
  * A work visit ticket is active for up to two weeks. For durations longer than two weeks, request security access order
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ServiceDetailSchedule {
   public static final String SERIALIZED_NAME_START_DATE_TIME = "startDateTime";
   @SerializedName(SERIALIZED_NAME_START_DATE_TIME)

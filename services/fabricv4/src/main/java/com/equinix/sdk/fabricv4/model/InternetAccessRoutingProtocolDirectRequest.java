@@ -54,7 +54,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * InternetAccessRoutingProtocolDirectRequest
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class InternetAccessRoutingProtocolDirectRequest extends InternetAccessRoutingProtocolRequest {
   public static final String SERIALIZED_NAME_CONNECTIONS = "connections";
   @SerializedName(SERIALIZED_NAME_CONNECTIONS)

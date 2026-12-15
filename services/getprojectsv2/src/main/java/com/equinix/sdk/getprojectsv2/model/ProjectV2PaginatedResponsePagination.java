@@ -49,7 +49,7 @@ import com.equinix.sdk.getprojectsv2.JSON;
 /**
  * ProjectV2PaginatedResponsePagination
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ProjectV2PaginatedResponsePagination {
   public static final String SERIALIZED_NAME_OFFSET = "offset";
   @SerializedName(SERIALIZED_NAME_OFFSET)

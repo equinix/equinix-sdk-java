@@ -50,7 +50,7 @@ import com.equinix.sdk.networkedgev1.JSON;
 /**
  * An object that has the pricing and other details of a Siebel order.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class PricingSiebelConfig {
   public static final String SERIALIZED_NAME_TERM_LENGTH = "termLength";
   @SerializedName(SERIALIZED_NAME_TERM_LENGTH)

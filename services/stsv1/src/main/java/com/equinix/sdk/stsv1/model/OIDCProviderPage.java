@@ -51,7 +51,7 @@ import com.equinix.sdk.stsv1.JSON;
 /**
  * A paginated list of OIDC providers.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class OIDCProviderPage {
   public static final String SERIALIZED_NAME_LIST = "list";
   @SerializedName(SERIALIZED_NAME_LIST)

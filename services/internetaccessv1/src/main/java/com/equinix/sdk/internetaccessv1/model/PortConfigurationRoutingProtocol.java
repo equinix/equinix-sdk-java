@@ -49,7 +49,7 @@ import com.equinix.sdk.internetaccessv1.JSON;
 /**
  * PortConfigurationRoutingProtocol
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class PortConfigurationRoutingProtocol {
   public static final String SERIALIZED_NAME_IPV4 = "ipv4";
   @SerializedName(SERIALIZED_NAME_IPV4)

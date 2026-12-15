@@ -51,7 +51,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * OutputStructuredTraceroute
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class OutputStructuredTraceroute {
   public static final String SERIALIZED_NAME_DESTINATION_IP = "destinationIp";
   @SerializedName(SERIALIZED_NAME_DESTINATION_IP)

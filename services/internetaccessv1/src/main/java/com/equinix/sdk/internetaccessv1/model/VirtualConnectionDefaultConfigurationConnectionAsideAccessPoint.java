@@ -49,7 +49,7 @@ import com.equinix.sdk.internetaccessv1.JSON;
 /**
  * VirtualConnectionDefaultConfigurationConnectionAsideAccessPoint
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class VirtualConnectionDefaultConfigurationConnectionAsideAccessPoint {
   public static final String SERIALIZED_NAME_LOCATION = "location";
   @SerializedName(SERIALIZED_NAME_LOCATION)

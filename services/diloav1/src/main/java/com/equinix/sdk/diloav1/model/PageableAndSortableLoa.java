@@ -53,7 +53,7 @@ import com.equinix.sdk.diloav1.JSON;
 /**
  * Pageable Letter of Authorization list
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class PageableAndSortableLoa {
   public static final String SERIALIZED_NAME_PAGINATION = "pagination";
   @SerializedName(SERIALIZED_NAME_PAGINATION)

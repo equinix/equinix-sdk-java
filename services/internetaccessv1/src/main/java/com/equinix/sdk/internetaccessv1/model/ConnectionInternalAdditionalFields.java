@@ -49,7 +49,7 @@ import com.equinix.sdk.internetaccessv1.JSON;
 /**
  * ConnectionInternalAdditionalFields
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ConnectionInternalAdditionalFields {
   public static final String SERIALIZED_NAME_NETWORK_INTERFACE = "networkInterface";
   @SerializedName(SERIALIZED_NAME_NETWORK_INTERFACE)

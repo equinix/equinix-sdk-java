@@ -48,7 +48,7 @@ import com.equinix.sdk.assetsv1.JSON;
 /**
  * These are additional details specific to the asset
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class AdditionalDetails {
   public static final String SERIALIZED_NAME_CABINET_NUMBER = "cabinetNumber";
   @SerializedName(SERIALIZED_NAME_CABINET_NUMBER)

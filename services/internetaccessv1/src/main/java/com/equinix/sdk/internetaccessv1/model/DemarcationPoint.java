@@ -48,7 +48,7 @@ import com.equinix.sdk.internetaccessv1.JSON;
 /**
  * Port physical connection (for physical ports only) 
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class DemarcationPoint {
   public static final String SERIALIZED_NAME_CONNECTION_SERVICE = "connectionService";
   @SerializedName(SERIALIZED_NAME_CONNECTION_SERVICE)

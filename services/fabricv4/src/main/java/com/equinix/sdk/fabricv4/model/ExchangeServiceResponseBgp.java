@@ -50,7 +50,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * ExchangeServiceResponseBgp
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ExchangeServiceResponseBgp {
   public static final String SERIALIZED_NAME_CUSTOMER_PEER_IP = "customerPeerIp";
   @SerializedName(SERIALIZED_NAME_CUSTOMER_PEER_IP)

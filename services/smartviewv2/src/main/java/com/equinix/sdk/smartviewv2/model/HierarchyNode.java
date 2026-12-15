@@ -50,7 +50,7 @@ import com.equinix.sdk.smartviewv2.JSON;
 /**
  * HierarchyNode
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class HierarchyNode {
   /**
    * levelType indicates which level in the location hierarchy does the node belong to.

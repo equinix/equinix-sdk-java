@@ -50,7 +50,7 @@ import com.equinix.sdk.supportv2.JSON;
 /**
  * Location details of the case.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class SingleCaseResponseV2Location {
   public static final String SERIALIZED_NAME_IBX = "ibx";
   @SerializedName(SERIALIZED_NAME_IBX)

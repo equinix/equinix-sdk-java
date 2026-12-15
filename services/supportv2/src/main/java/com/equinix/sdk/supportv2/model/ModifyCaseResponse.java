@@ -49,7 +49,7 @@ import com.equinix.sdk.supportv2.JSON;
 /**
  * ModifyCaseResponse
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ModifyCaseResponse {
   public static final String SERIALIZED_NAME_RESULT = "result";
   @SerializedName(SERIALIZED_NAME_RESULT)

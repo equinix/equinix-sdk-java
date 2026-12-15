@@ -53,7 +53,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * Service Token Connection Type Information
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ServiceTokenConnection {
   /**
    * Type of Connection

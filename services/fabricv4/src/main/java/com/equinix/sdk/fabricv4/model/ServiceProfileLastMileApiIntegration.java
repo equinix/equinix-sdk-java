@@ -48,7 +48,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * Last-mile API integration details.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ServiceProfileLastMileApiIntegration {
   public static final String SERIALIZED_NAME_SITE_VALIDATION_ENABLED = "siteValidationEnabled";
   @SerializedName(SERIALIZED_NAME_SITE_VALIDATION_ENABLED)

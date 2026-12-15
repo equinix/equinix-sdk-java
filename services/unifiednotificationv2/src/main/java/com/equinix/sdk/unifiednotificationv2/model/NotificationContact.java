@@ -51,7 +51,7 @@ import com.equinix.sdk.unifiednotificationv2.JSON;
 /**
  * Order notification contact.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class NotificationContact {
   /**
    * Type of Notification Contact

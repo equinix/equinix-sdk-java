@@ -50,7 +50,7 @@ import com.equinix.sdk.shipmentsv1.JSON;
 /**
  * InboundServiceDetailShipmentDetails
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class InboundServiceDetailShipmentDetails {
   public static final String SERIALIZED_NAME_NO_OF_BOXES = "noOfBoxes";
   @SerializedName(SERIALIZED_NAME_NO_OF_BOXES)

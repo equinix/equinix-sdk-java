@@ -48,7 +48,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * PTP Advanced Configuration.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class PtpAdvanceConfiguration {
   /**
    * Time Scale value, ARB denotes Arbitrary and PTP denotes Precision Time Protocol.

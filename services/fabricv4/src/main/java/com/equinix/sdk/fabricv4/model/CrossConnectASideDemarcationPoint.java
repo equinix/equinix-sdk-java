@@ -48,7 +48,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * A-Side demarcation point. &lt;br&gt; cageUniqueSpaceId and cabinetUniqueSpaceId identify the A-Side space. 
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class CrossConnectASideDemarcationPoint {
   public static final String SERIALIZED_NAME_PATCH_PANEL_ID = "patchPanelId";
   @SerializedName(SERIALIZED_NAME_PATCH_PANEL_ID)

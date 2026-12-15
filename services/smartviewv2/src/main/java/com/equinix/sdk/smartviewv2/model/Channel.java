@@ -51,7 +51,7 @@ import com.equinix.sdk.smartviewv2.JSON;
 /**
  * Subscription can be created using one channel.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class Channel {
   /**
    * Gets or Sets channelType

@@ -48,7 +48,7 @@ import com.equinix.sdk.diloav1.JSON;
 /**
  * UserAction
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class UserAction {
   /**
    * Action type performed on a Digital LOA document.   * &#x60;ACCEPT&#x60; - Accepts Digital LOA Requestor as a valid Equinix customer   * &#x60;AUTHORIZE&#x60; - Authorizes Requestor as a party of Digital LOA by its Provider   * &#x60;UNAUTHORIZE&#x60; - Unauthorizes Requestor as a party of LOA by its Provider   * &#x60;SEND_LOA&#x60; - Sends emails with Digital LOA details 

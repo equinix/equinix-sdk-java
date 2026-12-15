@@ -67,7 +67,7 @@ import com.google.gson.JsonParseException;
 
 import com.equinix.sdk.fabricv4.JSON;
 
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ServiceProfileAccessPointType extends AbstractOpenApiSchema {
     private static final Logger log = Logger.getLogger(ServiceProfileAccessPointType.class.getName());
 

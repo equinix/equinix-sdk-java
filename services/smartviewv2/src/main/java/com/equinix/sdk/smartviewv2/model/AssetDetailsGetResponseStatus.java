@@ -49,7 +49,7 @@ import com.equinix.sdk.smartviewv2.JSON;
 /**
  * AssetDetailsGetResponseStatus
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class AssetDetailsGetResponseStatus {
   /**
    * [INFO|ERROR] are the possible values

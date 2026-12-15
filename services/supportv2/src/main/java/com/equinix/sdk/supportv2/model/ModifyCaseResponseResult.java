@@ -48,7 +48,7 @@ import com.equinix.sdk.supportv2.JSON;
 /**
  * Result of the modification request.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ModifyCaseResponseResult {
   public static final String SERIALIZED_NAME_CASE_ID = "caseId";
   @SerializedName(SERIALIZED_NAME_CASE_ID)

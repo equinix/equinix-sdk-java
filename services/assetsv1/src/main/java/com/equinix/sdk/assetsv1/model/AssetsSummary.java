@@ -50,7 +50,7 @@ import com.equinix.sdk.assetsv1.JSON;
 /**
  * AssetsSummary
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class AssetsSummary {
   public static final String SERIALIZED_NAME_ASSET_NUMBER = "assetNumber";
   @SerializedName(SERIALIZED_NAME_ASSET_NUMBER)

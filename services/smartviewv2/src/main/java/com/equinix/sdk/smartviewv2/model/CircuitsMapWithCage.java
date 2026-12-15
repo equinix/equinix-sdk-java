@@ -48,7 +48,7 @@ import com.equinix.sdk.smartviewv2.JSON;
 /**
  * CircuitsMapWithCage
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class CircuitsMapWithCage {
   /**
    * Gets or Sets name

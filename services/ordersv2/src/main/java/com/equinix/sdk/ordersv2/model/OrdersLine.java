@@ -55,7 +55,7 @@ import com.equinix.sdk.ordersv2.JSON;
 /**
  * Orders Line contains information appplicable for all the orders type i.e smart hands, work visit and cross connect
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class OrdersLine {
   public static final String SERIALIZED_NAME_LINE_ID = "lineId";
   @SerializedName(SERIALIZED_NAME_LINE_ID)

@@ -53,7 +53,7 @@ import com.equinix.sdk.lookupv2.JSON;
 /**
  * PatchPanelDetails
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class PatchPanelDetails {
   public static final String SERIALIZED_NAME_PATCH_PANEL_ID = "patchPanelId";
   @SerializedName(SERIALIZED_NAME_PATCH_PANEL_ID)

@@ -50,7 +50,7 @@ import com.equinix.sdk.shipmentsv1.JSON;
 /**
  * OutboundServiceDetailShipmentDetails
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class OutboundServiceDetailShipmentDetails {
   /**
    * Outbound Type

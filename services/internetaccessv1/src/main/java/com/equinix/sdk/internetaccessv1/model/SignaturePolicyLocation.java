@@ -48,7 +48,7 @@ import com.equinix.sdk.internetaccessv1.JSON;
 /**
  * SignaturePolicyLocation
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class SignaturePolicyLocation {
   public static final String SERIALIZED_NAME_COUNTRY_CODE = "countryCode";
   @SerializedName(SERIALIZED_NAME_COUNTRY_CODE)

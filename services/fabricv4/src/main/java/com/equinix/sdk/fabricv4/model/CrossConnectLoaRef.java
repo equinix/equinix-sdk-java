@@ -50,7 +50,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * LOA Reference for Cross Connect. Provide either uuid or digitalLoaId. 
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class CrossConnectLoaRef {
   public static final String SERIALIZED_NAME_HREF = "href";
   @SerializedName(SERIALIZED_NAME_HREF)

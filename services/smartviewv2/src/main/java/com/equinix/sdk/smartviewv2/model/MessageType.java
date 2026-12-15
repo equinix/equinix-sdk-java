@@ -56,7 +56,7 @@ import com.equinix.sdk.smartviewv2.JSON;
 /**
  * Message type for a given subscription
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class MessageType {
   public static final String SERIALIZED_NAME_ASSET = "asset";
   @SerializedName(SERIALIZED_NAME_ASSET)

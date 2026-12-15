@@ -49,7 +49,7 @@ import com.equinix.sdk.smartviewv2.JSON;
 /**
  * Single value with related unit (e.g. percentage for humidity or Celsius degree for temperature).
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ValueWithUnit {
   public static final String SERIALIZED_NAME_VALUE = "value";
   @SerializedName(SERIALIZED_NAME_VALUE)

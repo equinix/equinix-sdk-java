@@ -48,7 +48,7 @@ import com.equinix.sdk.smartviewv2.JSON;
 /**
  * SearchSort
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class SearchSort {
   /**
    * Direction of sorting. Default is ASC.

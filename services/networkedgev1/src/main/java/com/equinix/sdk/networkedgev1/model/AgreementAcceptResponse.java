@@ -48,7 +48,7 @@ import com.equinix.sdk.networkedgev1.JSON;
 /**
  * Response for agreement acceptance
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class AgreementAcceptResponse {
   /**
    * Status of the request.

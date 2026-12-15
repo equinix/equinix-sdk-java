@@ -51,7 +51,7 @@ import com.equinix.sdk.billingv2.JSON;
 /**
  * InvoiceSearchFilters
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class InvoiceSearchFilters {
   public static final String SERIALIZED_NAME_DATE_RANGE = "dateRange";
   @SerializedName(SERIALIZED_NAME_DATE_RANGE)

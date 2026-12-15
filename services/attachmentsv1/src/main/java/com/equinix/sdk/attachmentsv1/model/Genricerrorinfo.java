@@ -51,7 +51,7 @@ import com.equinix.sdk.attachmentsv1.JSON;
 /**
  * Genricerrorinfo
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class Genricerrorinfo {
   public static final String SERIALIZED_NAME_ERRORS = "errors";
   @SerializedName(SERIALIZED_NAME_ERRORS)

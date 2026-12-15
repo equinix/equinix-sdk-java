@@ -49,7 +49,7 @@ import com.equinix.sdk.internetaccessv1.JSON;
 /**
  * DedicatedPortDefaultConfigurationRoutingProtocolIp
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class DedicatedPortDefaultConfigurationRoutingProtocolIp {
   public static final String SERIALIZED_NAME_CUSTOMER_ROUTE = "customerRoute";
   @SerializedName(SERIALIZED_NAME_CUSTOMER_ROUTE)

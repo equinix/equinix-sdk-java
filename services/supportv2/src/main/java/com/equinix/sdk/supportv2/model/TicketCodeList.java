@@ -52,7 +52,7 @@ import com.equinix.sdk.supportv2.JSON;
 /**
  * TicketCodeList
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class TicketCodeList {
   public static final String SERIALIZED_NAME_DATA = "data";
   @SerializedName(SERIALIZED_NAME_DATA)

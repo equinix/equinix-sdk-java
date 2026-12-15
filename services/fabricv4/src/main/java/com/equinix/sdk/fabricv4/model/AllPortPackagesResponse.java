@@ -51,7 +51,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * Port Packages response
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class AllPortPackagesResponse {
   public static final String SERIALIZED_NAME_DATA = "data";
   @SerializedName(SERIALIZED_NAME_DATA)

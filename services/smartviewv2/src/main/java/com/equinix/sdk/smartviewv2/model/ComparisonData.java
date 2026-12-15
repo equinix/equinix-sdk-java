@@ -49,7 +49,7 @@ import com.equinix.sdk.smartviewv2.JSON;
 /**
  * comparison of readings with the current reading for specified datapoint
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ComparisonData {
   /**
    * datapoint on which the comparison is done.

@@ -51,7 +51,7 @@ import com.equinix.sdk.shipmentsv2.JSON;
 /**
  * InboundShipmentsCreate
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class InboundShipmentsCreate {
   /**
    * The carrier service that will be delivering the shipment.

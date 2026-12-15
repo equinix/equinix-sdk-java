@@ -48,7 +48,7 @@ import com.equinix.sdk.orderhistoryv1.JSON;
 /**
  * OrderingContact
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class OrderingContact {
   public static final String SERIALIZED_NAME_NAME = "name";
   @SerializedName(SERIALIZED_NAME_NAME)

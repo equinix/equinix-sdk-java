@@ -51,7 +51,7 @@ import com.equinix.sdk.shipmentsv1.JSON;
 /**
  * GetLocation200Response
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class GetLocation200Response {
   public static final String SERIALIZED_NAME_LOCATIONS = "locations";
   @SerializedName(SERIALIZED_NAME_LOCATIONS)

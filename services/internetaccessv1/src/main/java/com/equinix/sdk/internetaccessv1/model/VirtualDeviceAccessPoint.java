@@ -52,7 +52,7 @@ import com.equinix.sdk.internetaccessv1.JSON;
 /**
  * VirtualDeviceAccessPoint
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class VirtualDeviceAccessPoint extends AccessPoint {
   public static final String SERIALIZED_NAME_VIRTUAL_DEVICE = "virtualDevice";
   @SerializedName(SERIALIZED_NAME_VIRTUAL_DEVICE)

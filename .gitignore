@@ -31,3 +31,6 @@ hs_err_pid*
 **/target
 .openapi-generator
 *.iml
+
+# merged openapi-generator templates built by "make codegen"
+/build/

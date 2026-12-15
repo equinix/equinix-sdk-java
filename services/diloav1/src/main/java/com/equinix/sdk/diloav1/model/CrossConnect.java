@@ -49,7 +49,7 @@ import com.equinix.sdk.diloav1.JSON;
 /**
  * Cross Connect interface
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class CrossConnect {
   public static final String SERIALIZED_NAME_CONNECTION_SERVICE = "connectionService";
   @SerializedName(SERIALIZED_NAME_CONNECTION_SERVICE)

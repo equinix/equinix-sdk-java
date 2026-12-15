@@ -51,7 +51,7 @@ import com.equinix.sdk.troubleticketv1.JSON;
 /**
  * GetTroubleTicketType200Response
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class GetTroubleTicketType200Response {
   public static final String SERIALIZED_NAME_TROUBLE_TICKET_TYPES = "troubleTicketTypes";
   @SerializedName(SERIALIZED_NAME_TROUBLE_TICKET_TYPES)

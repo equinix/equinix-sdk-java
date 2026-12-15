@@ -50,7 +50,7 @@ import com.equinix.sdk.ticketsv2.JSON;
 /**
  * Contact information.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ContactRequestRegisteredUserUpdate {
   public static final String SERIALIZED_NAME_REGISTERED_USERS = "registeredUsers";
   @SerializedName(SERIALIZED_NAME_REGISTERED_USERS)

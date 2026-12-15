@@ -49,7 +49,7 @@ import com.equinix.sdk.supportv2.JSON;
 /**
  * Estimated completion details of the line item.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class SingleCaseResponseV2OtherDetailsDetailsInnerEstimatedCompletion {
   public static final String SERIALIZED_NAME_ORIGINAL_DATE_TIME = "originalDateTime";
   @SerializedName(SERIALIZED_NAME_ORIGINAL_DATE_TIME)

@@ -52,7 +52,7 @@ import com.equinix.sdk.workvisitv1.JSON;
 /**
  * ServiceDetail
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ServiceDetail {
   public static final String SERIALIZED_NAME_ADDITIONAL_DETAILS = "additionalDetails";
   @SerializedName(SERIALIZED_NAME_ADDITIONAL_DETAILS)

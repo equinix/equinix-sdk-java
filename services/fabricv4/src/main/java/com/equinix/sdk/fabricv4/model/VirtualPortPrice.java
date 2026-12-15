@@ -57,7 +57,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * Preferences and settings for a virtual port connected to an internet service provider (ISP) or other Equinix platform entity.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class VirtualPortPrice {
   public static final String SERIALIZED_NAME_UUID = "uuid";
   @SerializedName(SERIALIZED_NAME_UUID)

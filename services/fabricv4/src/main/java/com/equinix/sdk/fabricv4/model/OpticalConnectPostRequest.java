@@ -56,7 +56,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * Request to order a single connection. The A-side is always a patch panel         port in your own cage; the Z-side shape depends on         connectionDestinationType.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class OpticalConnectPostRequest {
   /**
    * OC - Optical Connect Type

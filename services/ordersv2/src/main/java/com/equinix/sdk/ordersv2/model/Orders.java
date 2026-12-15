@@ -56,7 +56,7 @@ import com.equinix.sdk.ordersv2.JSON;
 /**
  * An order could be request, service or ticket to performs specified activity on an colo businesss
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class Orders {
   public static final String SERIALIZED_NAME_ORDER_ID = "orderId";
   @SerializedName(SERIALIZED_NAME_ORDER_ID)

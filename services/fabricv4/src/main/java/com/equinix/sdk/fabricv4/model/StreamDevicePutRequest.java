@@ -51,7 +51,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * Attach Network Edge Device interfaces to a Stream
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class StreamDevicePutRequest {
   public static final String SERIALIZED_NAME_METRICS_ENABLED = "metricsEnabled";
   @SerializedName(SERIALIZED_NAME_METRICS_ENABLED)

@@ -50,7 +50,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * This API provides service-level traffic metrics so that you can view access and gather key information required to manage service subscription sizing and capacity.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class Statistics {
   public static final String SERIALIZED_NAME_START_DATE_TIME = "startDateTime";
   @SerializedName(SERIALIZED_NAME_START_DATE_TIME)

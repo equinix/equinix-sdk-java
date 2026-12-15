@@ -48,7 +48,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * Specifications for redundant connections, which improve service continuity by routing traffic to secondary ports when primary ports are unavailable. &lt;br&gt; Redundancy increases resilience and boosts site reliability scores.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class VirtualPortRedundancy {
   public static final String SERIALIZED_NAME_ENABLED = "enabled";
   @SerializedName(SERIALIZED_NAME_ENABLED)

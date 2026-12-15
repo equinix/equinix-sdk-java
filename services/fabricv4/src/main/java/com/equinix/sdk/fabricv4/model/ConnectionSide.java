@@ -53,7 +53,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * Connection configuration object for each side of multi-segment connection
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ConnectionSide {
   public static final String SERIALIZED_NAME_SERVICE_TOKEN = "serviceToken";
   @SerializedName(SERIALIZED_NAME_SERVICE_TOKEN)

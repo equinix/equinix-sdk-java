@@ -48,7 +48,7 @@ import com.equinix.sdk.crossconnectsv2.JSON;
 /**
  * Contact details.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ContactsRequestDetails {
   /**
    * Contact information such as email, phone and mobile number. Note that email is always required.

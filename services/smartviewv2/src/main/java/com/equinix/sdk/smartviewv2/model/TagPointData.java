@@ -52,7 +52,7 @@ import com.equinix.sdk.smartviewv2.JSON;
 /**
  * TagPointData
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class TagPointData {
   public static final String SERIALIZED_NAME_PAY_LOAD = "payLoad";
   @SerializedName(SERIALIZED_NAME_PAY_LOAD)

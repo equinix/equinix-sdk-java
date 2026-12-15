@@ -50,7 +50,7 @@ import com.equinix.sdk.workvisitv1.JSON;
 /**
  * OrderItemResponseSuccessesInner
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class OrderItemResponseSuccessesInner {
   public static final String SERIALIZED_NAME_IBX_LOCATION = "ibxLocation";
   @SerializedName(SERIALIZED_NAME_IBX_LOCATION)

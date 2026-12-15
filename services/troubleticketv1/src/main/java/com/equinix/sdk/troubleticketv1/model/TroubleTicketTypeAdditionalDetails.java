@@ -50,7 +50,7 @@ import com.equinix.sdk.troubleticketv1.JSON;
 /**
  * TroubleTicketTypeAdditionalDetails
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class TroubleTicketTypeAdditionalDetails {
   public static final String SERIALIZED_NAME_SUB_CATEGORIES = "subCategories";
   @SerializedName(SERIALIZED_NAME_SUB_CATEGORIES)

@@ -48,7 +48,7 @@ import com.equinix.sdk.internetaccessv1.JSON;
 /**
  * CageRef
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class CageRef {
   public static final String SERIALIZED_NAME_SPACE_ID = "spaceId";
   @SerializedName(SERIALIZED_NAME_SPACE_ID)

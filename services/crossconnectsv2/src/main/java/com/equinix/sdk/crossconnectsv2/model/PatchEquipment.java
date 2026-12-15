@@ -49,7 +49,7 @@ import com.equinix.sdk.crossconnectsv2.JSON;
 /**
  * Patch equipment is chargeable as an additional service. This request will enable Equinix to install the cross connect from demarcation panel to your equipment.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class PatchEquipment {
   public static final String SERIALIZED_NAME_CABINET_ID = "cabinetId";
   @SerializedName(SERIALIZED_NAME_CABINET_ID)

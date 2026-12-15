@@ -50,7 +50,7 @@ import com.equinix.sdk.smartviewv2.JSON;
 /**
  * Subscription Request Payload
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class SubscriptionRequest {
   public static final String SERIALIZED_NAME_MESSAGE_TYPE = "messageType";
   @SerializedName(SERIALIZED_NAME_MESSAGE_TYPE)

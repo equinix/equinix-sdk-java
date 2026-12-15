@@ -48,7 +48,7 @@ import com.equinix.sdk.ticketsv2.JSON;
 /**
  * Provide SmartKey Tickets product specific details to support faster trouble resolution.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class SMARTKEY0008XXXX {
   public static final String SERIALIZED_NAME_PURCHASE_ORDER_NUMBER = "purchaseOrderNumber";
   @SerializedName(SERIALIZED_NAME_PURCHASE_ORDER_NUMBER)

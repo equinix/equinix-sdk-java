@@ -49,7 +49,7 @@ import com.equinix.sdk.internetaccessv1.JSON;
 /**
  * LinkProtocolDot1Q
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class LinkProtocolDot1Q extends LinkProtocol {
   public static final String SERIALIZED_NAME_VLAN_TAG = "vlanTag";
   @SerializedName(SERIALIZED_NAME_VLAN_TAG)

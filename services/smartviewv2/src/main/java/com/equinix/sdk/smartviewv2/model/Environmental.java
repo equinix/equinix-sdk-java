@@ -50,7 +50,7 @@ import com.equinix.sdk.smartviewv2.JSON;
 /**
  * Environmental messages provide the latest temperature and humidity readings at the IBX and zone levels.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class Environmental {
   public static final String SERIALIZED_NAME_ACCOUNT_NUMBER = "accountNumber";
   @SerializedName(SERIALIZED_NAME_ACCOUNT_NUMBER)

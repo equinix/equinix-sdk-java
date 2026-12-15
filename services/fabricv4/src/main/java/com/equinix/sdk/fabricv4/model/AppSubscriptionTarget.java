@@ -50,7 +50,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * Target details for the Subscription
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class AppSubscriptionTarget {
   public static final String SERIALIZED_NAME_APP_SERVICE = "appService";
   @SerializedName(SERIALIZED_NAME_APP_SERVICE)

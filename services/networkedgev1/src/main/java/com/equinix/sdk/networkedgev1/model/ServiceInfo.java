@@ -48,7 +48,7 @@ import com.equinix.sdk.networkedgev1.JSON;
 /**
  * Information about a service associated with a backup
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ServiceInfo {
   public static final String SERIALIZED_NAME_SERVICE_ID = "serviceId";
   @SerializedName(SERIALIZED_NAME_SERVICE_ID)

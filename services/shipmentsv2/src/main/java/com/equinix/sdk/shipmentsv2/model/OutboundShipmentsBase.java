@@ -51,7 +51,7 @@ import com.equinix.sdk.shipmentsv2.JSON;
 /**
  * OutboundShipmentsBase
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class OutboundShipmentsBase {
   public static final String SERIALIZED_NAME_CARRIER_TRACKING_NUMBERS = "carrierTrackingNumbers";
   @SerializedName(SERIALIZED_NAME_CARRIER_TRACKING_NUMBERS)

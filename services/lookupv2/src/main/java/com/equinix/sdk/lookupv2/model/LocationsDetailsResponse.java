@@ -51,7 +51,7 @@ import com.equinix.sdk.lookupv2.JSON;
 /**
  * LocationsDetailsResponse
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class LocationsDetailsResponse {
   public static final String SERIALIZED_NAME_CROSS_CONNECTS = "crossConnects";
   @SerializedName(SERIALIZED_NAME_CROSS_CONNECTS)

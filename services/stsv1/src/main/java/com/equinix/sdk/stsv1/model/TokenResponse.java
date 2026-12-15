@@ -48,7 +48,7 @@ import com.equinix.sdk.stsv1.JSON;
 /**
  * A successful OAuth 2.0 token response.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class TokenResponse {
   public static final String SERIALIZED_NAME_ACCESS_TOKEN = "accessToken";
   @SerializedName(SERIALIZED_NAME_ACCESS_TOKEN)

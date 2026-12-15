@@ -50,7 +50,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * Notification preferences for this connection.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class OpticalConnectNotification {
   /**
    * Notification category. &lt;br&gt; NOTIFICATION - states and configuration updates. &lt;br&gt; ORDERING - order and fulfilment correspondence. &lt;br&gt; TECHNICAL - maintenance and technical advisories. 

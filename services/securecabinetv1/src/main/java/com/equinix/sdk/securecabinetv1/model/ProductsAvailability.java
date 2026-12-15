@@ -52,7 +52,7 @@ import com.equinix.sdk.securecabinetv1.JSON;
 /**
  * Information about availability of products in one ibx. Missing pdu configuration means that we don&#39;t offer pdu there. Missing fabric port speed means that fabric port is not available there. 
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ProductsAvailability {
   public static final String SERIALIZED_NAME_IBX = "ibx";
   @SerializedName(SERIALIZED_NAME_IBX)

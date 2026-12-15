@@ -48,7 +48,7 @@ import com.equinix.sdk.assetsv1.JSON;
 /**
  * key/value pair representing assets property.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class AssetsProperty {
   public static final String SERIALIZED_NAME_KEY = "key";
   @SerializedName(SERIALIZED_NAME_KEY)

@@ -53,7 +53,7 @@ import com.equinix.sdk.quotesv2.JSON;
 /**
  * QuoteDetails
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class QuoteDetails {
   public static final String SERIALIZED_NAME_LINE_ID = "lineId";
   @SerializedName(SERIALIZED_NAME_LINE_ID)

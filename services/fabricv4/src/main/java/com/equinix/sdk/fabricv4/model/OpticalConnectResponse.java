@@ -60,7 +60,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * Optical Metro Connect connection with its current state and the resolved         physical termination points at both ends.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class OpticalConnectResponse {
   public static final String SERIALIZED_NAME_HREF = "href";
   @SerializedName(SERIALIZED_NAME_HREF)

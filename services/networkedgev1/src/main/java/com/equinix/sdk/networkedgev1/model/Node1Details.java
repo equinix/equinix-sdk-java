@@ -49,7 +49,7 @@ import com.equinix.sdk.networkedgev1.JSON;
 /**
  * Details of node 1 in a cluster
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class Node1Details {
   public static final String SERIALIZED_NAME_LICENSE_FILE_ID = "licenseFileId";
   @SerializedName(SERIALIZED_NAME_LICENSE_FILE_ID)

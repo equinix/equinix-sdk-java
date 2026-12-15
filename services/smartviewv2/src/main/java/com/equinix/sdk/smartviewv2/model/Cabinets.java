@@ -51,7 +51,7 @@ import com.equinix.sdk.smartviewv2.JSON;
 /**
  * Cabinets
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class Cabinets {
   /**
    * Gets or Sets name

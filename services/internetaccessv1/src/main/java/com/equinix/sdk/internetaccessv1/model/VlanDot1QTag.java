@@ -48,7 +48,7 @@ import com.equinix.sdk.internetaccessv1.JSON;
 /**
  * VlanDot1QTag
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class VlanDot1QTag {
   public static final String SERIALIZED_NAME_VLAN_TAG = "vlanTag";
   @SerializedName(SERIALIZED_NAME_VLAN_TAG)

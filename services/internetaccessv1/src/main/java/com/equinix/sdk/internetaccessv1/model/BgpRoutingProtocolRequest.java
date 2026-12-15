@@ -54,7 +54,7 @@ import com.equinix.sdk.internetaccessv1.JSON;
 /**
  * BgpRoutingProtocolRequest
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class BgpRoutingProtocolRequest extends RoutingProtocolRequest {
   /**
    * Customer Autonomous System Number range

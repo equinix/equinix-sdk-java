@@ -56,7 +56,7 @@ import com.equinix.sdk.smarthandsv1.JSON;
 /**
  * RunJumperCableRequest
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class RunJumperCableRequest {
   public static final String SERIALIZED_NAME_CUSTOMER_REFERENCE_NUMBER = "customerReferenceNumber";
   @SerializedName(SERIALIZED_NAME_CUSTOMER_REFERENCE_NUMBER)

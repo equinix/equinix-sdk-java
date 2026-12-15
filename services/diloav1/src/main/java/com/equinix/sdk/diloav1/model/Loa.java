@@ -57,7 +57,7 @@ import com.equinix.sdk.diloav1.JSON;
 /**
  * Digital Letter of Authorization
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class Loa {
   public static final String SERIALIZED_NAME_TOKEN = "token";
   @SerializedName(SERIALIZED_NAME_TOKEN)

@@ -51,7 +51,7 @@ import com.equinix.sdk.internetaccessv1.JSON;
 /**
  * Properties of this object can be used in search in form of JsonPointers unless speficied otherwise.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ServicePrice {
   public static final String SERIALIZED_NAME_UUID = "uuid";
   @SerializedName(SERIALIZED_NAME_UUID)

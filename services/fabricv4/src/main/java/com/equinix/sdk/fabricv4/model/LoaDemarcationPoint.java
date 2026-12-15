@@ -49,7 +49,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * Specifies the demarcation point. &lt;br&gt; For CAGE_LOA - cageUniqueSpaceId is required. &lt;br&gt; For PATCH_PANEL_LOA - patchPanelId is required. &lt;br&gt; For PATCH_PANEL_PORT_LOA - patchPanelId, patchPanelPortA, patchPanelPortB      and connectorType is required. 
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class LoaDemarcationPoint {
   public static final String SERIALIZED_NAME_CAGE_UNIQUE_SPACE_ID = "cageUniqueSpaceId";
   @SerializedName(SERIALIZED_NAME_CAGE_UNIQUE_SPACE_ID)

@@ -49,7 +49,7 @@ import com.equinix.sdk.diloav1.JSON;
 /**
  * Action interface for LOA Authorization
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class AuthorizeAction extends UserAction {
   public AuthorizeAction() {
   }

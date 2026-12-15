@@ -50,7 +50,7 @@ import com.equinix.sdk.smartviewv2.JSON;
 /**
  * AssetDetailsGetResponse
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class AssetDetailsGetResponse {
   public static final String SERIALIZED_NAME_PAY_LOAD = "payLoad";
   @SerializedName(SERIALIZED_NAME_PAY_LOAD)

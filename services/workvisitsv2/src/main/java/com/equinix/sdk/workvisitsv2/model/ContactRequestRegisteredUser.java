@@ -51,7 +51,7 @@ import com.equinix.sdk.workvisitsv2.JSON;
 /**
  * ContactRequestRegisteredUser
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ContactRequestRegisteredUser {
   public static final String SERIALIZED_NAME_REGISTERED_USERS = "registeredUsers";
   @SerializedName(SERIALIZED_NAME_REGISTERED_USERS)

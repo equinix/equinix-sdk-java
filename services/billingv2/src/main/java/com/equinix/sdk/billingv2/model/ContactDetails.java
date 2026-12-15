@@ -48,7 +48,7 @@ import com.equinix.sdk.billingv2.JSON;
 /**
  * ContactDetails
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ContactDetails {
   /**
    * Communications Type 

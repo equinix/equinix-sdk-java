@@ -48,7 +48,7 @@ import com.equinix.sdk.networkedgev1.JSON;
 /**
  * PaginationResponse
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class PaginationResponse {
   public static final String SERIALIZED_NAME_OFFSET = "offset";
   @SerializedName(SERIALIZED_NAME_OFFSET)

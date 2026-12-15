@@ -57,7 +57,7 @@ import com.equinix.sdk.internetaccessv1.JSON;
 /**
  * RoutingProtocolReadModel
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class RoutingProtocolReadModel {
   public static final String SERIALIZED_NAME_HREF = "href";
   @SerializedName(SERIALIZED_NAME_HREF)

@@ -52,7 +52,7 @@ import com.equinix.sdk.smartviewv2.JSON;
 /**
  * SensorReadingsResponse
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class SensorReadingsResponse {
   public static final String SERIALIZED_NAME_DATA = "data";
   @SerializedName(SERIALIZED_NAME_DATA)

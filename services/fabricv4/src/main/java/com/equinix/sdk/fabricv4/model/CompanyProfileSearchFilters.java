@@ -51,7 +51,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * Filter criteria for company profile search. The &#x60;and&#x60; array combines conditions where all must match. Each item in &#x60;and&#x60; is either a simple expression (property/operator/values) or an &#x60;or&#x60; group. At most one &#x60;or&#x60; group is allowed per request. 
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class CompanyProfileSearchFilters {
   public static final String SERIALIZED_NAME_AND = "and";
   @SerializedName(SERIALIZED_NAME_AND)

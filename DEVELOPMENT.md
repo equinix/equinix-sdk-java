@@ -44,8 +44,9 @@ To do all of these steps, run `make service=fabricv4 all`.
 - `spec/services/<service>/oas3.patched` a directory of the latest patched OpenAPI spec for a single service (only for services onboarded before spec patching was removed)
 - `spec/services/<service>/patches/*.patch` patch files to apply against the fetched OpenAPI spec for a single service (only for services onboarded before spec patching was removed)
 - `patches/services/<service>/*.patch` patch files to apply against the generated code of a single service
-- `templates` openapi-generator templates that every service uses, except fabricv4
-- `templates/services/fabricv4` service-specific openapi-generator templates. Only fabricv4 has them. Do not add service-specific templates for other services.
+- `templates` common openapi-generator templates. Every service uses them.
+- `templates/services/<service>` service-specific openapi-generator templates. A file here replaces the common template with the same relative path for that service only. Other common templates still apply. Only fabricv4 has service-specific templates today. Prefer a common template when the change applies to every service.
+- `build/templates/<service>` the merged templates (common plus service-specific) that `make codegen` builds for each service. It is not committed.
 - `services/<service>` generated Java client for a single service
 
 ## Automatic sync with the API catalog

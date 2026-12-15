@@ -51,7 +51,7 @@ import com.equinix.sdk.ticketsv2.JSON;
 /**
  * Cancelling a ticket
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class TicketsCancel {
   public static final String SERIALIZED_NAME_REASON = "reason";
   @SerializedName(SERIALIZED_NAME_REASON)

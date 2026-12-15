@@ -50,7 +50,7 @@ import com.equinix.sdk.smartviewv2.JSON;
 /**
  * request object for tagpoint/current POST request
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class CurrentTagPointRequest {
   public static final String SERIALIZED_NAME_ACCOUNT_NO = "accountNo";
   @SerializedName(SERIALIZED_NAME_ACCOUNT_NO)

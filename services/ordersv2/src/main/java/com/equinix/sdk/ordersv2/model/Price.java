@@ -49,7 +49,7 @@ import com.equinix.sdk.ordersv2.JSON;
 /**
  * Pricing details for a particular service or order, This can be one time charge or recurring charge
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class Price {
   public static final String SERIALIZED_NAME_VALUE = "value";
   @SerializedName(SERIALIZED_NAME_VALUE)

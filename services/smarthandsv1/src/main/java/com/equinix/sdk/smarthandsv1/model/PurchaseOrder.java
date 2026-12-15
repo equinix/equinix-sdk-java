@@ -48,7 +48,7 @@ import com.equinix.sdk.smarthandsv1.JSON;
 /**
  * Use this model to pass purchase order reference information. When purchase order selection type is EXEMTED, number is not required
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class PurchaseOrder {
   public static final String SERIALIZED_NAME_NUMBER = "number";
   @SerializedName(SERIALIZED_NAME_NUMBER)

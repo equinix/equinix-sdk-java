@@ -49,7 +49,7 @@ import com.equinix.sdk.networkedgev1.JSON;
 /**
  * Cluster configuration details
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ClusterConfig {
   public static final String SERIALIZED_NAME_CLUSTER_NAME = "clusterName";
   @SerializedName(SERIALIZED_NAME_CLUSTER_NAME)

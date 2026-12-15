@@ -49,7 +49,7 @@ import com.equinix.sdk.internetaccessv2.JSON;
 /**
  * ServicePurchaseOrderAttachment
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ServicePurchaseOrderAttachment {
   public static final String SERIALIZED_NAME_ATTACHMENT_ID = "attachmentId";
   @SerializedName(SERIALIZED_NAME_ATTACHMENT_ID)

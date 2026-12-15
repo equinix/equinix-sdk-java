@@ -50,7 +50,7 @@ import com.equinix.sdk.smartviewv2.JSON;
 /**
  * EnvironmentDataResponse
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class EnvironmentDataResponse {
   public static final String SERIALIZED_NAME_PAY_LOAD = "payLoad";
   @SerializedName(SERIALIZED_NAME_PAY_LOAD)

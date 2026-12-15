@@ -48,7 +48,7 @@ import com.equinix.sdk.supportv2.JSON;
 /**
  * Pagination details for the ticket codes returned in &#x60;data&#x60;.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class TicketCodePagination {
   public static final String SERIALIZED_NAME_TOTAL = "total";
   @SerializedName(SERIALIZED_NAME_TOTAL)

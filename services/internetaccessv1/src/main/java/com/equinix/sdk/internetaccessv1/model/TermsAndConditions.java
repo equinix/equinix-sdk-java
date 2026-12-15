@@ -51,7 +51,7 @@ import com.equinix.sdk.internetaccessv1.JSON;
 /**
  * TermsAndConditions
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class TermsAndConditions {
   public static final String SERIALIZED_NAME_TEXT = "text";
   @SerializedName(SERIALIZED_NAME_TEXT)

@@ -48,7 +48,7 @@ import com.equinix.sdk.quotesv2.JSON;
 /**
  * QuoteDetailsAdditionalInfoInner
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class QuoteDetailsAdditionalInfoInner {
   public static final String SERIALIZED_NAME_KEY = "key";
   @SerializedName(SERIALIZED_NAME_KEY)

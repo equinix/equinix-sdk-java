@@ -48,7 +48,7 @@ import com.equinix.sdk.smarthandsv1.JSON;
 /**
  * Other
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class OtherRequestServiceDetails {
   public static final String SERIALIZED_NAME_SCOPE_OF_WORK = "scopeOfWork";
   @SerializedName(SERIALIZED_NAME_SCOPE_OF_WORK)

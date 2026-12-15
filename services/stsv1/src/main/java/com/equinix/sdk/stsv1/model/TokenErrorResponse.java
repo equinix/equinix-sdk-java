@@ -48,7 +48,7 @@ import com.equinix.sdk.stsv1.JSON;
 /**
  * An OAuth 2.0 error response.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class TokenErrorResponse {
   public static final String SERIALIZED_NAME_ERROR = "error";
   @SerializedName(SERIALIZED_NAME_ERROR)

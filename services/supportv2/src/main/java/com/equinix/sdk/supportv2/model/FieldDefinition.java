@@ -52,7 +52,7 @@ import com.equinix.sdk.supportv2.JSON;
 /**
  * Defines the expected structure, data type, and validation rules for a field in the request payload associated with a ticket code. Field definitions can be nested recursively to describe fields within objects and elements within arrays. The applicable fields and validation rules may vary by ticket code. 
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class FieldDefinition {
   /**
    * Data type of the field in the request payload.

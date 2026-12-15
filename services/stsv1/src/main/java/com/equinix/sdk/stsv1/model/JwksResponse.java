@@ -50,7 +50,7 @@ import com.equinix.sdk.stsv1.JSON;
 /**
  * A JSON Web Key Set (RFC 7517) containing the public keys used to verify tokens issued by this service.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class JwksResponse {
   public static final String SERIALIZED_NAME_KEYS = "keys";
   @SerializedName(SERIALIZED_NAME_KEYS)

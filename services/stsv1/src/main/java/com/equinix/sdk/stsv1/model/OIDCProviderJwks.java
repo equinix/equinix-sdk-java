@@ -50,7 +50,7 @@ import com.equinix.sdk.stsv1.JSON;
 /**
  * TEMPORARY: In the future, the STS will retrieve the provider&#39;s JWKS via standard OIDC Discovery mechanisms, and this will not be an input parameter!.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class OIDCProviderJwks {
   public static final String SERIALIZED_NAME_KEYS = "keys";
   @SerializedName(SERIALIZED_NAME_KEYS)

@@ -50,7 +50,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * AsnOwnershipChallengeLoa
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class AsnOwnershipChallengeLoa extends AsnOwnershipChallengeDetails {
   public static final String SERIALIZED_NAME_CONTENT_FORMAT = "contentFormat";
   @SerializedName(SERIALIZED_NAME_CONTENT_FORMAT)

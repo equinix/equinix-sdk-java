@@ -52,7 +52,7 @@ import com.equinix.sdk.internetaccessv2.JSON;
 /**
  * RoutingProtocolRequestDirect
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class RoutingProtocolRequestDirect {
   public static final String SERIALIZED_NAME_TAGS = "tags";
   @SerializedName(SERIALIZED_NAME_TAGS)

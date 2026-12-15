@@ -52,7 +52,7 @@ import com.equinix.sdk.workvisitsv2.JSON;
 /**
  * WorkvisitAdditionalDetails
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class WorkvisitAdditionalDetails {
   public static final String SERIALIZED_NAME_OPEN_CABINET = "openCabinet";
   @SerializedName(SERIALIZED_NAME_OPEN_CABINET)

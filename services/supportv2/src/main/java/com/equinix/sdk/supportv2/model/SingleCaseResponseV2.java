@@ -58,7 +58,7 @@ import com.equinix.sdk.supportv2.JSON;
 /**
  * SingleCaseResponseV2
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class SingleCaseResponseV2 {
   public static final String SERIALIZED_NAME_ID = "id";
   @SerializedName(SERIALIZED_NAME_ID)

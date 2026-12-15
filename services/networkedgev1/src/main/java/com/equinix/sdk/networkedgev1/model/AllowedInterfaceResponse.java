@@ -51,7 +51,7 @@ import com.equinix.sdk.networkedgev1.JSON;
 /**
  * Response containing allowed interface profiles
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class AllowedInterfaceResponse {
   public static final String SERIALIZED_NAME_INTERFACE_PROFILES = "interfaceProfiles";
   @SerializedName(SERIALIZED_NAME_INTERFACE_PROFILES)

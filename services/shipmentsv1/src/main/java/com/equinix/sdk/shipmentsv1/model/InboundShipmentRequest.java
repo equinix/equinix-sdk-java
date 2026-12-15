@@ -55,7 +55,7 @@ import com.equinix.sdk.shipmentsv1.JSON;
 /**
  * InboundShipmentRequest
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class InboundShipmentRequest {
   public static final String SERIALIZED_NAME_CONTACTS = "contacts";
   @SerializedName(SERIALIZED_NAME_CONTACTS)

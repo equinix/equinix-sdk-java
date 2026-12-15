@@ -49,7 +49,7 @@ import com.equinix.sdk.internetaccessv2.JSON;
 /**
  * ChangeRejectedData
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ChangeRejectedData {
   public static final String SERIALIZED_NAME_SERVICE = "service";
   @SerializedName(SERIALIZED_NAME_SERVICE)

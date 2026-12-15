@@ -48,7 +48,7 @@ import com.equinix.sdk.smarthandsv1.JSON;
 /**
  * Escort to Open Cage/Open Cabinet
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class CageEscortRequestServiceDetails {
   /**
    * Duration of the visit for the Visitor

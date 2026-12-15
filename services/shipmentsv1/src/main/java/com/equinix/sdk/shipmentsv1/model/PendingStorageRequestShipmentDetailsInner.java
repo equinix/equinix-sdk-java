@@ -48,7 +48,7 @@ import com.equinix.sdk.shipmentsv1.JSON;
 /**
  * PendingStorageRequestShipmentDetailsInner
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class PendingStorageRequestShipmentDetailsInner {
   public static final String SERIALIZED_NAME_STORAGE_ID = "storageId";
   @SerializedName(SERIALIZED_NAME_STORAGE_ID)

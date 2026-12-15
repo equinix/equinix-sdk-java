@@ -51,7 +51,7 @@ import com.equinix.sdk.ticketsv2.JSON;
 /**
  * Additional notes about a given entity.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class NoteRequest {
   public static final String SERIALIZED_NAME_TEXT = "text";
   @SerializedName(SERIALIZED_NAME_TEXT)

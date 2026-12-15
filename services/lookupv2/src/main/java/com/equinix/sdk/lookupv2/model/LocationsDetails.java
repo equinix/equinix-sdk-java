@@ -52,7 +52,7 @@ import com.equinix.sdk.lookupv2.JSON;
 /**
  * LocationsDetails
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class LocationsDetails {
   public static final String SERIALIZED_NAME_IBX = "ibx";
   @SerializedName(SERIALIZED_NAME_IBX)

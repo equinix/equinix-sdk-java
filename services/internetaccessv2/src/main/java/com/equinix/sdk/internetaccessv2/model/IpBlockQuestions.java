@@ -48,7 +48,7 @@ import com.equinix.sdk.internetaccessv2.JSON;
 /**
  * IpBlockQuestions
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class IpBlockQuestions {
   /**
    * Type of question relevant to requesting public IP Subnet 

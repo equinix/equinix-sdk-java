@@ -51,7 +51,7 @@ import com.equinix.sdk.assetsv1.JSON;
 /**
  * assets search filter.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class AssetsSearchRequestFilter {
   public static final String SERIALIZED_NAME_IBXS = "ibxs";
   @SerializedName(SERIALIZED_NAME_IBXS)

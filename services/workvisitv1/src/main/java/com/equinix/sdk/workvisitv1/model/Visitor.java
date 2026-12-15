@@ -48,7 +48,7 @@ import com.equinix.sdk.workvisitv1.JSON;
 /**
  * Vistor Information, either username or (firstname,lastname,company) are mandatory
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class Visitor {
   public static final String SERIALIZED_NAME_USER_NAME = "userName";
   @SerializedName(SERIALIZED_NAME_USER_NAME)

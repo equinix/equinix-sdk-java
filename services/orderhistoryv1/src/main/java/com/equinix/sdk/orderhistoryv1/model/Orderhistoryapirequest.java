@@ -53,7 +53,7 @@ import com.equinix.sdk.orderhistoryv1.JSON;
 /**
  * Orderhistoryapirequest
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class Orderhistoryapirequest {
   public static final String SERIALIZED_NAME_FILTERS = "filters";
   @SerializedName(SERIALIZED_NAME_FILTERS)

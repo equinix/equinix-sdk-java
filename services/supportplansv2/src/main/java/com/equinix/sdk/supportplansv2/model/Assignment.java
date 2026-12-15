@@ -48,7 +48,7 @@ import com.equinix.sdk.supportplansv2.JSON;
 /**
  * Customer assignment details. This information&#39;s is available for reseller
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class Assignment {
   public static final String SERIALIZED_NAME_NAME = "name";
   @SerializedName(SERIALIZED_NAME_NAME)

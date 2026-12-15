@@ -49,7 +49,7 @@ import com.equinix.sdk.smartviewv2.JSON;
 /**
  * ProcessingTimeReadModel
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ProcessingTimeReadModel {
   public static final String SERIALIZED_NAME_EDGE_COLLECTED_ON = "edgeCollectedOn";
   @SerializedName(SERIALIZED_NAME_EDGE_COLLECTED_ON)

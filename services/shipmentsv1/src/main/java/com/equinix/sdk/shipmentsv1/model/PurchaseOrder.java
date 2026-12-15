@@ -50,7 +50,7 @@ import com.equinix.sdk.shipmentsv1.JSON;
 /**
  * PurchaseOrder
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class PurchaseOrder {
   public static final String SERIALIZED_NAME_START_DATE = "startDate";
   @SerializedName(SERIALIZED_NAME_START_DATE)

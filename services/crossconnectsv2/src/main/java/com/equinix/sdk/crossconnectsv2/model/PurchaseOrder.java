@@ -50,7 +50,7 @@ import com.equinix.sdk.crossconnectsv2.JSON;
 /**
  * Purchase Order
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class PurchaseOrder {
   /**
    * Type of the Purchase Order

@@ -48,7 +48,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * Demarcation point as provisioned, with the cage and cabinet it belongs to. 
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class OpticalConnectResponseDemarcationPoint {
   public static final String SERIALIZED_NAME_PATCH_PANEL_ID = "patchPanelId";
   @SerializedName(SERIALIZED_NAME_PATCH_PANEL_ID)
