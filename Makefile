@@ -14,9 +14,10 @@ CRI=docker # nerdctl
 OPENAPI_GENERATOR=${CRI} run --rm -u ${CURRENT_UID}:${CURRENT_GID} -v $(CURDIR):/workdir -w /workdir ${OPENAPI_IMAGE}
 
 SPEC_BASE_DIR=spec/services
-# Common templates are in templates/. A service can replace a common template with a file of the
-# same relative path in templates/services/<service>/. Code generation merges both into a
-# temporary directory for each service, and the generator reads that directory.
+# Common templates are in templates/. Only fabricv4 has service-specific templates. It can replace
+# a common template with a file of the same relative path in templates/services/fabricv4/. Code
+# generation merges both into a temporary directory for each service, and the generator reads that
+# directory. Do not add service-specific templates for other services.
 SHARED_TEMPLATE_DIR=templates
 TEMPLATE_BUILD_DIR=build/templates
 CODE_BASE_DIR=services
@@ -65,6 +66,11 @@ ifneq ($(NEEDS_SERVICE),)
   PACKAGE_NAME=${service}
   CODE_DIR=${CODE_BASE_DIR}/${PACKAGE_NAME}
   SERVICE_TEMPLATE_DIR=${SHARED_TEMPLATE_DIR}/services/${PACKAGE_NAME}
+  ifneq ($(wildcard $(SERVICE_TEMPLATE_DIR)),)
+    ifneq ($(service),fabricv4)
+      $(error Service-specific templates are not supported for '$(service)'. Add common templates to $(SHARED_TEMPLATE_DIR) instead)
+    endif
+  endif
   MERGED_TEMPLATE_DIR=${TEMPLATE_BUILD_DIR}/${PACKAGE_NAME}
   SPEC_FETCHED_DIR=${SPEC_BASE_DIR}/${PACKAGE_NAME}/oas3.fetched
   SPEC_PATCH_DIR=${SPEC_BASE_DIR}/${PACKAGE_NAME}/patches
