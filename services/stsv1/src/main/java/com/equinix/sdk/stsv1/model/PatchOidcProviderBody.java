@@ -12,7 +12,6 @@
 package com.equinix.sdk.stsv1.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.equinix.sdk.stsv1.model.PatchOidcProviderBodyGroupMembershipClaim;
 import com.google.gson.TypeAdapter;
 import com.google.gson.annotations.JsonAdapter;
@@ -44,7 +43,6 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
-import java.util.Locale;
 
 import com.equinix.sdk.stsv1.JSON;
 
@@ -244,10 +242,7 @@ public class PatchOidcProviderBody {
    * (except the first line).
    */
   private String toIndentedString(Object o) {
-    if (o == null) {
-      return "null";
-    }
-    return o.toString().replace("\n", "\n    ");
+    return o == null ? "null" : o.toString().replace("\n", "\n    ");
   }
 
 
@@ -271,30 +266,30 @@ public class PatchOidcProviderBody {
   public static void validateJsonElement(JsonElement jsonElement) throws IOException {
       if (jsonElement == null) {
         if (!PatchOidcProviderBody.openapiRequiredFields.isEmpty()) { // has required fields but JSON element is null
-          throw new IllegalArgumentException(String.format(Locale.ROOT, "The required field(s) %s in PatchOidcProviderBody is not found in the empty JSON string", PatchOidcProviderBody.openapiRequiredFields.toString()));
+          throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "The required field(s) %s in PatchOidcProviderBody is not found in the empty JSON string", PatchOidcProviderBody.openapiRequiredFields.toString()));
         }
       }
 
       // check to make sure all required properties/fields are present in the JSON string
       for (String requiredField : PatchOidcProviderBody.openapiRequiredFields) {
         if (jsonElement.getAsJsonObject().get(requiredField) == null) {
-          throw new IllegalArgumentException(String.format(Locale.ROOT, "The required field `%s` is not found in the JSON string: %s", requiredField, jsonElement.toString()));
+          throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "The required field `%s` is not found in the JSON string: %s", requiredField, jsonElement.toString()));
         }
       }
         JsonObject jsonObj = jsonElement.getAsJsonObject();
       if ((jsonObj.get("name") != null && !jsonObj.get("name").isJsonNull()) && !jsonObj.get("name").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `name` to be a primitive type in the JSON string but got `%s`", jsonObj.get("name").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `name` to be a primitive type in the JSON string but got `%s`", jsonObj.get("name").toString()));
       }
       // ensure the optional json data is an array if present
       if (jsonObj.get("trustedClientIds") != null && !jsonObj.get("trustedClientIds").isJsonNull() && !jsonObj.get("trustedClientIds").isJsonArray()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `trustedClientIds` to be an array in the JSON string but got `%s`", jsonObj.get("trustedClientIds").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `trustedClientIds` to be an array in the JSON string but got `%s`", jsonObj.get("trustedClientIds").toString()));
       }
       // validate the optional field `groupMembershipClaim`
       if (jsonObj.get("groupMembershipClaim") != null && !jsonObj.get("groupMembershipClaim").isJsonNull()) {
         PatchOidcProviderBodyGroupMembershipClaim.validateJsonElement(jsonObj.get("groupMembershipClaim"));
       }
       if (!jsonObj.get("lastRev").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `lastRev` to be a primitive type in the JSON string but got `%s`", jsonObj.get("lastRev").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `lastRev` to be a primitive type in the JSON string but got `%s`", jsonObj.get("lastRev").toString()));
       }
   }
 
@@ -355,7 +350,7 @@ public class PatchOidcProviderBody {
                    else if (entry.getValue().getAsJsonPrimitive().isBoolean())
                      instance.putAdditionalProperty(entry.getKey(), entry.getValue().getAsBoolean());
                    else
-                     throw new IllegalArgumentException(String.format(Locale.ROOT, "The field `%s` has unknown primitive type. Value: %s", entry.getKey(), entry.getValue().toString()));
+                     throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "The field `%s` has unknown primitive type. Value: %s", entry.getKey(), entry.getValue().toString()));
                  } else if (entry.getValue().isJsonArray()) {
                      instance.putAdditionalProperty(entry.getKey(), gson.fromJson(entry.getValue(), List.class));
                  } else { // JSON object

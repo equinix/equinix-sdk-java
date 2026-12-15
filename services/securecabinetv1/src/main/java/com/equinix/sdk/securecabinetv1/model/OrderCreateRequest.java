@@ -12,7 +12,6 @@
 package com.equinix.sdk.securecabinetv1.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.equinix.sdk.securecabinetv1.model.ContactDetails;
 import com.equinix.sdk.securecabinetv1.model.ContractTerm;
 import com.equinix.sdk.securecabinetv1.model.OrderItem;
@@ -44,7 +43,6 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
-import java.util.Locale;
 
 import com.equinix.sdk.securecabinetv1.JSON;
 
@@ -340,10 +338,7 @@ public class OrderCreateRequest {
    * (except the first line).
    */
   private String toIndentedString(Object o) {
-    if (o == null) {
-      return "null";
-    }
-    return o.toString().replace("\n", "\n    ");
+    return o == null ? "null" : o.toString().replace("\n", "\n    ");
   }
 
 
@@ -367,35 +362,35 @@ public class OrderCreateRequest {
   public static void validateJsonElement(JsonElement jsonElement) throws IOException {
       if (jsonElement == null) {
         if (!OrderCreateRequest.openapiRequiredFields.isEmpty()) { // has required fields but JSON element is null
-          throw new IllegalArgumentException(String.format(Locale.ROOT, "The required field(s) %s in OrderCreateRequest is not found in the empty JSON string", OrderCreateRequest.openapiRequiredFields.toString()));
+          throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "The required field(s) %s in OrderCreateRequest is not found in the empty JSON string", OrderCreateRequest.openapiRequiredFields.toString()));
         }
       }
 
       // check to make sure all required properties/fields are present in the JSON string
       for (String requiredField : OrderCreateRequest.openapiRequiredFields) {
         if (jsonElement.getAsJsonObject().get(requiredField) == null) {
-          throw new IllegalArgumentException(String.format(Locale.ROOT, "The required field `%s` is not found in the JSON string: %s", requiredField, jsonElement.toString()));
+          throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "The required field `%s` is not found in the JSON string: %s", requiredField, jsonElement.toString()));
         }
       }
         JsonObject jsonObj = jsonElement.getAsJsonObject();
       if (!jsonObj.get("accountNumber").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `accountNumber` to be a primitive type in the JSON string but got `%s`", jsonObj.get("accountNumber").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `accountNumber` to be a primitive type in the JSON string but got `%s`", jsonObj.get("accountNumber").toString()));
       }
       if ((jsonObj.get("customerReference") != null && !jsonObj.get("customerReference").isJsonNull()) && !jsonObj.get("customerReference").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `customerReference` to be a primitive type in the JSON string but got `%s`", jsonObj.get("customerReference").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `customerReference` to be a primitive type in the JSON string but got `%s`", jsonObj.get("customerReference").toString()));
       }
       if ((jsonObj.get("endCustomerName") != null && !jsonObj.get("endCustomerName").isJsonNull()) && !jsonObj.get("endCustomerName").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `endCustomerName` to be a primitive type in the JSON string but got `%s`", jsonObj.get("endCustomerName").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `endCustomerName` to be a primitive type in the JSON string but got `%s`", jsonObj.get("endCustomerName").toString()));
       }
       if (!jsonObj.get("ibxCode").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `ibxCode` to be a primitive type in the JSON string but got `%s`", jsonObj.get("ibxCode").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `ibxCode` to be a primitive type in the JSON string but got `%s`", jsonObj.get("ibxCode").toString()));
       }
       // validate the required field `contractTerm`
       ContractTerm.validateJsonElement(jsonObj.get("contractTerm"));
       // validate the required field `orderItem`
       OrderItem.validateJsonElement(jsonObj.get("orderItem"));
       if ((jsonObj.get("purchaseOrderNumber") != null && !jsonObj.get("purchaseOrderNumber").isJsonNull()) && !jsonObj.get("purchaseOrderNumber").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `purchaseOrderNumber` to be a primitive type in the JSON string but got `%s`", jsonObj.get("purchaseOrderNumber").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `purchaseOrderNumber` to be a primitive type in the JSON string but got `%s`", jsonObj.get("purchaseOrderNumber").toString()));
       }
       // validate the optional field `technicalContact`
       if (jsonObj.get("technicalContact") != null && !jsonObj.get("technicalContact").isJsonNull()) {
@@ -460,7 +455,7 @@ public class OrderCreateRequest {
                    else if (entry.getValue().getAsJsonPrimitive().isBoolean())
                      instance.putAdditionalProperty(entry.getKey(), entry.getValue().getAsBoolean());
                    else
-                     throw new IllegalArgumentException(String.format(Locale.ROOT, "The field `%s` has unknown primitive type. Value: %s", entry.getKey(), entry.getValue().toString()));
+                     throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "The field `%s` has unknown primitive type. Value: %s", entry.getKey(), entry.getValue().toString()));
                  } else if (entry.getValue().isJsonArray()) {
                      instance.putAdditionalProperty(entry.getKey(), gson.fromJson(entry.getValue(), List.class));
                  } else { // JSON object

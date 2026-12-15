@@ -12,7 +12,6 @@
 package com.equinix.sdk.fabricv4.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.equinix.sdk.fabricv4.model.FabricCloudRouterPrice;
 import com.equinix.sdk.fabricv4.model.IpBlockPrice;
 import com.equinix.sdk.fabricv4.model.OpticalConnectPrice;

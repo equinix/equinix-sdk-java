@@ -373,7 +373,7 @@ public class V1OidcProviderApi {
      * @param projectId Globally unique identifier of a project. Callers may URL encode this value. (required)
      * @param includeSuspended When true, include suspended OIDC providers in the results. (optional)
      * @param pageToken Opaque token identifying the page of results to retrieve. (optional)
-     * @param pageSize Maximum number of results to return per page. (optional)
+     * @param pageSize Maximum number of results to return per page. (optional, default to 100)
      * @param _callback Callback for upload/download progress
      * @return Call to execute
      * @throws ApiException If fail to serialize the request body object
@@ -461,7 +461,7 @@ public class V1OidcProviderApi {
      * @param projectId Globally unique identifier of a project. Callers may URL encode this value. (required)
      * @param includeSuspended When true, include suspended OIDC providers in the results. (optional)
      * @param pageToken Opaque token identifying the page of results to retrieve. (optional)
-     * @param pageSize Maximum number of results to return per page. (optional)
+     * @param pageSize Maximum number of results to return per page. (optional, default to 100)
      * @return OIDCProviderPage
      * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
      * @http.response.details
@@ -485,7 +485,7 @@ public class V1OidcProviderApi {
      * @param projectId Globally unique identifier of a project. Callers may URL encode this value. (required)
      * @param includeSuspended When true, include suspended OIDC providers in the results. (optional)
      * @param pageToken Opaque token identifying the page of results to retrieve. (optional)
-     * @param pageSize Maximum number of results to return per page. (optional)
+     * @param pageSize Maximum number of results to return per page. (optional, default to 100)
      * @return ApiResponse&lt;OIDCProviderPage&gt;
      * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
      * @http.response.details
@@ -510,7 +510,7 @@ public class V1OidcProviderApi {
      * @param projectId Globally unique identifier of a project. Callers may URL encode this value. (required)
      * @param includeSuspended When true, include suspended OIDC providers in the results. (optional)
      * @param pageToken Opaque token identifying the page of results to retrieve. (optional)
-     * @param pageSize Maximum number of results to return per page. (optional)
+     * @param pageSize Maximum number of results to return per page. (optional, default to 100)
      * @param _callback The callback to be executed when the API call finishes
      * @return The request call
      * @throws ApiException If fail to process the API call, e.g. serializing the request body object

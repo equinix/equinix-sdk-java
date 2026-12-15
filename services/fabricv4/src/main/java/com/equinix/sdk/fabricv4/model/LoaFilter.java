@@ -12,7 +12,6 @@
 package com.equinix.sdk.fabricv4.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.equinix.sdk.fabricv4.model.LoaFieldName;
 import com.equinix.sdk.fabricv4.model.LoaOrFilter;
 import com.equinix.sdk.fabricv4.model.LoaSimpleExpression;
@@ -38,7 +37,6 @@ import java.util.HashSet;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
-import java.util.Locale;
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
@@ -118,7 +116,7 @@ public class LoaFilter extends AbstractOpenApiSchema {
                         return ret;
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for LoaSimpleExpression failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for LoaSimpleExpression failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'LoaSimpleExpression'", e);
                     }
                     // deserialize LoaOrFilter
@@ -131,11 +129,11 @@ public class LoaFilter extends AbstractOpenApiSchema {
                         return ret;
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for LoaOrFilter failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for LoaOrFilter failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'LoaOrFilter'", e);
                     }
 
-                    throw new IOException(String.format(Locale.ROOT, "Failed deserialization for LoaFilter: no class matches result, expected at least 1. Detailed failure message for anyOf schemas: %s. JSON: %s", errorMessages, jsonElement.toString()));
+                    throw new IOException(String.format(java.util.Locale.ROOT, "Failed deserialization for LoaFilter: no class matches result, expected at least 1. Detailed failure message for anyOf schemas: %s. JSON: %s", errorMessages, jsonElement.toString()));
                 }
             }.nullSafe();
         }
@@ -233,7 +231,7 @@ public class LoaFilter extends AbstractOpenApiSchema {
             LoaSimpleExpression.validateJsonElement(jsonElement);
             return;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for LoaSimpleExpression failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for LoaSimpleExpression failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         // validate the json string with LoaOrFilter
@@ -241,10 +239,10 @@ public class LoaFilter extends AbstractOpenApiSchema {
             LoaOrFilter.validateJsonElement(jsonElement);
             return;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for LoaOrFilter failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for LoaOrFilter failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
-        throw new IOException(String.format(Locale.ROOT, "The JSON string is invalid for LoaFilter with anyOf schemas: LoaOrFilter, LoaSimpleExpression. no class match the result, expected at least 1. Detailed failure message for anyOf schemas: %s. JSON: %s", errorMessages, jsonElement.toString()));
+        throw new IOException(String.format(java.util.Locale.ROOT, "The JSON string is invalid for LoaFilter with anyOf schemas: LoaOrFilter, LoaSimpleExpression. no class match the result, expected at least 1. Detailed failure message for anyOf schemas: %s. JSON: %s", errorMessages, jsonElement.toString()));
     }
 
     /**

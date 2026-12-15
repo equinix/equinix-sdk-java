@@ -12,7 +12,6 @@
 package com.equinix.sdk.internetaccessv2.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.equinix.sdk.internetaccessv2.model.RoutingProtocolPeeringConnectionItem;
 import com.equinix.sdk.internetaccessv2.model.RoutingProtocolPeeringIpv4PeerSubnet;
 import com.google.gson.TypeAdapter;
@@ -45,7 +44,6 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
-import java.util.Locale;
 
 import com.equinix.sdk.internetaccessv2.JSON;
 
@@ -339,10 +337,7 @@ public class RoutingProtocolPeeringIpv4 {
    * (except the first line).
    */
   private String toIndentedString(Object o) {
-    if (o == null) {
-      return "null";
-    }
-    return o.toString().replace("\n", "\n    ");
+    return o == null ? "null" : o.toString().replace("\n", "\n    ");
   }
 
 
@@ -366,14 +361,14 @@ public class RoutingProtocolPeeringIpv4 {
   public static void validateJsonElement(JsonElement jsonElement) throws IOException {
       if (jsonElement == null) {
         if (!RoutingProtocolPeeringIpv4.openapiRequiredFields.isEmpty()) { // has required fields but JSON element is null
-          throw new IllegalArgumentException(String.format(Locale.ROOT, "The required field(s) %s in RoutingProtocolPeeringIpv4 is not found in the empty JSON string", RoutingProtocolPeeringIpv4.openapiRequiredFields.toString()));
+          throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "The required field(s) %s in RoutingProtocolPeeringIpv4 is not found in the empty JSON string", RoutingProtocolPeeringIpv4.openapiRequiredFields.toString()));
         }
       }
 
       // check to make sure all required properties/fields are present in the JSON string
       for (String requiredField : RoutingProtocolPeeringIpv4.openapiRequiredFields) {
         if (jsonElement.getAsJsonObject().get(requiredField) == null) {
-          throw new IllegalArgumentException(String.format(Locale.ROOT, "The required field `%s` is not found in the JSON string: %s", requiredField, jsonElement.toString()));
+          throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "The required field `%s` is not found in the JSON string: %s", requiredField, jsonElement.toString()));
         }
       }
         JsonObject jsonObj = jsonElement.getAsJsonObject();
@@ -382,7 +377,7 @@ public class RoutingProtocolPeeringIpv4 {
         if (jsonArrayconnections != null) {
           // ensure the json data is an array
           if (!jsonObj.get("connections").isJsonArray()) {
-            throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `connections` to be an array in the JSON string but got `%s`", jsonObj.get("connections").toString()));
+            throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `connections` to be an array in the JSON string but got `%s`", jsonObj.get("connections").toString()));
           }
 
           // validate the optional field `connections` (array)
@@ -393,7 +388,7 @@ public class RoutingProtocolPeeringIpv4 {
       }
       // ensure the optional json data is an array if present
       if (jsonObj.get("customerPeerIps") != null && !jsonObj.get("customerPeerIps").isJsonNull() && !jsonObj.get("customerPeerIps").isJsonArray()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `customerPeerIps` to be an array in the JSON string but got `%s`", jsonObj.get("customerPeerIps").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `customerPeerIps` to be an array in the JSON string but got `%s`", jsonObj.get("customerPeerIps").toString()));
       }
       // validate the required field `peerSubnet`
       RoutingProtocolPeeringIpv4PeerSubnet.validateJsonElement(jsonObj.get("peerSubnet"));
@@ -401,13 +396,13 @@ public class RoutingProtocolPeeringIpv4 {
       if (jsonObj.get("equinixPeerIps") == null) {
         throw new IllegalArgumentException("Expected the field `linkedContent` to be an array in the JSON string but got `null`");
       } else if (!jsonObj.get("equinixPeerIps").isJsonArray()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `equinixPeerIps` to be an array in the JSON string but got `%s`", jsonObj.get("equinixPeerIps").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `equinixPeerIps` to be an array in the JSON string but got `%s`", jsonObj.get("equinixPeerIps").toString()));
       }
       if ((jsonObj.get("equinixVRRPIp") != null && !jsonObj.get("equinixVRRPIp").isJsonNull()) && !jsonObj.get("equinixVRRPIp").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `equinixVRRPIp` to be a primitive type in the JSON string but got `%s`", jsonObj.get("equinixVRRPIp").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `equinixVRRPIp` to be a primitive type in the JSON string but got `%s`", jsonObj.get("equinixVRRPIp").toString()));
       }
       if ((jsonObj.get("customerVRRPIp") != null && !jsonObj.get("customerVRRPIp").isJsonNull()) && !jsonObj.get("customerVRRPIp").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `customerVRRPIp` to be a primitive type in the JSON string but got `%s`", jsonObj.get("customerVRRPIp").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `customerVRRPIp` to be a primitive type in the JSON string but got `%s`", jsonObj.get("customerVRRPIp").toString()));
       }
   }
 
@@ -468,7 +463,7 @@ public class RoutingProtocolPeeringIpv4 {
                    else if (entry.getValue().getAsJsonPrimitive().isBoolean())
                      instance.putAdditionalProperty(entry.getKey(), entry.getValue().getAsBoolean());
                    else
-                     throw new IllegalArgumentException(String.format(Locale.ROOT, "The field `%s` has unknown primitive type. Value: %s", entry.getKey(), entry.getValue().toString()));
+                     throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "The field `%s` has unknown primitive type. Value: %s", entry.getKey(), entry.getValue().toString()));
                  } else if (entry.getValue().isJsonArray()) {
                      instance.putAdditionalProperty(entry.getKey(), gson.fromJson(entry.getValue(), List.class));
                  } else { // JSON object

@@ -12,7 +12,6 @@
 package com.equinix.sdk.internetaccessv1.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.equinix.sdk.internetaccessv1.model.OperationalUnitIbxs;
 import com.equinix.sdk.internetaccessv1.model.OperationalUnitMetros;
 import com.google.gson.TypeAdapter;
@@ -45,7 +44,6 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
-import java.util.Locale;
 
 import com.equinix.sdk.internetaccessv1.JSON;
 
@@ -201,10 +199,7 @@ public class AccountOperationalUnit {
    * (except the first line).
    */
   private String toIndentedString(Object o) {
-    if (o == null) {
-      return "null";
-    }
-    return o.toString().replace("\n", "\n    ");
+    return o == null ? "null" : o.toString().replace("\n", "\n    ");
   }
 
 
@@ -228,33 +223,33 @@ public class AccountOperationalUnit {
   public static void validateJsonElement(JsonElement jsonElement) throws IOException {
       if (jsonElement == null) {
         if (!AccountOperationalUnit.openapiRequiredFields.isEmpty()) { // has required fields but JSON element is null
-          throw new IllegalArgumentException(String.format(Locale.ROOT, "The required field(s) %s in AccountOperationalUnit is not found in the empty JSON string", AccountOperationalUnit.openapiRequiredFields.toString()));
+          throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "The required field(s) %s in AccountOperationalUnit is not found in the empty JSON string", AccountOperationalUnit.openapiRequiredFields.toString()));
         }
       }
 
       // check to make sure all required properties/fields are present in the JSON string
       for (String requiredField : AccountOperationalUnit.openapiRequiredFields) {
         if (jsonElement.getAsJsonObject().get(requiredField) == null) {
-          throw new IllegalArgumentException(String.format(Locale.ROOT, "The required field `%s` is not found in the JSON string: %s", requiredField, jsonElement.toString()));
+          throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "The required field `%s` is not found in the JSON string: %s", requiredField, jsonElement.toString()));
         }
       }
         JsonObject jsonObj = jsonElement.getAsJsonObject();
-      // ensure the json data is an array
-      if (!jsonObj.get("ibxs").isJsonArray()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `ibxs` to be an array in the JSON string but got `%s`", jsonObj.get("ibxs").toString()));
+      if (jsonObj.get("ibxs") != null) {
+        if (!jsonObj.get("ibxs").isJsonArray()) {
+          throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `ibxs` to be an array in the JSON string but got `%s`", jsonObj.get("ibxs").toString()));
+        }
+        JsonArray jsonArrayibxs = jsonObj.getAsJsonArray("ibxs");
+        // validate the required field `ibxs` (array)
+        for (int i = 0; i < jsonArrayibxs.size(); i++) {
+          OperationalUnitIbxs.validateJsonElement(jsonArrayibxs.get(i));
+        }
       }
-
-      JsonArray jsonArrayibxs = jsonObj.getAsJsonArray("ibxs");
-      // validate the required field `ibxs` (array)
-      for (int i = 0; i < jsonArrayibxs.size(); i++) {
-        OperationalUnitIbxs.validateJsonElement(jsonArrayibxs.get(i));
-      };
       if (jsonObj.get("metros") != null && !jsonObj.get("metros").isJsonNull()) {
         JsonArray jsonArraymetros = jsonObj.getAsJsonArray("metros");
         if (jsonArraymetros != null) {
           // ensure the json data is an array
           if (!jsonObj.get("metros").isJsonArray()) {
-            throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `metros` to be an array in the JSON string but got `%s`", jsonObj.get("metros").toString()));
+            throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `metros` to be an array in the JSON string but got `%s`", jsonObj.get("metros").toString()));
           }
 
           // validate the optional field `metros` (array)
@@ -322,7 +317,7 @@ public class AccountOperationalUnit {
                    else if (entry.getValue().getAsJsonPrimitive().isBoolean())
                      instance.putAdditionalProperty(entry.getKey(), entry.getValue().getAsBoolean());
                    else
-                     throw new IllegalArgumentException(String.format(Locale.ROOT, "The field `%s` has unknown primitive type. Value: %s", entry.getKey(), entry.getValue().toString()));
+                     throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "The field `%s` has unknown primitive type. Value: %s", entry.getKey(), entry.getValue().toString()));
                  } else if (entry.getValue().isJsonArray()) {
                      instance.putAdditionalProperty(entry.getKey(), gson.fromJson(entry.getValue(), List.class));
                  } else { // JSON object

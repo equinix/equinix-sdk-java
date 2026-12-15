@@ -12,7 +12,6 @@
 package com.equinix.sdk.fabricv4.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.equinix.sdk.fabricv4.model.AddOperation;
 import com.equinix.sdk.fabricv4.model.RemoveOperation;
 import com.equinix.sdk.fabricv4.model.ReplaceOperation;
@@ -36,7 +35,6 @@ import java.util.HashSet;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
-import java.util.Locale;
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
@@ -123,7 +121,7 @@ public class ServiceProfileUpdateOperation extends AbstractOpenApiSchema {
                         log.log(Level.FINER, "Input data matches schema 'AddOperation'");
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for AddOperation failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for AddOperation failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'AddOperation'", e);
                     }
                     // deserialize RemoveOperation
@@ -135,7 +133,7 @@ public class ServiceProfileUpdateOperation extends AbstractOpenApiSchema {
                         log.log(Level.FINER, "Input data matches schema 'RemoveOperation'");
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for RemoveOperation failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for RemoveOperation failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'RemoveOperation'", e);
                     }
                     // deserialize ReplaceOperation
@@ -147,7 +145,7 @@ public class ServiceProfileUpdateOperation extends AbstractOpenApiSchema {
                         log.log(Level.FINER, "Input data matches schema 'ReplaceOperation'");
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for ReplaceOperation failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for ReplaceOperation failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'ReplaceOperation'", e);
                     }
 
@@ -157,7 +155,7 @@ public class ServiceProfileUpdateOperation extends AbstractOpenApiSchema {
                         return ret;
                     }
 
-                    throw new IOException(String.format(Locale.ROOT, "Failed deserialization for ServiceProfileUpdateOperation: %d classes match result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", match, errorMessages, jsonElement.toString()));
+                    throw new IOException(String.format(java.util.Locale.ROOT, "Failed deserialization for ServiceProfileUpdateOperation: %d classes match result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", match, errorMessages, jsonElement.toString()));
                 }
             }.nullSafe();
         }
@@ -232,6 +230,7 @@ public class ServiceProfileUpdateOperation extends AbstractOpenApiSchema {
      * @return The actual instance of `AddOperation`
      * @throws ClassCastException if the instance is not `AddOperation`
      */
+    @SuppressWarnings("unchecked")
     public AddOperation getAddOperation() throws ClassCastException {
         return (AddOperation)super.getActualInstance();
     }
@@ -243,6 +242,7 @@ public class ServiceProfileUpdateOperation extends AbstractOpenApiSchema {
      * @return The actual instance of `RemoveOperation`
      * @throws ClassCastException if the instance is not `RemoveOperation`
      */
+    @SuppressWarnings("unchecked")
     public RemoveOperation getRemoveOperation() throws ClassCastException {
         return (RemoveOperation)super.getActualInstance();
     }
@@ -254,6 +254,7 @@ public class ServiceProfileUpdateOperation extends AbstractOpenApiSchema {
      * @return The actual instance of `ReplaceOperation`
      * @throws ClassCastException if the instance is not `ReplaceOperation`
      */
+    @SuppressWarnings("unchecked")
     public ReplaceOperation getReplaceOperation() throws ClassCastException {
         return (ReplaceOperation)super.getActualInstance();
     }
@@ -273,7 +274,7 @@ public class ServiceProfileUpdateOperation extends AbstractOpenApiSchema {
             AddOperation.validateJsonElement(jsonElement);
             validCount++;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for AddOperation failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for AddOperation failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         // validate the json string with RemoveOperation
@@ -281,7 +282,7 @@ public class ServiceProfileUpdateOperation extends AbstractOpenApiSchema {
             RemoveOperation.validateJsonElement(jsonElement);
             validCount++;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for RemoveOperation failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for RemoveOperation failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         // validate the json string with ReplaceOperation
@@ -289,11 +290,11 @@ public class ServiceProfileUpdateOperation extends AbstractOpenApiSchema {
             ReplaceOperation.validateJsonElement(jsonElement);
             validCount++;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for ReplaceOperation failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for ReplaceOperation failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         if (validCount != 1) {
-            throw new IOException(String.format(Locale.ROOT, "The JSON string is invalid for ServiceProfileUpdateOperation with oneOf schemas: AddOperation, RemoveOperation, ReplaceOperation. %d class(es) match the result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", validCount, errorMessages, jsonElement.toString()));
+            throw new IOException(String.format(java.util.Locale.ROOT, "The JSON string is invalid for ServiceProfileUpdateOperation with oneOf schemas: AddOperation, RemoveOperation, ReplaceOperation. %d class(es) match the result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", validCount, errorMessages, jsonElement.toString()));
         }
     }
 

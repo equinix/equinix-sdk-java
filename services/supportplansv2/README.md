@@ -2,7 +2,7 @@
 
 Smarthands Support Plans
 - API version: 2.0-beta
-  - Generator version: 7.16.0
+  - Generator version: 7.22.0
 
 The Smart Hands Support plan API allows users to retrieve information of their purchased plan. Information includes but is not limited to plan name, plan type, purchased minutes, consumed minutes, and remaining minutes for Smart Hands. The authorization token and content-type are the only headers that are passed to this API and a response is received based on the values passed.
 

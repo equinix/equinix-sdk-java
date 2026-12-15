@@ -12,7 +12,6 @@
 package com.equinix.sdk.fabricv4.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.equinix.sdk.fabricv4.model.CustomField;
 import com.equinix.sdk.fabricv4.model.MarketingInfo;
 import com.equinix.sdk.fabricv4.model.Project;
@@ -62,15 +61,10 @@ import java.util.Locale;
 import com.equinix.sdk.fabricv4.JSON;
 
 /**
- * Service Profile is a software definition for a named provider service and it&#39;s network connectivity requirements. This includes the basic marketing information and one or more sets of access points (a set per each access point type) fulfilling the provider service. 
+ * ServiceProfileRequest
  */
 
 public class ServiceProfileRequest {
-  public static final String SERIALIZED_NAME_PROJECT = "project";
-  @SerializedName(SERIALIZED_NAME_PROJECT)
-  @javax.annotation.Nullable
-  private Project project;
-
   public static final String SERIALIZED_NAME_HREF = "href";
   @SerializedName(SERIALIZED_NAME_HREF)
   @javax.annotation.Nullable
@@ -78,12 +72,12 @@ public class ServiceProfileRequest {
 
   public static final String SERIALIZED_NAME_TYPE = "type";
   @SerializedName(SERIALIZED_NAME_TYPE)
-  @javax.annotation.Nonnull
+  @javax.annotation.Nullable
   private ServiceProfileTypeEnum type;
 
   public static final String SERIALIZED_NAME_NAME = "name";
   @SerializedName(SERIALIZED_NAME_NAME)
-  @javax.annotation.Nonnull
+  @javax.annotation.Nullable
   private String name;
 
   public static final String SERIALIZED_NAME_UUID = "uuid";
@@ -93,7 +87,7 @@ public class ServiceProfileRequest {
 
   public static final String SERIALIZED_NAME_DESCRIPTION = "description";
   @SerializedName(SERIALIZED_NAME_DESCRIPTION)
-  @javax.annotation.Nonnull
+  @javax.annotation.Nullable
   private String description;
 
   public static final String SERIALIZED_NAME_NOTIFICATIONS = "notifications";
@@ -166,6 +160,11 @@ public class ServiceProfileRequest {
   @javax.annotation.Nullable
   private ServiceProfileLastMileConfig lastMileConfig;
 
+  public static final String SERIALIZED_NAME_PROJECT = "project";
+  @SerializedName(SERIALIZED_NAME_PROJECT)
+  @javax.annotation.Nullable
+  private Project project;
+
   public ServiceProfileRequest() {
   }
 
@@ -178,25 +177,6 @@ public class ServiceProfileRequest {
     this.selfProfile = selfProfile;
   }
 
-  public ServiceProfileRequest project(@javax.annotation.Nullable Project project) {
-    this.project = project;
-    return this;
-  }
-
-  /**
-   * Get project
-   * @return project
-   */
-  @javax.annotation.Nullable
-  public Project getProject() {
-    return project;
-  }
-
-  public void setProject(@javax.annotation.Nullable Project project) {
-    this.project = project;
-  }
-
-
   /**
    * Service Profile URI response attribute
    * @return href
@@ -208,7 +188,7 @@ public class ServiceProfileRequest {
 
 
 
-  public ServiceProfileRequest type(@javax.annotation.Nonnull ServiceProfileTypeEnum type) {
+  public ServiceProfileRequest type(@javax.annotation.Nullable ServiceProfileTypeEnum type) {
     this.type = type;
     return this;
   }
@@ -217,17 +197,17 @@ public class ServiceProfileRequest {
    * Get type
    * @return type
    */
-  @javax.annotation.Nonnull
+  @javax.annotation.Nullable
   public ServiceProfileTypeEnum getType() {
     return type;
   }
 
-  public void setType(@javax.annotation.Nonnull ServiceProfileTypeEnum type) {
+  public void setType(@javax.annotation.Nullable ServiceProfileTypeEnum type) {
     this.type = type;
   }
 
 
-  public ServiceProfileRequest name(@javax.annotation.Nonnull String name) {
+  public ServiceProfileRequest name(@javax.annotation.Nullable String name) {
     this.name = name;
     return this;
   }
@@ -236,12 +216,12 @@ public class ServiceProfileRequest {
    * Customer-assigned service profile name
    * @return name
    */
-  @javax.annotation.Nonnull
+  @javax.annotation.Nullable
   public String getName() {
     return name;
   }
 
-  public void setName(@javax.annotation.Nonnull String name) {
+  public void setName(@javax.annotation.Nullable String name) {
     this.name = name;
   }
 
@@ -265,7 +245,7 @@ public class ServiceProfileRequest {
   }
 
 
-  public ServiceProfileRequest description(@javax.annotation.Nonnull String description) {
+  public ServiceProfileRequest description(@javax.annotation.Nullable String description) {
     this.description = description;
     return this;
   }
@@ -274,12 +254,12 @@ public class ServiceProfileRequest {
    * User-provided service description should be of maximum length 375
    * @return description
    */
-  @javax.annotation.Nonnull
+  @javax.annotation.Nullable
   public String getDescription() {
     return description;
   }
 
-  public void setDescription(@javax.annotation.Nonnull String description) {
+  public void setDescription(@javax.annotation.Nullable String description) {
     this.description = description;
   }
 
@@ -613,6 +593,25 @@ public class ServiceProfileRequest {
     this.lastMileConfig = lastMileConfig;
   }
 
+
+  public ServiceProfileRequest project(@javax.annotation.Nullable Project project) {
+    this.project = project;
+    return this;
+  }
+
+  /**
+   * Get project
+   * @return project
+   */
+  @javax.annotation.Nullable
+  public Project getProject() {
+    return project;
+  }
+
+  public void setProject(@javax.annotation.Nullable Project project) {
+    this.project = project;
+  }
+
   /**
    * A container for additional, undeclared properties.
    * This is a holder for any undeclared properties as specified with
@@ -668,8 +667,7 @@ public class ServiceProfileRequest {
       return false;
     }
     ServiceProfileRequest serviceProfileRequest = (ServiceProfileRequest) o;
-    return Objects.equals(this.project, serviceProfileRequest.project) &&
-        Objects.equals(this.href, serviceProfileRequest.href) &&
+    return Objects.equals(this.href, serviceProfileRequest.href) &&
         Objects.equals(this.type, serviceProfileRequest.type) &&
         Objects.equals(this.name, serviceProfileRequest.name) &&
         Objects.equals(this.uuid, serviceProfileRequest.uuid) &&
@@ -687,20 +685,20 @@ public class ServiceProfileRequest {
         Objects.equals(this.environments, serviceProfileRequest.environments) &&
         Objects.equals(this.selfProfile, serviceProfileRequest.selfProfile) &&
         Objects.equals(this.projectId, serviceProfileRequest.projectId) &&
-        Objects.equals(this.lastMileConfig, serviceProfileRequest.lastMileConfig)&&
+        Objects.equals(this.lastMileConfig, serviceProfileRequest.lastMileConfig) &&
+        Objects.equals(this.project, serviceProfileRequest.project)&&
         Objects.equals(this.additionalProperties, serviceProfileRequest.additionalProperties);
   }
 
   @Override
   public int hashCode() {
-    return Objects.hash(project, href, type, name, uuid, description, notifications, tags, visibility, allowedEmails, accessPointTypeConfigs, customFields, marketingInfo, ports, virtualDevices, metros, environments, selfProfile, projectId, lastMileConfig, additionalProperties);
+    return Objects.hash(href, type, name, uuid, description, notifications, tags, visibility, allowedEmails, accessPointTypeConfigs, customFields, marketingInfo, ports, virtualDevices, metros, environments, selfProfile, projectId, lastMileConfig, project, additionalProperties);
   }
 
   @Override
   public String toString() {
     StringBuilder sb = new StringBuilder();
     sb.append("class ServiceProfileRequest {\n");
-    sb.append("    project: ").append(toIndentedString(project)).append("\n");
     sb.append("    href: ").append(toIndentedString(href)).append("\n");
     sb.append("    type: ").append(toIndentedString(type)).append("\n");
     sb.append("    name: ").append(toIndentedString(name)).append("\n");
@@ -720,6 +718,7 @@ public class ServiceProfileRequest {
     sb.append("    selfProfile: ").append(toIndentedString(selfProfile)).append("\n");
     sb.append("    projectId: ").append(toIndentedString(projectId)).append("\n");
     sb.append("    lastMileConfig: ").append(toIndentedString(lastMileConfig)).append("\n");
+    sb.append("    project: ").append(toIndentedString(project)).append("\n");
     sb.append("    additionalProperties: ").append(toIndentedString(additionalProperties)).append("\n");
     sb.append("}");
     return sb.toString();
@@ -742,10 +741,10 @@ public class ServiceProfileRequest {
 
   static {
     // a set of all properties/fields (JSON key names)
-    openapiFields = new HashSet<String>(Arrays.asList("href", "type", "name", "uuid", "description", "notifications", "tags", "visibility", "allowedEmails", "accessPointTypeConfigs", "customFields", "marketingInfo", "ports", "virtualDevices", "metros", "environments", "selfProfile", "projectId", "lastMileConfig"));
+    openapiFields = new HashSet<String>(Arrays.asList("href", "type", "name", "uuid", "description", "notifications", "tags", "visibility", "allowedEmails", "accessPointTypeConfigs", "customFields", "marketingInfo", "ports", "virtualDevices", "metros", "environments", "selfProfile", "projectId", "lastMileConfig", "project"));
 
     // a set of required properties/fields (JSON key names)
-    openapiRequiredFields = new HashSet<String>(Arrays.asList("type", "name", "description"));
+    openapiRequiredFields = new HashSet<String>(0);
   }
 
   /**
@@ -760,30 +759,21 @@ public class ServiceProfileRequest {
           throw new IllegalArgumentException(String.format(Locale.ROOT, "The required field(s) %s in ServiceProfileRequest is not found in the empty JSON string", ServiceProfileRequest.openapiRequiredFields.toString()));
         }
       }
-
-      // check to make sure all required properties/fields are present in the JSON string
-      for (String requiredField : ServiceProfileRequest.openapiRequiredFields) {
-        if (jsonElement.getAsJsonObject().get(requiredField) == null) {
-          throw new IllegalArgumentException(String.format(Locale.ROOT, "The required field `%s` is not found in the JSON string: %s", requiredField, jsonElement.toString()));
-        }
-      }
         JsonObject jsonObj = jsonElement.getAsJsonObject();
-      // validate the optional field `project`
-      if (jsonObj.get("project") != null && !jsonObj.get("project").isJsonNull()) {
-        Project.validateJsonElement(jsonObj.get("project"));
-      }
       if ((jsonObj.get("href") != null && !jsonObj.get("href").isJsonNull()) && !jsonObj.get("href").isJsonPrimitive()) {
         throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `href` to be a primitive type in the JSON string but got `%s`", jsonObj.get("href").toString()));
       }
-      // validate the required field `type`
-      ServiceProfileTypeEnum.validateJsonElement(jsonObj.get("type"));
-      if (!jsonObj.get("name").isJsonPrimitive()) {
+      // validate the optional field `type`
+      if (jsonObj.get("type") != null && !jsonObj.get("type").isJsonNull()) {
+        ServiceProfileTypeEnum.validateJsonElement(jsonObj.get("type"));
+      }
+      if ((jsonObj.get("name") != null && !jsonObj.get("name").isJsonNull()) && !jsonObj.get("name").isJsonPrimitive()) {
         throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `name` to be a primitive type in the JSON string but got `%s`", jsonObj.get("name").toString()));
       }
       if ((jsonObj.get("uuid") != null && !jsonObj.get("uuid").isJsonNull()) && !jsonObj.get("uuid").isJsonPrimitive()) {
         throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `uuid` to be a primitive type in the JSON string but got `%s`", jsonObj.get("uuid").toString()));
       }
-      if (!jsonObj.get("description").isJsonPrimitive()) {
+      if ((jsonObj.get("description") != null && !jsonObj.get("description").isJsonNull()) && !jsonObj.get("description").isJsonPrimitive()) {
         throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `description` to be a primitive type in the JSON string but got `%s`", jsonObj.get("description").toString()));
       }
       if (jsonObj.get("notifications") != null && !jsonObj.get("notifications").isJsonNull()) {
@@ -902,6 +892,14 @@ public class ServiceProfileRequest {
       }
       if ((jsonObj.get("projectId") != null && !jsonObj.get("projectId").isJsonNull()) && !jsonObj.get("projectId").isJsonPrimitive()) {
         throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `projectId` to be a primitive type in the JSON string but got `%s`", jsonObj.get("projectId").toString()));
+      }
+      // validate the optional field `lastMileConfig`
+      if (jsonObj.get("lastMileConfig") != null && !jsonObj.get("lastMileConfig").isJsonNull()) {
+        ServiceProfileLastMileConfig.validateJsonElement(jsonObj.get("lastMileConfig"));
+      }
+      // validate the optional field `project`
+      if (jsonObj.get("project") != null && !jsonObj.get("project").isJsonNull()) {
+        Project.validateJsonElement(jsonObj.get("project"));
       }
   }
 

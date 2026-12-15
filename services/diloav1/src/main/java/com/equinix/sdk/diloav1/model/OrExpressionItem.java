@@ -12,7 +12,6 @@
 package com.equinix.sdk.diloav1.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.equinix.sdk.diloav1.model.Expression;
 import com.equinix.sdk.diloav1.model.LoaCriterion;
 import com.google.gson.TypeAdapter;
@@ -37,7 +36,6 @@ import java.util.HashSet;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
-import java.util.Locale;
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
@@ -117,7 +115,7 @@ public class OrExpressionItem extends AbstractOpenApiSchema {
                         log.log(Level.FINER, "Input data matches schema 'Expression'");
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for Expression failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for Expression failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'Expression'", e);
                     }
                     // deserialize LoaCriterion
@@ -129,7 +127,7 @@ public class OrExpressionItem extends AbstractOpenApiSchema {
                         log.log(Level.FINER, "Input data matches schema 'LoaCriterion'");
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for LoaCriterion failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for LoaCriterion failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'LoaCriterion'", e);
                     }
 
@@ -139,7 +137,7 @@ public class OrExpressionItem extends AbstractOpenApiSchema {
                         return ret;
                     }
 
-                    throw new IOException(String.format(Locale.ROOT, "Failed deserialization for OrExpressionItem: %d classes match result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", match, errorMessages, jsonElement.toString()));
+                    throw new IOException(String.format(java.util.Locale.ROOT, "Failed deserialization for OrExpressionItem: %d classes match result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", match, errorMessages, jsonElement.toString()));
                 }
             }.nullSafe();
         }
@@ -208,6 +206,7 @@ public class OrExpressionItem extends AbstractOpenApiSchema {
      * @return The actual instance of `Expression`
      * @throws ClassCastException if the instance is not `Expression`
      */
+    @SuppressWarnings("unchecked")
     public Expression getExpression() throws ClassCastException {
         return (Expression)super.getActualInstance();
     }
@@ -219,6 +218,7 @@ public class OrExpressionItem extends AbstractOpenApiSchema {
      * @return The actual instance of `LoaCriterion`
      * @throws ClassCastException if the instance is not `LoaCriterion`
      */
+    @SuppressWarnings("unchecked")
     public LoaCriterion getLoaCriterion() throws ClassCastException {
         return (LoaCriterion)super.getActualInstance();
     }
@@ -238,7 +238,7 @@ public class OrExpressionItem extends AbstractOpenApiSchema {
             Expression.validateJsonElement(jsonElement);
             validCount++;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for Expression failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for Expression failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         // validate the json string with LoaCriterion
@@ -246,11 +246,11 @@ public class OrExpressionItem extends AbstractOpenApiSchema {
             LoaCriterion.validateJsonElement(jsonElement);
             validCount++;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for LoaCriterion failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for LoaCriterion failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         if (validCount != 1) {
-            throw new IOException(String.format(Locale.ROOT, "The JSON string is invalid for OrExpressionItem with oneOf schemas: Expression, LoaCriterion. %d class(es) match the result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", validCount, errorMessages, jsonElement.toString()));
+            throw new IOException(String.format(java.util.Locale.ROOT, "The JSON string is invalid for OrExpressionItem with oneOf schemas: Expression, LoaCriterion. %d class(es) match the result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", validCount, errorMessages, jsonElement.toString()));
         }
     }
 

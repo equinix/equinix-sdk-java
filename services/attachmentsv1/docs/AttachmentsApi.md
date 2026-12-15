@@ -312,7 +312,7 @@ public class Example {
     String authorization = "authorization_example"; // String | Specify the Access token with prefix 'Bearer '.
     Integer offset = 0; // Integer | Page number to skip the results
     Integer limit = 20; // Integer | Number of expected records in the response
-    Set<String> attachmentIds = Arrays.asList(); // Set<String> | Comma separated attachment ids to search
+    Set<String> attachmentIds = new LinkedHashSet<>(); // Set<String> | Comma separated attachment ids to search
     try {
       Records result = apiInstance.getAttachments(authorization, offset, limit, attachmentIds);
       System.out.println(result);

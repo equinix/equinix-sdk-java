@@ -12,7 +12,6 @@
 package com.equinix.sdk.internetaccessv2.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.equinix.sdk.internetaccessv2.model.IpBlockReadModelIpv4;
 import com.equinix.sdk.internetaccessv2.model.RoutingProtocolCustomerRouteIpv4PA;
 import com.equinix.sdk.internetaccessv2.model.RoutingProtocolCustomerRouteIpv4PI;
@@ -36,7 +35,6 @@ import java.util.HashSet;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
-import java.util.Locale;
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
@@ -116,7 +114,7 @@ public class RoutingProtocolCustomerRouteIpv4 extends AbstractOpenApiSchema {
                         log.log(Level.FINER, "Input data matches schema 'RoutingProtocolCustomerRouteIpv4PA'");
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for RoutingProtocolCustomerRouteIpv4PA failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for RoutingProtocolCustomerRouteIpv4PA failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'RoutingProtocolCustomerRouteIpv4PA'", e);
                     }
                     // deserialize RoutingProtocolCustomerRouteIpv4PI
@@ -128,7 +126,7 @@ public class RoutingProtocolCustomerRouteIpv4 extends AbstractOpenApiSchema {
                         log.log(Level.FINER, "Input data matches schema 'RoutingProtocolCustomerRouteIpv4PI'");
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for RoutingProtocolCustomerRouteIpv4PI failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for RoutingProtocolCustomerRouteIpv4PI failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'RoutingProtocolCustomerRouteIpv4PI'", e);
                     }
 
@@ -138,7 +136,7 @@ public class RoutingProtocolCustomerRouteIpv4 extends AbstractOpenApiSchema {
                         return ret;
                     }
 
-                    throw new IOException(String.format(Locale.ROOT, "Failed deserialization for RoutingProtocolCustomerRouteIpv4: %d classes match result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", match, errorMessages, jsonElement.toString()));
+                    throw new IOException(String.format(java.util.Locale.ROOT, "Failed deserialization for RoutingProtocolCustomerRouteIpv4: %d classes match result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", match, errorMessages, jsonElement.toString()));
                 }
             }.nullSafe();
         }
@@ -207,6 +205,7 @@ public class RoutingProtocolCustomerRouteIpv4 extends AbstractOpenApiSchema {
      * @return The actual instance of `RoutingProtocolCustomerRouteIpv4PA`
      * @throws ClassCastException if the instance is not `RoutingProtocolCustomerRouteIpv4PA`
      */
+    @SuppressWarnings("unchecked")
     public RoutingProtocolCustomerRouteIpv4PA getRoutingProtocolCustomerRouteIpv4PA() throws ClassCastException {
         return (RoutingProtocolCustomerRouteIpv4PA)super.getActualInstance();
     }
@@ -218,6 +217,7 @@ public class RoutingProtocolCustomerRouteIpv4 extends AbstractOpenApiSchema {
      * @return The actual instance of `RoutingProtocolCustomerRouteIpv4PI`
      * @throws ClassCastException if the instance is not `RoutingProtocolCustomerRouteIpv4PI`
      */
+    @SuppressWarnings("unchecked")
     public RoutingProtocolCustomerRouteIpv4PI getRoutingProtocolCustomerRouteIpv4PI() throws ClassCastException {
         return (RoutingProtocolCustomerRouteIpv4PI)super.getActualInstance();
     }
@@ -237,7 +237,7 @@ public class RoutingProtocolCustomerRouteIpv4 extends AbstractOpenApiSchema {
             RoutingProtocolCustomerRouteIpv4PA.validateJsonElement(jsonElement);
             validCount++;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for RoutingProtocolCustomerRouteIpv4PA failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for RoutingProtocolCustomerRouteIpv4PA failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         // validate the json string with RoutingProtocolCustomerRouteIpv4PI
@@ -245,11 +245,11 @@ public class RoutingProtocolCustomerRouteIpv4 extends AbstractOpenApiSchema {
             RoutingProtocolCustomerRouteIpv4PI.validateJsonElement(jsonElement);
             validCount++;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for RoutingProtocolCustomerRouteIpv4PI failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for RoutingProtocolCustomerRouteIpv4PI failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         if (validCount != 1) {
-            throw new IOException(String.format(Locale.ROOT, "The JSON string is invalid for RoutingProtocolCustomerRouteIpv4 with oneOf schemas: RoutingProtocolCustomerRouteIpv4PA, RoutingProtocolCustomerRouteIpv4PI. %d class(es) match the result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", validCount, errorMessages, jsonElement.toString()));
+            throw new IOException(String.format(java.util.Locale.ROOT, "The JSON string is invalid for RoutingProtocolCustomerRouteIpv4 with oneOf schemas: RoutingProtocolCustomerRouteIpv4PA, RoutingProtocolCustomerRouteIpv4PI. %d class(es) match the result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", validCount, errorMessages, jsonElement.toString()));
         }
     }
 

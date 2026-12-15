@@ -12,7 +12,6 @@
 package com.equinix.sdk.fabricv4.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.equinix.sdk.fabricv4.model.CompanyProfileSearchFieldName;
 import com.equinix.sdk.fabricv4.model.CompanyProfileSearchOrFilter;
 import com.equinix.sdk.fabricv4.model.CompanyProfileSearchSimpleExpression;
@@ -39,7 +38,6 @@ import java.util.HashSet;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
-import java.util.Locale;
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
@@ -119,7 +117,7 @@ public class CompanyProfileSearchFilter extends AbstractOpenApiSchema {
                         log.log(Level.FINER, "Input data matches schema 'CompanyProfileSearchSimpleExpression'");
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for CompanyProfileSearchSimpleExpression failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for CompanyProfileSearchSimpleExpression failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'CompanyProfileSearchSimpleExpression'", e);
                     }
                     // deserialize CompanyProfileSearchOrFilter
@@ -131,7 +129,7 @@ public class CompanyProfileSearchFilter extends AbstractOpenApiSchema {
                         log.log(Level.FINER, "Input data matches schema 'CompanyProfileSearchOrFilter'");
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for CompanyProfileSearchOrFilter failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for CompanyProfileSearchOrFilter failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'CompanyProfileSearchOrFilter'", e);
                     }
 
@@ -141,7 +139,7 @@ public class CompanyProfileSearchFilter extends AbstractOpenApiSchema {
                         return ret;
                     }
 
-                    throw new IOException(String.format(Locale.ROOT, "Failed deserialization for CompanyProfileSearchFilter: %d classes match result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", match, errorMessages, jsonElement.toString()));
+                    throw new IOException(String.format(java.util.Locale.ROOT, "Failed deserialization for CompanyProfileSearchFilter: %d classes match result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", match, errorMessages, jsonElement.toString()));
                 }
             }.nullSafe();
         }
@@ -210,6 +208,7 @@ public class CompanyProfileSearchFilter extends AbstractOpenApiSchema {
      * @return The actual instance of `CompanyProfileSearchSimpleExpression`
      * @throws ClassCastException if the instance is not `CompanyProfileSearchSimpleExpression`
      */
+    @SuppressWarnings("unchecked")
     public CompanyProfileSearchSimpleExpression getCompanyProfileSearchSimpleExpression() throws ClassCastException {
         return (CompanyProfileSearchSimpleExpression)super.getActualInstance();
     }
@@ -221,6 +220,7 @@ public class CompanyProfileSearchFilter extends AbstractOpenApiSchema {
      * @return The actual instance of `CompanyProfileSearchOrFilter`
      * @throws ClassCastException if the instance is not `CompanyProfileSearchOrFilter`
      */
+    @SuppressWarnings("unchecked")
     public CompanyProfileSearchOrFilter getCompanyProfileSearchOrFilter() throws ClassCastException {
         return (CompanyProfileSearchOrFilter)super.getActualInstance();
     }
@@ -240,7 +240,7 @@ public class CompanyProfileSearchFilter extends AbstractOpenApiSchema {
             CompanyProfileSearchSimpleExpression.validateJsonElement(jsonElement);
             validCount++;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for CompanyProfileSearchSimpleExpression failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for CompanyProfileSearchSimpleExpression failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         // validate the json string with CompanyProfileSearchOrFilter
@@ -248,11 +248,11 @@ public class CompanyProfileSearchFilter extends AbstractOpenApiSchema {
             CompanyProfileSearchOrFilter.validateJsonElement(jsonElement);
             validCount++;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for CompanyProfileSearchOrFilter failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for CompanyProfileSearchOrFilter failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         if (validCount != 1) {
-            throw new IOException(String.format(Locale.ROOT, "The JSON string is invalid for CompanyProfileSearchFilter with oneOf schemas: CompanyProfileSearchOrFilter, CompanyProfileSearchSimpleExpression. %d class(es) match the result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", validCount, errorMessages, jsonElement.toString()));
+            throw new IOException(String.format(java.util.Locale.ROOT, "The JSON string is invalid for CompanyProfileSearchFilter with oneOf schemas: CompanyProfileSearchOrFilter, CompanyProfileSearchSimpleExpression. %d class(es) match the result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", validCount, errorMessages, jsonElement.toString()));
         }
     }
 

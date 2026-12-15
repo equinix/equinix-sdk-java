@@ -12,7 +12,6 @@
 package com.equinix.sdk.fabricv4.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.equinix.sdk.fabricv4.model.AppDomainType;
 import com.equinix.sdk.fabricv4.model.AppLinkAttachState;
 import com.equinix.sdk.fabricv4.model.Changelog;

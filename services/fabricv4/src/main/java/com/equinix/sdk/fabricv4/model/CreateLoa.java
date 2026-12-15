@@ -12,7 +12,6 @@
 package com.equinix.sdk.fabricv4.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.equinix.sdk.fabricv4.model.IssueLoa;
 import com.equinix.sdk.fabricv4.model.LoaDemarcationPoint;
 import com.equinix.sdk.fabricv4.model.LoaIssuer;
@@ -42,7 +41,6 @@ import java.util.HashSet;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
-import java.util.Locale;
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
@@ -122,7 +120,7 @@ public class CreateLoa extends AbstractOpenApiSchema {
                         log.log(Level.FINER, "Input data matches schema 'IssueLoa'");
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for IssueLoa failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for IssueLoa failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'IssueLoa'", e);
                     }
                     // deserialize RequestLoa
@@ -134,7 +132,7 @@ public class CreateLoa extends AbstractOpenApiSchema {
                         log.log(Level.FINER, "Input data matches schema 'RequestLoa'");
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for RequestLoa failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for RequestLoa failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'RequestLoa'", e);
                     }
 
@@ -144,7 +142,7 @@ public class CreateLoa extends AbstractOpenApiSchema {
                         return ret;
                     }
 
-                    throw new IOException(String.format(Locale.ROOT, "Failed deserialization for CreateLoa: %d classes match result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", match, errorMessages, jsonElement.toString()));
+                    throw new IOException(String.format(java.util.Locale.ROOT, "Failed deserialization for CreateLoa: %d classes match result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", match, errorMessages, jsonElement.toString()));
                 }
             }.nullSafe();
         }
@@ -213,6 +211,7 @@ public class CreateLoa extends AbstractOpenApiSchema {
      * @return The actual instance of `IssueLoa`
      * @throws ClassCastException if the instance is not `IssueLoa`
      */
+    @SuppressWarnings("unchecked")
     public IssueLoa getIssueLoa() throws ClassCastException {
         return (IssueLoa)super.getActualInstance();
     }
@@ -224,6 +223,7 @@ public class CreateLoa extends AbstractOpenApiSchema {
      * @return The actual instance of `RequestLoa`
      * @throws ClassCastException if the instance is not `RequestLoa`
      */
+    @SuppressWarnings("unchecked")
     public RequestLoa getRequestLoa() throws ClassCastException {
         return (RequestLoa)super.getActualInstance();
     }
@@ -243,7 +243,7 @@ public class CreateLoa extends AbstractOpenApiSchema {
             IssueLoa.validateJsonElement(jsonElement);
             validCount++;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for IssueLoa failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for IssueLoa failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         // validate the json string with RequestLoa
@@ -251,11 +251,11 @@ public class CreateLoa extends AbstractOpenApiSchema {
             RequestLoa.validateJsonElement(jsonElement);
             validCount++;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for RequestLoa failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for RequestLoa failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         if (validCount != 1) {
-            throw new IOException(String.format(Locale.ROOT, "The JSON string is invalid for CreateLoa with oneOf schemas: IssueLoa, RequestLoa. %d class(es) match the result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", validCount, errorMessages, jsonElement.toString()));
+            throw new IOException(String.format(java.util.Locale.ROOT, "The JSON string is invalid for CreateLoa with oneOf schemas: IssueLoa, RequestLoa. %d class(es) match the result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", validCount, errorMessages, jsonElement.toString()));
         }
     }
 

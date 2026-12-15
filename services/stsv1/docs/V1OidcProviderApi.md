@@ -186,7 +186,7 @@ public class Example {
     String projectId = "projectId_example"; // String | Globally unique identifier of a project. Callers may URL encode this value.
     Boolean includeSuspended = false; // Boolean | When true, include suspended OIDC providers in the results.
     String pageToken = "pageToken_example"; // String | Opaque token identifying the page of results to retrieve.
-    Integer pageSize = 56; // Integer | Maximum number of results to return per page.
+    Integer pageSize = 100; // Integer | Maximum number of results to return per page.
     try {
       OIDCProviderPage result = apiInstance.pageOidcProviders(projectId, includeSuspended, pageToken, pageSize);
       System.out.println(result);
@@ -208,7 +208,7 @@ public class Example {
 | **projectId** | **String**| Globally unique identifier of a project. Callers may URL encode this value. | |
 | **includeSuspended** | **Boolean**| When true, include suspended OIDC providers in the results. | [optional] |
 | **pageToken** | **String**| Opaque token identifying the page of results to retrieve. | [optional] |
-| **pageSize** | **Integer**| Maximum number of results to return per page. | [optional] |
+| **pageSize** | [**Integer**](.md)| Maximum number of results to return per page. | [optional] [default to 100] |
 
 ### Return type
 

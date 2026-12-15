@@ -2,7 +2,7 @@
 
 Scheduling Work Visits
 - API version: 2.0
-  - Generator version: 7.16.0
+  - Generator version: 7.22.0
 
 Work visits can be scheduled at the request of the customer. This service can only be scheduled by a user with IBX Access Services ordering permission. Work visits are only applicable for visits up to 14 days long. Please note that work visits that exceed 14 days require Security Access approval instead. 
 

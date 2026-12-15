@@ -12,7 +12,6 @@
 package com.equinix.sdk.fabricv4.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.equinix.sdk.fabricv4.model.LoaIssuer;
 import com.equinix.sdk.fabricv4.model.LoaLocation;
 import com.equinix.sdk.fabricv4.model.LoaProductType;

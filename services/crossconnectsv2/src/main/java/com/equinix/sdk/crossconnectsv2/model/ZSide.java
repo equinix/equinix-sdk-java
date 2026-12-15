@@ -12,7 +12,6 @@
 package com.equinix.sdk.crossconnectsv2.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.equinix.sdk.crossconnectsv2.model.ConnectorTypes;
 import com.equinix.sdk.crossconnectsv2.model.PatchPanel;
 import com.equinix.sdk.crossconnectsv2.model.ZSideWithLOA;
@@ -37,7 +36,6 @@ import java.util.HashSet;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
-import java.util.Locale;
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
@@ -117,7 +115,7 @@ public class ZSide extends AbstractOpenApiSchema {
                         log.log(Level.FINER, "Input data matches schema 'ZSideWithLOA'");
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for ZSideWithLOA failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for ZSideWithLOA failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'ZSideWithLOA'", e);
                     }
                     // deserialize ZSideWithPatchPanel
@@ -129,7 +127,7 @@ public class ZSide extends AbstractOpenApiSchema {
                         log.log(Level.FINER, "Input data matches schema 'ZSideWithPatchPanel'");
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for ZSideWithPatchPanel failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for ZSideWithPatchPanel failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'ZSideWithPatchPanel'", e);
                     }
 
@@ -139,7 +137,7 @@ public class ZSide extends AbstractOpenApiSchema {
                         return ret;
                     }
 
-                    throw new IOException(String.format(Locale.ROOT, "Failed deserialization for ZSide: %d classes match result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", match, errorMessages, jsonElement.toString()));
+                    throw new IOException(String.format(java.util.Locale.ROOT, "Failed deserialization for ZSide: %d classes match result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", match, errorMessages, jsonElement.toString()));
                 }
             }.nullSafe();
         }
@@ -208,6 +206,7 @@ public class ZSide extends AbstractOpenApiSchema {
      * @return The actual instance of `ZSideWithLOA`
      * @throws ClassCastException if the instance is not `ZSideWithLOA`
      */
+    @SuppressWarnings("unchecked")
     public ZSideWithLOA getZSideWithLOA() throws ClassCastException {
         return (ZSideWithLOA)super.getActualInstance();
     }
@@ -219,6 +218,7 @@ public class ZSide extends AbstractOpenApiSchema {
      * @return The actual instance of `ZSideWithPatchPanel`
      * @throws ClassCastException if the instance is not `ZSideWithPatchPanel`
      */
+    @SuppressWarnings("unchecked")
     public ZSideWithPatchPanel getZSideWithPatchPanel() throws ClassCastException {
         return (ZSideWithPatchPanel)super.getActualInstance();
     }
@@ -238,7 +238,7 @@ public class ZSide extends AbstractOpenApiSchema {
             ZSideWithLOA.validateJsonElement(jsonElement);
             validCount++;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for ZSideWithLOA failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for ZSideWithLOA failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         // validate the json string with ZSideWithPatchPanel
@@ -246,11 +246,11 @@ public class ZSide extends AbstractOpenApiSchema {
             ZSideWithPatchPanel.validateJsonElement(jsonElement);
             validCount++;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for ZSideWithPatchPanel failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for ZSideWithPatchPanel failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         if (validCount != 1) {
-            throw new IOException(String.format(Locale.ROOT, "The JSON string is invalid for ZSide with oneOf schemas: ZSideWithLOA, ZSideWithPatchPanel. %d class(es) match the result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", validCount, errorMessages, jsonElement.toString()));
+            throw new IOException(String.format(java.util.Locale.ROOT, "The JSON string is invalid for ZSide with oneOf schemas: ZSideWithLOA, ZSideWithPatchPanel. %d class(es) match the result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", validCount, errorMessages, jsonElement.toString()));
         }
     }
 

@@ -2,7 +2,7 @@
 
 Shipment
 - API version: 1.0
-  - Generator version: 7.16.0
+  - Generator version: 7.22.0
 
 To submit a Shipment order.
 

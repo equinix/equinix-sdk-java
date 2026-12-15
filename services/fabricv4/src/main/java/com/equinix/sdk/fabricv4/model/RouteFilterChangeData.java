@@ -12,7 +12,6 @@
 package com.equinix.sdk.fabricv4.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.equinix.sdk.fabricv4.model.RouteFiltersChangeOperation;
 import com.google.gson.TypeAdapter;
 import com.google.gson.annotations.JsonAdapter;
@@ -49,10 +48,85 @@ import java.util.Locale;
 import com.equinix.sdk.fabricv4.JSON;
 
 /**
- * Current state of latest route filter change
+ * RouteFilterChangeData
  */
 
 public class RouteFilterChangeData {
+  public static final String SERIALIZED_NAME_UUID = "uuid";
+  @SerializedName(SERIALIZED_NAME_UUID)
+  @javax.annotation.Nonnull
+  private String uuid;
+
+  /**
+   * Type of change
+   */
+  @JsonAdapter(TypeEnum.Adapter.class)
+  public enum TypeEnum {
+    IPV4_PREFIX_FILTER_UPDATE("BGP_IPv4_PREFIX_FILTER_UPDATE"),
+    
+    IPV4_PREFIX_FILTER_CREATION("BGP_IPv4_PREFIX_FILTER_CREATION"),
+    
+    IPV4_PREFIX_FILTER_DELETION("BGP_IPv4_PREFIX_FILTER_DELETION"),
+    
+    IPV6_PREFIX_FILTER_UPDATE("BGP_IPv6_PREFIX_FILTER_UPDATE"),
+    
+    IPV6_PREFIX_FILTER_CREATION("BGP_IPv6_PREFIX_FILTER_CREATION"),
+    
+    IPV6_PREFIX_FILTER_DELETION("BGP_IPv6_PREFIX_FILTER_DELETION");
+
+    private String value;
+
+    TypeEnum(String value) {
+      this.value = value;
+    }
+
+    public String getValue() {
+      return value;
+    }
+
+    @Override
+    public String toString() {
+      return String.valueOf(value);
+    }
+
+    public static TypeEnum fromValue(String value) {
+      for (TypeEnum b : TypeEnum.values()) {
+        if (b.value.equals(value)) {
+          return b;
+        }
+      }
+      throw new IllegalArgumentException("Unexpected value '" + value + "'");
+    }
+
+    public static class Adapter extends TypeAdapter<TypeEnum> {
+      @Override
+      public void write(final JsonWriter jsonWriter, final TypeEnum enumeration) throws IOException {
+        jsonWriter.value(enumeration.getValue());
+      }
+
+      @Override
+      public TypeEnum read(final JsonReader jsonReader) throws IOException {
+        String value =  jsonReader.nextString();
+        return TypeEnum.fromValue(value);
+      }
+    }
+
+    public static void validateJsonElement(JsonElement jsonElement) throws IOException {
+      String value = jsonElement.getAsString();
+      TypeEnum.fromValue(value);
+    }
+  }
+
+  public static final String SERIALIZED_NAME_TYPE = "type";
+  @SerializedName(SERIALIZED_NAME_TYPE)
+  @javax.annotation.Nonnull
+  private TypeEnum type;
+
+  public static final String SERIALIZED_NAME_HREF = "href";
+  @SerializedName(SERIALIZED_NAME_HREF)
+  @javax.annotation.Nullable
+  private URI href;
+
   /**
    * Current outcome of the change flow
    */
@@ -142,83 +216,65 @@ public class RouteFilterChangeData {
   @javax.annotation.Nullable
   private RouteFiltersChangeOperation data;
 
-  public static final String SERIALIZED_NAME_UUID = "uuid";
-  @SerializedName(SERIALIZED_NAME_UUID)
+  public RouteFilterChangeData() {
+  }
+
+  public RouteFilterChangeData uuid(@javax.annotation.Nonnull String uuid) {
+    this.uuid = uuid;
+    return this;
+  }
+
+  /**
+   * Uniquely identifies a change
+   * @return uuid
+   */
   @javax.annotation.Nonnull
-  private String uuid;
+  public String getUuid() {
+    return uuid;
+  }
+
+  public void setUuid(@javax.annotation.Nonnull String uuid) {
+    this.uuid = uuid;
+  }
+
+
+  public RouteFilterChangeData type(@javax.annotation.Nonnull TypeEnum type) {
+    this.type = type;
+    return this;
+  }
 
   /**
    * Type of change
+   * @return type
    */
-  @JsonAdapter(TypeEnum.Adapter.class)
-  public enum TypeEnum {
-    IPV4_PREFIX_FILTER_UPDATE("BGP_IPv4_PREFIX_FILTER_UPDATE"),
-    
-    IPV4_PREFIX_FILTER_CREATION("BGP_IPv4_PREFIX_FILTER_CREATION"),
-    
-    IPV4_PREFIX_FILTER_DELETION("BGP_IPv4_PREFIX_FILTER_DELETION"),
-    
-    IPV6_PREFIX_FILTER_UPDATE("BGP_IPv6_PREFIX_FILTER_UPDATE"),
-    
-    IPV6_PREFIX_FILTER_CREATION("BGP_IPv6_PREFIX_FILTER_CREATION"),
-    
-    IPV6_PREFIX_FILTER_DELETION("BGP_IPv6_PREFIX_FILTER_DELETION");
-
-    private String value;
-
-    TypeEnum(String value) {
-      this.value = value;
-    }
-
-    public String getValue() {
-      return value;
-    }
-
-    @Override
-    public String toString() {
-      return String.valueOf(value);
-    }
-
-    public static TypeEnum fromValue(String value) {
-      for (TypeEnum b : TypeEnum.values()) {
-        if (b.value.equals(value)) {
-          return b;
-        }
-      }
-      throw new IllegalArgumentException("Unexpected value '" + value + "'");
-    }
-
-    public static class Adapter extends TypeAdapter<TypeEnum> {
-      @Override
-      public void write(final JsonWriter jsonWriter, final TypeEnum enumeration) throws IOException {
-        jsonWriter.value(enumeration.getValue());
-      }
-
-      @Override
-      public TypeEnum read(final JsonReader jsonReader) throws IOException {
-        String value =  jsonReader.nextString();
-        return TypeEnum.fromValue(value);
-      }
-    }
-
-    public static void validateJsonElement(JsonElement jsonElement) throws IOException {
-      String value = jsonElement.getAsString();
-      TypeEnum.fromValue(value);
-    }
-  }
-
-  public static final String SERIALIZED_NAME_TYPE = "type";
-  @SerializedName(SERIALIZED_NAME_TYPE)
   @javax.annotation.Nonnull
-  private TypeEnum type;
-
-  public static final String SERIALIZED_NAME_HREF = "href";
-  @SerializedName(SERIALIZED_NAME_HREF)
-  @javax.annotation.Nullable
-  private URI href;
-
-  public RouteFilterChangeData() {
+  public TypeEnum getType() {
+    return type;
   }
+
+  public void setType(@javax.annotation.Nonnull TypeEnum type) {
+    this.type = type;
+  }
+
+
+  public RouteFilterChangeData href(@javax.annotation.Nullable URI href) {
+    this.href = href;
+    return this;
+  }
+
+  /**
+   * Route filter change URI
+   * @return href
+   */
+  @javax.annotation.Nullable
+  public URI getHref() {
+    return href;
+  }
+
+  public void setHref(@javax.annotation.Nullable URI href) {
+    this.href = href;
+  }
+
 
   public RouteFilterChangeData status(@javax.annotation.Nullable StatusEnum status) {
     this.status = status;
@@ -352,63 +408,6 @@ public class RouteFilterChangeData {
     this.data = data;
   }
 
-
-  public RouteFilterChangeData uuid(@javax.annotation.Nonnull String uuid) {
-    this.uuid = uuid;
-    return this;
-  }
-
-  /**
-   * Uniquely identifies a change
-   * @return uuid
-   */
-  @javax.annotation.Nonnull
-  public String getUuid() {
-    return uuid;
-  }
-
-  public void setUuid(@javax.annotation.Nonnull String uuid) {
-    this.uuid = uuid;
-  }
-
-
-  public RouteFilterChangeData type(@javax.annotation.Nonnull TypeEnum type) {
-    this.type = type;
-    return this;
-  }
-
-  /**
-   * Type of change
-   * @return type
-   */
-  @javax.annotation.Nonnull
-  public TypeEnum getType() {
-    return type;
-  }
-
-  public void setType(@javax.annotation.Nonnull TypeEnum type) {
-    this.type = type;
-  }
-
-
-  public RouteFilterChangeData href(@javax.annotation.Nullable URI href) {
-    this.href = href;
-    return this;
-  }
-
-  /**
-   * Route filter change URI
-   * @return href
-   */
-  @javax.annotation.Nullable
-  public URI getHref() {
-    return href;
-  }
-
-  public void setHref(@javax.annotation.Nullable URI href) {
-    this.href = href;
-  }
-
   /**
    * A container for additional, undeclared properties.
    * This is a holder for any undeclared properties as specified with
@@ -464,28 +463,31 @@ public class RouteFilterChangeData {
       return false;
     }
     RouteFilterChangeData routeFilterChangeData = (RouteFilterChangeData) o;
-    return Objects.equals(this.status, routeFilterChangeData.status) &&
+    return Objects.equals(this.uuid, routeFilterChangeData.uuid) &&
+        Objects.equals(this.type, routeFilterChangeData.type) &&
+        Objects.equals(this.href, routeFilterChangeData.href) &&
+        Objects.equals(this.status, routeFilterChangeData.status) &&
         Objects.equals(this.createdBy, routeFilterChangeData.createdBy) &&
         Objects.equals(this.createdDateTime, routeFilterChangeData.createdDateTime) &&
         Objects.equals(this.updatedBy, routeFilterChangeData.updatedBy) &&
         Objects.equals(this.updatedDateTime, routeFilterChangeData.updatedDateTime) &&
         Objects.equals(this.information, routeFilterChangeData.information) &&
-        Objects.equals(this.data, routeFilterChangeData.data) &&
-        Objects.equals(this.uuid, routeFilterChangeData.uuid) &&
-        Objects.equals(this.type, routeFilterChangeData.type) &&
-        Objects.equals(this.href, routeFilterChangeData.href)&&
+        Objects.equals(this.data, routeFilterChangeData.data)&&
         Objects.equals(this.additionalProperties, routeFilterChangeData.additionalProperties);
   }
 
   @Override
   public int hashCode() {
-    return Objects.hash(status, createdBy, createdDateTime, updatedBy, updatedDateTime, information, data, uuid, type, href, additionalProperties);
+    return Objects.hash(uuid, type, href, status, createdBy, createdDateTime, updatedBy, updatedDateTime, information, data, additionalProperties);
   }
 
   @Override
   public String toString() {
     StringBuilder sb = new StringBuilder();
     sb.append("class RouteFilterChangeData {\n");
+    sb.append("    uuid: ").append(toIndentedString(uuid)).append("\n");
+    sb.append("    type: ").append(toIndentedString(type)).append("\n");
+    sb.append("    href: ").append(toIndentedString(href)).append("\n");
     sb.append("    status: ").append(toIndentedString(status)).append("\n");
     sb.append("    createdBy: ").append(toIndentedString(createdBy)).append("\n");
     sb.append("    createdDateTime: ").append(toIndentedString(createdDateTime)).append("\n");
@@ -493,9 +495,6 @@ public class RouteFilterChangeData {
     sb.append("    updatedDateTime: ").append(toIndentedString(updatedDateTime)).append("\n");
     sb.append("    information: ").append(toIndentedString(information)).append("\n");
     sb.append("    data: ").append(toIndentedString(data)).append("\n");
-    sb.append("    uuid: ").append(toIndentedString(uuid)).append("\n");
-    sb.append("    type: ").append(toIndentedString(type)).append("\n");
-    sb.append("    href: ").append(toIndentedString(href)).append("\n");
     sb.append("    additionalProperties: ").append(toIndentedString(additionalProperties)).append("\n");
     sb.append("}");
     return sb.toString();
@@ -518,7 +517,7 @@ public class RouteFilterChangeData {
 
   static {
     // a set of all properties/fields (JSON key names)
-    openapiFields = new HashSet<String>(Arrays.asList("uuid", "type", "href"));
+    openapiFields = new HashSet<String>(Arrays.asList("uuid", "type", "href", "status", "createdBy", "createdDateTime", "updatedBy", "updatedDateTime", "information", "data"));
 
     // a set of required properties/fields (JSON key names)
     openapiRequiredFields = new HashSet<String>(Arrays.asList("uuid", "type"));
@@ -544,6 +543,17 @@ public class RouteFilterChangeData {
         }
       }
         JsonObject jsonObj = jsonElement.getAsJsonObject();
+      if (!jsonObj.get("uuid").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `uuid` to be a primitive type in the JSON string but got `%s`", jsonObj.get("uuid").toString()));
+      }
+      if (!jsonObj.get("type").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `type` to be a primitive type in the JSON string but got `%s`", jsonObj.get("type").toString()));
+      }
+      // validate the required field `type`
+      TypeEnum.validateJsonElement(jsonObj.get("type"));
+      if ((jsonObj.get("href") != null && !jsonObj.get("href").isJsonNull()) && !jsonObj.get("href").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `href` to be a primitive type in the JSON string but got `%s`", jsonObj.get("href").toString()));
+      }
       if ((jsonObj.get("status") != null && !jsonObj.get("status").isJsonNull()) && !jsonObj.get("status").isJsonPrimitive()) {
         throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `status` to be a primitive type in the JSON string but got `%s`", jsonObj.get("status").toString()));
       }
@@ -563,17 +573,6 @@ public class RouteFilterChangeData {
       // validate the optional field `data`
       if (jsonObj.get("data") != null && !jsonObj.get("data").isJsonNull()) {
         RouteFiltersChangeOperation.validateJsonElement(jsonObj.get("data"));
-      }
-      if (!jsonObj.get("uuid").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `uuid` to be a primitive type in the JSON string but got `%s`", jsonObj.get("uuid").toString()));
-      }
-      if (!jsonObj.get("type").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `type` to be a primitive type in the JSON string but got `%s`", jsonObj.get("type").toString()));
-      }
-      // validate the required field `type`
-      TypeEnum.validateJsonElement(jsonObj.get("type"));
-      if ((jsonObj.get("href") != null && !jsonObj.get("href").isJsonNull()) && !jsonObj.get("href").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `href` to be a primitive type in the JSON string but got `%s`", jsonObj.get("href").toString()));
       }
   }
 

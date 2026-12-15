@@ -2,7 +2,7 @@
 
 Platform Billing Account APIs
 - API version: 2.0.0
-  - Generator version: 7.16.0
+  - Generator version: 7.22.0
 
 API Documentation for BAS
 

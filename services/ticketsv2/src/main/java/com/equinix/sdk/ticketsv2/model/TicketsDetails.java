@@ -12,7 +12,6 @@
 package com.equinix.sdk.ticketsv2.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.equinix.sdk.ticketsv2.model.BILLING0010XXXX;
 import com.equinix.sdk.ticketsv2.model.ENVIRONMENT0003XXXX;
 import com.equinix.sdk.ticketsv2.model.HARDWARE0004XXXX;
@@ -45,7 +44,6 @@ import java.util.HashSet;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
-import java.util.Locale;
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
@@ -188,7 +186,7 @@ public class TicketsDetails extends AbstractOpenApiSchema {
                         return ret;
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for LAYER10000XXXX failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for LAYER10000XXXX failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'LAYER10000XXXX'", e);
                     }
                     // deserialize NETWORK0001XXXX
@@ -201,7 +199,7 @@ public class TicketsDetails extends AbstractOpenApiSchema {
                         return ret;
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for NETWORK0001XXXX failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for NETWORK0001XXXX failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'NETWORK0001XXXX'", e);
                     }
                     // deserialize POWER0002XXXX
@@ -214,7 +212,7 @@ public class TicketsDetails extends AbstractOpenApiSchema {
                         return ret;
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for POWER0002XXXX failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for POWER0002XXXX failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'POWER0002XXXX'", e);
                     }
                     // deserialize ENVIRONMENT0003XXXX
@@ -227,7 +225,7 @@ public class TicketsDetails extends AbstractOpenApiSchema {
                         return ret;
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for ENVIRONMENT0003XXXX failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for ENVIRONMENT0003XXXX failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'ENVIRONMENT0003XXXX'", e);
                     }
                     // deserialize HARDWARE0004XXXX
@@ -240,7 +238,7 @@ public class TicketsDetails extends AbstractOpenApiSchema {
                         return ret;
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for HARDWARE0004XXXX failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for HARDWARE0004XXXX failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'HARDWARE0004XXXX'", e);
                     }
                     // deserialize SECURITY0005XXXX
@@ -253,7 +251,7 @@ public class TicketsDetails extends AbstractOpenApiSchema {
                         return ret;
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for SECURITY0005XXXX failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for SECURITY0005XXXX failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'SECURITY0005XXXX'", e);
                     }
                     // deserialize MANAGEDSERVICE0006XXXX
@@ -266,7 +264,7 @@ public class TicketsDetails extends AbstractOpenApiSchema {
                         return ret;
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for MANAGEDSERVICE0006XXXX failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for MANAGEDSERVICE0006XXXX failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'MANAGEDSERVICE0006XXXX'", e);
                     }
                     // deserialize SMARTVIEW0007XXXX
@@ -279,7 +277,7 @@ public class TicketsDetails extends AbstractOpenApiSchema {
                         return ret;
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for SMARTVIEW0007XXXX failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for SMARTVIEW0007XXXX failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'SMARTVIEW0007XXXX'", e);
                     }
                     // deserialize SMARTKEY0008XXXX
@@ -292,7 +290,7 @@ public class TicketsDetails extends AbstractOpenApiSchema {
                         return ret;
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for SMARTKEY0008XXXX failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for SMARTKEY0008XXXX failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'SMARTKEY0008XXXX'", e);
                     }
                     // deserialize BILLING0010XXXX
@@ -305,7 +303,7 @@ public class TicketsDetails extends AbstractOpenApiSchema {
                         return ret;
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for BILLING0010XXXX failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for BILLING0010XXXX failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'BILLING0010XXXX'", e);
                     }
                     // deserialize METROCONNECT0012XXXX
@@ -318,11 +316,11 @@ public class TicketsDetails extends AbstractOpenApiSchema {
                         return ret;
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for METROCONNECT0012XXXX failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for METROCONNECT0012XXXX failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'METROCONNECT0012XXXX'", e);
                     }
 
-                    throw new IOException(String.format(Locale.ROOT, "Failed deserialization for TicketsDetails: no class matches result, expected at least 1. Detailed failure message for anyOf schemas: %s. JSON: %s", errorMessages, jsonElement.toString()));
+                    throw new IOException(String.format(java.util.Locale.ROOT, "Failed deserialization for TicketsDetails: no class matches result, expected at least 1. Detailed failure message for anyOf schemas: %s. JSON: %s", errorMessages, jsonElement.toString()));
                 }
             }.nullSafe();
         }
@@ -573,7 +571,7 @@ public class TicketsDetails extends AbstractOpenApiSchema {
             LAYER10000XXXX.validateJsonElement(jsonElement);
             return;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for LAYER10000XXXX failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for LAYER10000XXXX failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         // validate the json string with NETWORK0001XXXX
@@ -581,7 +579,7 @@ public class TicketsDetails extends AbstractOpenApiSchema {
             NETWORK0001XXXX.validateJsonElement(jsonElement);
             return;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for NETWORK0001XXXX failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for NETWORK0001XXXX failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         // validate the json string with POWER0002XXXX
@@ -589,7 +587,7 @@ public class TicketsDetails extends AbstractOpenApiSchema {
             POWER0002XXXX.validateJsonElement(jsonElement);
             return;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for POWER0002XXXX failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for POWER0002XXXX failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         // validate the json string with ENVIRONMENT0003XXXX
@@ -597,7 +595,7 @@ public class TicketsDetails extends AbstractOpenApiSchema {
             ENVIRONMENT0003XXXX.validateJsonElement(jsonElement);
             return;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for ENVIRONMENT0003XXXX failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for ENVIRONMENT0003XXXX failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         // validate the json string with HARDWARE0004XXXX
@@ -605,7 +603,7 @@ public class TicketsDetails extends AbstractOpenApiSchema {
             HARDWARE0004XXXX.validateJsonElement(jsonElement);
             return;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for HARDWARE0004XXXX failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for HARDWARE0004XXXX failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         // validate the json string with SECURITY0005XXXX
@@ -613,7 +611,7 @@ public class TicketsDetails extends AbstractOpenApiSchema {
             SECURITY0005XXXX.validateJsonElement(jsonElement);
             return;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for SECURITY0005XXXX failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for SECURITY0005XXXX failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         // validate the json string with MANAGEDSERVICE0006XXXX
@@ -621,7 +619,7 @@ public class TicketsDetails extends AbstractOpenApiSchema {
             MANAGEDSERVICE0006XXXX.validateJsonElement(jsonElement);
             return;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for MANAGEDSERVICE0006XXXX failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for MANAGEDSERVICE0006XXXX failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         // validate the json string with SMARTVIEW0007XXXX
@@ -629,7 +627,7 @@ public class TicketsDetails extends AbstractOpenApiSchema {
             SMARTVIEW0007XXXX.validateJsonElement(jsonElement);
             return;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for SMARTVIEW0007XXXX failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for SMARTVIEW0007XXXX failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         // validate the json string with SMARTKEY0008XXXX
@@ -637,7 +635,7 @@ public class TicketsDetails extends AbstractOpenApiSchema {
             SMARTKEY0008XXXX.validateJsonElement(jsonElement);
             return;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for SMARTKEY0008XXXX failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for SMARTKEY0008XXXX failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         // validate the json string with BILLING0010XXXX
@@ -645,7 +643,7 @@ public class TicketsDetails extends AbstractOpenApiSchema {
             BILLING0010XXXX.validateJsonElement(jsonElement);
             return;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for BILLING0010XXXX failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for BILLING0010XXXX failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         // validate the json string with METROCONNECT0012XXXX
@@ -653,10 +651,10 @@ public class TicketsDetails extends AbstractOpenApiSchema {
             METROCONNECT0012XXXX.validateJsonElement(jsonElement);
             return;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for METROCONNECT0012XXXX failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for METROCONNECT0012XXXX failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
-        throw new IOException(String.format(Locale.ROOT, "The JSON string is invalid for TicketsDetails with anyOf schemas: BILLING0010XXXX, ENVIRONMENT0003XXXX, HARDWARE0004XXXX, LAYER10000XXXX, MANAGEDSERVICE0006XXXX, METROCONNECT0012XXXX, NETWORK0001XXXX, POWER0002XXXX, SECURITY0005XXXX, SMARTKEY0008XXXX, SMARTVIEW0007XXXX. no class match the result, expected at least 1. Detailed failure message for anyOf schemas: %s. JSON: %s", errorMessages, jsonElement.toString()));
+        throw new IOException(String.format(java.util.Locale.ROOT, "The JSON string is invalid for TicketsDetails with anyOf schemas: BILLING0010XXXX, ENVIRONMENT0003XXXX, HARDWARE0004XXXX, LAYER10000XXXX, MANAGEDSERVICE0006XXXX, METROCONNECT0012XXXX, NETWORK0001XXXX, POWER0002XXXX, SECURITY0005XXXX, SMARTKEY0008XXXX, SMARTVIEW0007XXXX. no class match the result, expected at least 1. Detailed failure message for anyOf schemas: %s. JSON: %s", errorMessages, jsonElement.toString()));
     }
 
     /**

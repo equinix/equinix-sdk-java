@@ -2,7 +2,7 @@
 
 Install Bases Asset API
 - API version: 1.0.0
-  - Generator version: 7.16.0
+  - Generator version: 7.22.0
 
 Assets are all the products and equipment belonging to your organization that are installed in Equinix's IBXs. These assets can be viewed by users with the appropriate permissions. Assets can be searched by a filter criterion, or the details of an individual asset can be looked up by its asset ID.
 

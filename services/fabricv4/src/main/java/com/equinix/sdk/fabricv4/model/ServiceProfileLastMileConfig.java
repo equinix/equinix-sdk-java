@@ -12,7 +12,6 @@
 package com.equinix.sdk.fabricv4.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.equinix.sdk.fabricv4.model.ServiceProfileLastMileApiIntegration;
 import com.equinix.sdk.fabricv4.model.ServiceProfileLastMileProductCatalog;
 import com.google.gson.TypeAdapter;
@@ -224,6 +223,10 @@ public class ServiceProfileLastMileConfig {
         }
       }
         JsonObject jsonObj = jsonElement.getAsJsonObject();
+      // validate the optional field `apiIntegration`
+      if (jsonObj.get("apiIntegration") != null && !jsonObj.get("apiIntegration").isJsonNull()) {
+        ServiceProfileLastMileApiIntegration.validateJsonElement(jsonObj.get("apiIntegration"));
+      }
       if (jsonObj.get("productCatalogs") != null && !jsonObj.get("productCatalogs").isJsonNull()) {
         JsonArray jsonArrayproductCatalogs = jsonObj.getAsJsonArray("productCatalogs");
         if (jsonArrayproductCatalogs != null) {

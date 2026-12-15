@@ -2,7 +2,7 @@
 
 Equinix SmartView APIs
 - API version: 2.0.0
-  - Generator version: 7.16.0
+  - Generator version: 7.22.0
 
 Equinix Smart View is a comprehensive Data Center Infrastructure Management (DCIM) platform designed to facilitate advanced data collection related to customer deployments. The Smart View APIs provide insights into power, environmental, mechanical, and electrical data, allowing users to access information in near-real-time or from a historical perspective.
 

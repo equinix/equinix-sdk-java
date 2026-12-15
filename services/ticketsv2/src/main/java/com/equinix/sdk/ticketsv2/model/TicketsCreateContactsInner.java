@@ -12,7 +12,6 @@
 package com.equinix.sdk.ticketsv2.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.equinix.sdk.ticketsv2.model.ContactRequestNonRegisteredUser;
 import com.equinix.sdk.ticketsv2.model.ContactRequestRegisteredUser;
 import com.equinix.sdk.ticketsv2.model.ContactsRequestDetails;
@@ -38,7 +37,6 @@ import java.util.HashSet;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
-import java.util.Locale;
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
@@ -118,7 +116,7 @@ public class TicketsCreateContactsInner extends AbstractOpenApiSchema {
                         log.log(Level.FINER, "Input data matches schema 'ContactRequestRegisteredUser'");
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for ContactRequestRegisteredUser failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for ContactRequestRegisteredUser failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'ContactRequestRegisteredUser'", e);
                     }
                     // deserialize ContactRequestNonRegisteredUser
@@ -130,7 +128,7 @@ public class TicketsCreateContactsInner extends AbstractOpenApiSchema {
                         log.log(Level.FINER, "Input data matches schema 'ContactRequestNonRegisteredUser'");
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for ContactRequestNonRegisteredUser failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for ContactRequestNonRegisteredUser failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'ContactRequestNonRegisteredUser'", e);
                     }
 
@@ -140,7 +138,7 @@ public class TicketsCreateContactsInner extends AbstractOpenApiSchema {
                         return ret;
                     }
 
-                    throw new IOException(String.format(Locale.ROOT, "Failed deserialization for TicketsCreateContactsInner: %d classes match result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", match, errorMessages, jsonElement.toString()));
+                    throw new IOException(String.format(java.util.Locale.ROOT, "Failed deserialization for TicketsCreateContactsInner: %d classes match result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", match, errorMessages, jsonElement.toString()));
                 }
             }.nullSafe();
         }
@@ -209,6 +207,7 @@ public class TicketsCreateContactsInner extends AbstractOpenApiSchema {
      * @return The actual instance of `ContactRequestRegisteredUser`
      * @throws ClassCastException if the instance is not `ContactRequestRegisteredUser`
      */
+    @SuppressWarnings("unchecked")
     public ContactRequestRegisteredUser getContactRequestRegisteredUser() throws ClassCastException {
         return (ContactRequestRegisteredUser)super.getActualInstance();
     }
@@ -220,6 +219,7 @@ public class TicketsCreateContactsInner extends AbstractOpenApiSchema {
      * @return The actual instance of `ContactRequestNonRegisteredUser`
      * @throws ClassCastException if the instance is not `ContactRequestNonRegisteredUser`
      */
+    @SuppressWarnings("unchecked")
     public ContactRequestNonRegisteredUser getContactRequestNonRegisteredUser() throws ClassCastException {
         return (ContactRequestNonRegisteredUser)super.getActualInstance();
     }
@@ -239,7 +239,7 @@ public class TicketsCreateContactsInner extends AbstractOpenApiSchema {
             ContactRequestRegisteredUser.validateJsonElement(jsonElement);
             validCount++;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for ContactRequestRegisteredUser failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for ContactRequestRegisteredUser failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         // validate the json string with ContactRequestNonRegisteredUser
@@ -247,11 +247,11 @@ public class TicketsCreateContactsInner extends AbstractOpenApiSchema {
             ContactRequestNonRegisteredUser.validateJsonElement(jsonElement);
             validCount++;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for ContactRequestNonRegisteredUser failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for ContactRequestNonRegisteredUser failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         if (validCount != 1) {
-            throw new IOException(String.format(Locale.ROOT, "The JSON string is invalid for TicketsCreateContactsInner with oneOf schemas: ContactRequestNonRegisteredUser, ContactRequestRegisteredUser. %d class(es) match the result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", validCount, errorMessages, jsonElement.toString()));
+            throw new IOException(String.format(java.util.Locale.ROOT, "The JSON string is invalid for TicketsCreateContactsInner with oneOf schemas: ContactRequestNonRegisteredUser, ContactRequestRegisteredUser. %d class(es) match the result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", validCount, errorMessages, jsonElement.toString()));
         }
     }
 

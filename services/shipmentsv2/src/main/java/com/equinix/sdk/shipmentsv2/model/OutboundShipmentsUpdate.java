@@ -12,7 +12,6 @@
 package com.equinix.sdk.shipmentsv2.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.equinix.sdk.shipmentsv2.model.DeclaredValueCurrency;
 import com.equinix.sdk.shipmentsv2.model.ShipmentAddress;
 import com.google.gson.TypeAdapter;
@@ -46,7 +45,6 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
-import java.util.Locale;
 
 import com.equinix.sdk.shipmentsv2.JSON;
 
@@ -459,10 +457,7 @@ public class OutboundShipmentsUpdate {
    * (except the first line).
    */
   private String toIndentedString(Object o) {
-    if (o == null) {
-      return "null";
-    }
-    return o.toString().replace("\n", "\n    ");
+    return o == null ? "null" : o.toString().replace("\n", "\n    ");
   }
 
 
@@ -486,12 +481,12 @@ public class OutboundShipmentsUpdate {
   public static void validateJsonElement(JsonElement jsonElement) throws IOException {
       if (jsonElement == null) {
         if (!OutboundShipmentsUpdate.openapiRequiredFields.isEmpty()) { // has required fields but JSON element is null
-          throw new IllegalArgumentException(String.format(Locale.ROOT, "The required field(s) %s in OutboundShipmentsUpdate is not found in the empty JSON string", OutboundShipmentsUpdate.openapiRequiredFields.toString()));
+          throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "The required field(s) %s in OutboundShipmentsUpdate is not found in the empty JSON string", OutboundShipmentsUpdate.openapiRequiredFields.toString()));
         }
       }
         JsonObject jsonObj = jsonElement.getAsJsonObject();
       if ((jsonObj.get("carrier") != null && !jsonObj.get("carrier").isJsonNull()) && !jsonObj.get("carrier").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `carrier` to be a primitive type in the JSON string but got `%s`", jsonObj.get("carrier").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `carrier` to be a primitive type in the JSON string but got `%s`", jsonObj.get("carrier").toString()));
       }
       // validate the optional field `carrier`
       if (jsonObj.get("carrier") != null && !jsonObj.get("carrier").isJsonNull()) {
@@ -499,17 +494,17 @@ public class OutboundShipmentsUpdate {
       }
       // ensure the optional json data is an array if present
       if (jsonObj.get("carrierTrackingNumbers") != null && !jsonObj.get("carrierTrackingNumbers").isJsonNull() && !jsonObj.get("carrierTrackingNumbers").isJsonArray()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `carrierTrackingNumbers` to be an array in the JSON string but got `%s`", jsonObj.get("carrierTrackingNumbers").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `carrierTrackingNumbers` to be an array in the JSON string but got `%s`", jsonObj.get("carrierTrackingNumbers").toString()));
       }
       if ((jsonObj.get("carrierName") != null && !jsonObj.get("carrierName").isJsonNull()) && !jsonObj.get("carrierName").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `carrierName` to be a primitive type in the JSON string but got `%s`", jsonObj.get("carrierName").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `carrierName` to be a primitive type in the JSON string but got `%s`", jsonObj.get("carrierName").toString()));
       }
       // validate the optional field `declaredValueCurrency`
       if (jsonObj.get("declaredValueCurrency") != null && !jsonObj.get("declaredValueCurrency").isJsonNull()) {
         DeclaredValueCurrency.validateJsonElement(jsonObj.get("declaredValueCurrency"));
       }
       if ((jsonObj.get("shipmentAttachmentId") != null && !jsonObj.get("shipmentAttachmentId").isJsonNull()) && !jsonObj.get("shipmentAttachmentId").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `shipmentAttachmentId` to be a primitive type in the JSON string but got `%s`", jsonObj.get("shipmentAttachmentId").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `shipmentAttachmentId` to be a primitive type in the JSON string but got `%s`", jsonObj.get("shipmentAttachmentId").toString()));
       }
       // validate the optional field `shipmentAddress`
       if (jsonObj.get("shipmentAddress") != null && !jsonObj.get("shipmentAddress").isJsonNull()) {
@@ -574,7 +569,7 @@ public class OutboundShipmentsUpdate {
                    else if (entry.getValue().getAsJsonPrimitive().isBoolean())
                      instance.putAdditionalProperty(entry.getKey(), entry.getValue().getAsBoolean());
                    else
-                     throw new IllegalArgumentException(String.format(Locale.ROOT, "The field `%s` has unknown primitive type. Value: %s", entry.getKey(), entry.getValue().toString()));
+                     throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "The field `%s` has unknown primitive type. Value: %s", entry.getKey(), entry.getValue().toString()));
                  } else if (entry.getValue().isJsonArray()) {
                      instance.putAdditionalProperty(entry.getKey(), gson.fromJson(entry.getValue(), List.class));
                  } else { // JSON object

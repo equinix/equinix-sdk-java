@@ -2,7 +2,7 @@
 
 Equinix Internet Access API
 - API version: 2.7.3
-  - Generator version: 7.16.0
+  - Generator version: 7.22.0
 
 Equinix Internet Access provides direct access to the Internet with scalable bandwidth options in IBX data centers.
 

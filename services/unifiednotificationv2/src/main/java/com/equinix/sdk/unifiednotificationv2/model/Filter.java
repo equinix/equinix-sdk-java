@@ -12,7 +12,6 @@
 package com.equinix.sdk.unifiednotificationv2.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.equinix.sdk.unifiednotificationv2.model.Category;
 import com.equinix.sdk.unifiednotificationv2.model.Type;
 import com.google.gson.TypeAdapter;
@@ -45,7 +44,6 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
-import java.util.Locale;
 
 import com.equinix.sdk.unifiednotificationv2.JSON;
 
@@ -303,10 +301,7 @@ public class Filter {
    * (except the first line).
    */
   private String toIndentedString(Object o) {
-    if (o == null) {
-      return "null";
-    }
-    return o.toString().replace("\n", "\n    ");
+    return o == null ? "null" : o.toString().replace("\n", "\n    ");
   }
 
 
@@ -330,29 +325,29 @@ public class Filter {
   public static void validateJsonElement(JsonElement jsonElement) throws IOException {
       if (jsonElement == null) {
         if (!Filter.openapiRequiredFields.isEmpty()) { // has required fields but JSON element is null
-          throw new IllegalArgumentException(String.format(Locale.ROOT, "The required field(s) %s in Filter is not found in the empty JSON string", Filter.openapiRequiredFields.toString()));
+          throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "The required field(s) %s in Filter is not found in the empty JSON string", Filter.openapiRequiredFields.toString()));
         }
       }
         JsonObject jsonObj = jsonElement.getAsJsonObject();
       // ensure the optional json data is an array if present
       if (jsonObj.get("category") != null && !jsonObj.get("category").isJsonNull() && !jsonObj.get("category").isJsonArray()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `category` to be an array in the JSON string but got `%s`", jsonObj.get("category").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `category` to be an array in the JSON string but got `%s`", jsonObj.get("category").toString()));
       }
       // ensure the optional json data is an array if present
       if (jsonObj.get("type") != null && !jsonObj.get("type").isJsonNull() && !jsonObj.get("type").isJsonArray()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `type` to be an array in the JSON string but got `%s`", jsonObj.get("type").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `type` to be an array in the JSON string but got `%s`", jsonObj.get("type").toString()));
       }
       // ensure the optional json data is an array if present
       if (jsonObj.get("notificationNumber") != null && !jsonObj.get("notificationNumber").isJsonNull() && !jsonObj.get("notificationNumber").isJsonArray()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `notificationNumber` to be an array in the JSON string but got `%s`", jsonObj.get("notificationNumber").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `notificationNumber` to be an array in the JSON string but got `%s`", jsonObj.get("notificationNumber").toString()));
       }
       // ensure the optional json data is an array if present
       if (jsonObj.get("accountNumber") != null && !jsonObj.get("accountNumber").isJsonNull() && !jsonObj.get("accountNumber").isJsonArray()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `accountNumber` to be an array in the JSON string but got `%s`", jsonObj.get("accountNumber").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `accountNumber` to be an array in the JSON string but got `%s`", jsonObj.get("accountNumber").toString()));
       }
       // ensure the optional json data is an array if present
       if (jsonObj.get("createdDateTime") != null && !jsonObj.get("createdDateTime").isJsonNull() && !jsonObj.get("createdDateTime").isJsonArray()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `createdDateTime` to be an array in the JSON string but got `%s`", jsonObj.get("createdDateTime").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `createdDateTime` to be an array in the JSON string but got `%s`", jsonObj.get("createdDateTime").toString()));
       }
   }
 
@@ -413,7 +408,7 @@ public class Filter {
                    else if (entry.getValue().getAsJsonPrimitive().isBoolean())
                      instance.putAdditionalProperty(entry.getKey(), entry.getValue().getAsBoolean());
                    else
-                     throw new IllegalArgumentException(String.format(Locale.ROOT, "The field `%s` has unknown primitive type. Value: %s", entry.getKey(), entry.getValue().toString()));
+                     throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "The field `%s` has unknown primitive type. Value: %s", entry.getKey(), entry.getValue().toString()));
                  } else if (entry.getValue().isJsonArray()) {
                      instance.putAdditionalProperty(entry.getKey(), gson.fromJson(entry.getValue(), List.class));
                  } else { // JSON object

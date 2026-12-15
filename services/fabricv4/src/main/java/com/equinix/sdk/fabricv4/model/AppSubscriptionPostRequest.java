@@ -12,7 +12,6 @@
 package com.equinix.sdk.fabricv4.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.equinix.sdk.fabricv4.model.AppSubscriptionSourceRequest;
 import com.equinix.sdk.fabricv4.model.AppSubscriptionTargetRequest;
 import com.equinix.sdk.fabricv4.model.AppSubscriptionType;

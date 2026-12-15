@@ -12,7 +12,6 @@
 package com.equinix.sdk.internetaccessv1.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.equinix.sdk.internetaccessv1.model.PriceCharge;
 import com.equinix.sdk.internetaccessv1.model.TotalCharge;
 import com.google.gson.TypeAdapter;
@@ -45,7 +44,6 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
-import java.util.Locale;
 
 import com.equinix.sdk.internetaccessv1.JSON;
 
@@ -193,10 +191,7 @@ public class PriceSummary {
    * (except the first line).
    */
   private String toIndentedString(Object o) {
-    if (o == null) {
-      return "null";
-    }
-    return o.toString().replace("\n", "\n    ");
+    return o == null ? "null" : o.toString().replace("\n", "\n    ");
   }
 
 
@@ -220,27 +215,27 @@ public class PriceSummary {
   public static void validateJsonElement(JsonElement jsonElement) throws IOException {
       if (jsonElement == null) {
         if (!PriceSummary.openapiRequiredFields.isEmpty()) { // has required fields but JSON element is null
-          throw new IllegalArgumentException(String.format(Locale.ROOT, "The required field(s) %s in PriceSummary is not found in the empty JSON string", PriceSummary.openapiRequiredFields.toString()));
+          throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "The required field(s) %s in PriceSummary is not found in the empty JSON string", PriceSummary.openapiRequiredFields.toString()));
         }
       }
 
       // check to make sure all required properties/fields are present in the JSON string
       for (String requiredField : PriceSummary.openapiRequiredFields) {
         if (jsonElement.getAsJsonObject().get(requiredField) == null) {
-          throw new IllegalArgumentException(String.format(Locale.ROOT, "The required field `%s` is not found in the JSON string: %s", requiredField, jsonElement.toString()));
+          throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "The required field `%s` is not found in the JSON string: %s", requiredField, jsonElement.toString()));
         }
       }
         JsonObject jsonObj = jsonElement.getAsJsonObject();
-      // ensure the json data is an array
-      if (!jsonObj.get("charges").isJsonArray()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `charges` to be an array in the JSON string but got `%s`", jsonObj.get("charges").toString()));
+      if (jsonObj.get("charges") != null) {
+        if (!jsonObj.get("charges").isJsonArray()) {
+          throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `charges` to be an array in the JSON string but got `%s`", jsonObj.get("charges").toString()));
+        }
+        JsonArray jsonArraycharges = jsonObj.getAsJsonArray("charges");
+        // validate the required field `charges` (array)
+        for (int i = 0; i < jsonArraycharges.size(); i++) {
+          PriceCharge.validateJsonElement(jsonArraycharges.get(i));
+        }
       }
-
-      JsonArray jsonArraycharges = jsonObj.getAsJsonArray("charges");
-      // validate the required field `charges` (array)
-      for (int i = 0; i < jsonArraycharges.size(); i++) {
-        PriceCharge.validateJsonElement(jsonArraycharges.get(i));
-      };
       // validate the required field `totalCharge`
       TotalCharge.validateJsonElement(jsonObj.get("totalCharge"));
   }
@@ -302,7 +297,7 @@ public class PriceSummary {
                    else if (entry.getValue().getAsJsonPrimitive().isBoolean())
                      instance.putAdditionalProperty(entry.getKey(), entry.getValue().getAsBoolean());
                    else
-                     throw new IllegalArgumentException(String.format(Locale.ROOT, "The field `%s` has unknown primitive type. Value: %s", entry.getKey(), entry.getValue().toString()));
+                     throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "The field `%s` has unknown primitive type. Value: %s", entry.getKey(), entry.getValue().toString()));
                  } else if (entry.getValue().isJsonArray()) {
                      instance.putAdditionalProperty(entry.getKey(), gson.fromJson(entry.getValue(), List.class));
                  } else { // JSON object
