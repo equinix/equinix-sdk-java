@@ -12,7 +12,6 @@
 package com.equinix.sdk.assetsv1.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.equinix.sdk.assetsv1.model.AssetsSearchRequestFilterDateRange;
 import com.google.gson.TypeAdapter;
 import com.google.gson.annotations.JsonAdapter;
@@ -44,7 +43,6 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
-import java.util.Locale;
 
 import com.equinix.sdk.assetsv1.JSON;
 
@@ -336,10 +334,7 @@ public class AssetsSearchRequestFilter {
    * (except the first line).
    */
   private String toIndentedString(Object o) {
-    if (o == null) {
-      return "null";
-    }
-    return o.toString().replace("\n", "\n    ");
+    return o == null ? "null" : o.toString().replace("\n", "\n    ");
   }
 
 
@@ -363,21 +358,21 @@ public class AssetsSearchRequestFilter {
   public static void validateJsonElement(JsonElement jsonElement) throws IOException {
       if (jsonElement == null) {
         if (!AssetsSearchRequestFilter.openapiRequiredFields.isEmpty()) { // has required fields but JSON element is null
-          throw new IllegalArgumentException(String.format(Locale.ROOT, "The required field(s) %s in AssetsSearchRequestFilter is not found in the empty JSON string", AssetsSearchRequestFilter.openapiRequiredFields.toString()));
+          throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "The required field(s) %s in AssetsSearchRequestFilter is not found in the empty JSON string", AssetsSearchRequestFilter.openapiRequiredFields.toString()));
         }
       }
         JsonObject jsonObj = jsonElement.getAsJsonObject();
       // ensure the optional json data is an array if present
       if (jsonObj.get("ibxs") != null && !jsonObj.get("ibxs").isJsonNull() && !jsonObj.get("ibxs").isJsonArray()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `ibxs` to be an array in the JSON string but got `%s`", jsonObj.get("ibxs").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `ibxs` to be an array in the JSON string but got `%s`", jsonObj.get("ibxs").toString()));
       }
       // ensure the optional json data is an array if present
       if (jsonObj.get("cages") != null && !jsonObj.get("cages").isJsonNull() && !jsonObj.get("cages").isJsonArray()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `cages` to be an array in the JSON string but got `%s`", jsonObj.get("cages").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `cages` to be an array in the JSON string but got `%s`", jsonObj.get("cages").toString()));
       }
       // ensure the optional json data is an array if present
       if (jsonObj.get("productTypes") != null && !jsonObj.get("productTypes").isJsonNull() && !jsonObj.get("productTypes").isJsonArray()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `productTypes` to be an array in the JSON string but got `%s`", jsonObj.get("productTypes").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `productTypes` to be an array in the JSON string but got `%s`", jsonObj.get("productTypes").toString()));
       }
       // validate the optional field `dateRange`
       if (jsonObj.get("dateRange") != null && !jsonObj.get("dateRange").isJsonNull()) {
@@ -442,7 +437,7 @@ public class AssetsSearchRequestFilter {
                    else if (entry.getValue().getAsJsonPrimitive().isBoolean())
                      instance.putAdditionalProperty(entry.getKey(), entry.getValue().getAsBoolean());
                    else
-                     throw new IllegalArgumentException(String.format(Locale.ROOT, "The field `%s` has unknown primitive type. Value: %s", entry.getKey(), entry.getValue().toString()));
+                     throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "The field `%s` has unknown primitive type. Value: %s", entry.getKey(), entry.getValue().toString()));
                  } else if (entry.getValue().isJsonArray()) {
                      instance.putAdditionalProperty(entry.getKey(), gson.fromJson(entry.getValue(), List.class));
                  } else { // JSON object

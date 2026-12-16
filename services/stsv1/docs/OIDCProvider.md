@@ -15,7 +15,7 @@ Represents a trust relationship with an OpenID Connect Identity Provider.
 |**issuerLocation** | **String** | The OIDC issuer location URL. |  |
 |**name** | **String** | A human-friendly name for the identity provider. |  |
 |**createdAt** | **String** | A string timestamp indicating when the resource was created. Formatted like: \&quot;2025-02-12T17:24:19.033772087Z\&quot; |  |
-|**issuerUri** | **String** | An OIDC Issuer URI |  |
+|**issuerUri** | **String** | The value of the &#x60;iss&#x60; claim as returned by this provider. Must be unique within the root project. |  |
 |**rev** | **String** | An opaque string that represents the revision of a given resource. Each time the resource is updated, this value   changes. |  |
 |**updatedBy** | **String** | A string indicating the principal who last invoked an operation to update the resource. |  [optional] |
 |**status** | **ProviderStatus** |  |  |

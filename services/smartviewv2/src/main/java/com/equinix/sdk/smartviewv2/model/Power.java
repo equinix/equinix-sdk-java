@@ -12,7 +12,6 @@
 package com.equinix.sdk.smartviewv2.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.equinix.sdk.smartviewv2.model.PowerApparentPowerValueWithUnit;
 import com.equinix.sdk.smartviewv2.model.PowerAssetDetails;
 import com.equinix.sdk.smartviewv2.model.PowerCabinetRatingValueWithUnit;
@@ -54,7 +53,6 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
-import java.util.Locale;
 
 import com.equinix.sdk.smartviewv2.JSON;
 
@@ -766,10 +764,7 @@ public class Power {
    * (except the first line).
    */
   private String toIndentedString(Object o) {
-    if (o == null) {
-      return "null";
-    }
-    return o.toString().replace("\n", "\n    ");
+    return o == null ? "null" : o.toString().replace("\n", "\n    ");
   }
 
 
@@ -793,42 +788,42 @@ public class Power {
   public static void validateJsonElement(JsonElement jsonElement) throws IOException {
       if (jsonElement == null) {
         if (!Power.openapiRequiredFields.isEmpty()) { // has required fields but JSON element is null
-          throw new IllegalArgumentException(String.format(Locale.ROOT, "The required field(s) %s in Power is not found in the empty JSON string", Power.openapiRequiredFields.toString()));
+          throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "The required field(s) %s in Power is not found in the empty JSON string", Power.openapiRequiredFields.toString()));
         }
       }
 
       // check to make sure all required properties/fields are present in the JSON string
       for (String requiredField : Power.openapiRequiredFields) {
         if (jsonElement.getAsJsonObject().get(requiredField) == null) {
-          throw new IllegalArgumentException(String.format(Locale.ROOT, "The required field `%s` is not found in the JSON string: %s", requiredField, jsonElement.toString()));
+          throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "The required field `%s` is not found in the JSON string: %s", requiredField, jsonElement.toString()));
         }
       }
         JsonObject jsonObj = jsonElement.getAsJsonObject();
       if (!jsonObj.get("streamId").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `streamId` to be a primitive type in the JSON string but got `%s`", jsonObj.get("streamId").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `streamId` to be a primitive type in the JSON string but got `%s`", jsonObj.get("streamId").toString()));
       }
       if (!jsonObj.get("ibx").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `ibx` to be a primitive type in the JSON string but got `%s`", jsonObj.get("ibx").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `ibx` to be a primitive type in the JSON string but got `%s`", jsonObj.get("ibx").toString()));
       }
       // validate the required field `asset`
       PowerAssetDetails.validateJsonElement(jsonObj.get("asset"));
       if ((jsonObj.get("cage") != null && !jsonObj.get("cage").isJsonNull()) && !jsonObj.get("cage").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `cage` to be a primitive type in the JSON string but got `%s`", jsonObj.get("cage").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `cage` to be a primitive type in the JSON string but got `%s`", jsonObj.get("cage").toString()));
       }
       if ((jsonObj.get("cabinet") != null && !jsonObj.get("cabinet").isJsonNull()) && !jsonObj.get("cabinet").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `cabinet` to be a primitive type in the JSON string but got `%s`", jsonObj.get("cabinet").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `cabinet` to be a primitive type in the JSON string but got `%s`", jsonObj.get("cabinet").toString()));
       }
       if ((jsonObj.get("accountNumber") != null && !jsonObj.get("accountNumber").isJsonNull()) && !jsonObj.get("accountNumber").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `accountNumber` to be a primitive type in the JSON string but got `%s`", jsonObj.get("accountNumber").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `accountNumber` to be a primitive type in the JSON string but got `%s`", jsonObj.get("accountNumber").toString()));
       }
       if ((jsonObj.get("description") != null && !jsonObj.get("description").isJsonNull()) && !jsonObj.get("description").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `description` to be a primitive type in the JSON string but got `%s`", jsonObj.get("description").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `description` to be a primitive type in the JSON string but got `%s`", jsonObj.get("description").toString()));
       }
       if ((jsonObj.get("oid") != null && !jsonObj.get("oid").isJsonNull()) && !jsonObj.get("oid").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `oid` to be a primitive type in the JSON string but got `%s`", jsonObj.get("oid").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `oid` to be a primitive type in the JSON string but got `%s`", jsonObj.get("oid").toString()));
       }
       if ((jsonObj.get("circuitType") != null && !jsonObj.get("circuitType").isJsonNull()) && !jsonObj.get("circuitType").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `circuitType` to be a primitive type in the JSON string but got `%s`", jsonObj.get("circuitType").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `circuitType` to be a primitive type in the JSON string but got `%s`", jsonObj.get("circuitType").toString()));
       }
       // validate the optional field `realPower`
       if (jsonObj.get("realPower") != null && !jsonObj.get("realPower").isJsonNull()) {
@@ -879,13 +874,13 @@ public class Power {
         PowerPeakLastSevenDaysContractualPowerValueWithUnit.validateJsonElement(jsonObj.get("peakLastSevenDaysContractualPower"));
       }
       if ((jsonObj.get("peakLastSevenDaysTime") != null && !jsonObj.get("peakLastSevenDaysTime").isJsonNull()) && !jsonObj.get("peakLastSevenDaysTime").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `peakLastSevenDaysTime` to be a primitive type in the JSON string but got `%s`", jsonObj.get("peakLastSevenDaysTime").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `peakLastSevenDaysTime` to be a primitive type in the JSON string but got `%s`", jsonObj.get("peakLastSevenDaysTime").toString()));
       }
       if ((jsonObj.get("lastUpdated") != null && !jsonObj.get("lastUpdated").isJsonNull()) && !jsonObj.get("lastUpdated").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `lastUpdated` to be a primitive type in the JSON string but got `%s`", jsonObj.get("lastUpdated").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `lastUpdated` to be a primitive type in the JSON string but got `%s`", jsonObj.get("lastUpdated").toString()));
       }
       if ((jsonObj.get("readingTime") != null && !jsonObj.get("readingTime").isJsonNull()) && !jsonObj.get("readingTime").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `readingTime` to be a primitive type in the JSON string but got `%s`", jsonObj.get("readingTime").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `readingTime` to be a primitive type in the JSON string but got `%s`", jsonObj.get("readingTime").toString()));
       }
   }
 
@@ -946,7 +941,7 @@ public class Power {
                    else if (entry.getValue().getAsJsonPrimitive().isBoolean())
                      instance.putAdditionalProperty(entry.getKey(), entry.getValue().getAsBoolean());
                    else
-                     throw new IllegalArgumentException(String.format(Locale.ROOT, "The field `%s` has unknown primitive type. Value: %s", entry.getKey(), entry.getValue().toString()));
+                     throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "The field `%s` has unknown primitive type. Value: %s", entry.getKey(), entry.getValue().toString()));
                  } else if (entry.getValue().isJsonArray()) {
                      instance.putAdditionalProperty(entry.getKey(), gson.fromJson(entry.getValue(), List.class));
                  } else { // JSON object

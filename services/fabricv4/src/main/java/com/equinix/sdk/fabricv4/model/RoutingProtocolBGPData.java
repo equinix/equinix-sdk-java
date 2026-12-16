@@ -12,7 +12,6 @@
 package com.equinix.sdk.fabricv4.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.equinix.sdk.fabricv4.model.BGPConnectionIpv4;
 import com.equinix.sdk.fabricv4.model.BGPConnectionIpv6;
 import com.equinix.sdk.fabricv4.model.Changelog;

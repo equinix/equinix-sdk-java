@@ -12,7 +12,6 @@
 package com.equinix.sdk.networkedgev1.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.equinix.sdk.networkedgev1.model.ImpactedServices;
 import com.google.gson.TypeAdapter;
 import com.google.gson.annotations.JsonAdapter;
@@ -45,7 +44,6 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
-import java.util.Locale;
 
 import com.equinix.sdk.networkedgev1.JSON;
 
@@ -323,10 +321,7 @@ public class DowntimeNotification {
    * (except the first line).
    */
   private String toIndentedString(Object o) {
-    if (o == null) {
-      return "null";
-    }
-    return o.toString().replace("\n", "\n    ");
+    return o == null ? "null" : o.toString().replace("\n", "\n    ");
   }
 
 
@@ -350,12 +345,12 @@ public class DowntimeNotification {
   public static void validateJsonElement(JsonElement jsonElement) throws IOException {
       if (jsonElement == null) {
         if (!DowntimeNotification.openapiRequiredFields.isEmpty()) { // has required fields but JSON element is null
-          throw new IllegalArgumentException(String.format(Locale.ROOT, "The required field(s) %s in DowntimeNotification is not found in the empty JSON string", DowntimeNotification.openapiRequiredFields.toString()));
+          throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "The required field(s) %s in DowntimeNotification is not found in the empty JSON string", DowntimeNotification.openapiRequiredFields.toString()));
         }
       }
         JsonObject jsonObj = jsonElement.getAsJsonObject();
       if ((jsonObj.get("notificationType") != null && !jsonObj.get("notificationType").isJsonNull()) && !jsonObj.get("notificationType").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `notificationType` to be a primitive type in the JSON string but got `%s`", jsonObj.get("notificationType").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `notificationType` to be a primitive type in the JSON string but got `%s`", jsonObj.get("notificationType").toString()));
       }
       // validate the optional field `notificationType`
       if (jsonObj.get("notificationType") != null && !jsonObj.get("notificationType").isJsonNull()) {
@@ -366,7 +361,7 @@ public class DowntimeNotification {
         if (jsonArrayimpactedServices != null) {
           // ensure the json data is an array
           if (!jsonObj.get("impactedServices").isJsonArray()) {
-            throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `impactedServices` to be an array in the JSON string but got `%s`", jsonObj.get("impactedServices").toString()));
+            throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `impactedServices` to be an array in the JSON string but got `%s`", jsonObj.get("impactedServices").toString()));
           }
 
           // validate the optional field `impactedServices` (array)
@@ -376,7 +371,7 @@ public class DowntimeNotification {
         }
       }
       if ((jsonObj.get("additionalMessage") != null && !jsonObj.get("additionalMessage").isJsonNull()) && !jsonObj.get("additionalMessage").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `additionalMessage` to be a primitive type in the JSON string but got `%s`", jsonObj.get("additionalMessage").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `additionalMessage` to be a primitive type in the JSON string but got `%s`", jsonObj.get("additionalMessage").toString()));
       }
   }
 
@@ -437,7 +432,7 @@ public class DowntimeNotification {
                    else if (entry.getValue().getAsJsonPrimitive().isBoolean())
                      instance.putAdditionalProperty(entry.getKey(), entry.getValue().getAsBoolean());
                    else
-                     throw new IllegalArgumentException(String.format(Locale.ROOT, "The field `%s` has unknown primitive type. Value: %s", entry.getKey(), entry.getValue().toString()));
+                     throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "The field `%s` has unknown primitive type. Value: %s", entry.getKey(), entry.getValue().toString()));
                  } else if (entry.getValue().isJsonArray()) {
                      instance.putAdditionalProperty(entry.getKey(), gson.fromJson(entry.getValue(), List.class));
                  } else { // JSON object

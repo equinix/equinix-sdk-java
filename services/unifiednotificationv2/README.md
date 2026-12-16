@@ -2,7 +2,7 @@
 
 Notifications API
 - API version: 2.0.1
-  - Generator version: 7.16.0
+  - Generator version: 7.22.0
 
 The notifications API will return email notifications for different categories, such as orders, IBX maintenance announcements, incidents and advisories. Please check the Category, Type, and ProductType schemas for the allowed lists of values to perform a search request.
 

@@ -2,7 +2,7 @@
 
 Orders
 - API version: 2.0-beta
-  - Generator version: 7.16.0
+  - Generator version: 7.22.0
 
 Based on a user's permission, a user may be able to view their own orders or also the orders from all of the users in their organization. These orders can be filtered by product type, order status, location, or date range. Only orders from the past 12 months will be returned.
 

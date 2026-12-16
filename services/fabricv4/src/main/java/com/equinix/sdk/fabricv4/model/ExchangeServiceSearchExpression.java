@@ -12,7 +12,6 @@
 package com.equinix.sdk.fabricv4.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.equinix.sdk.fabricv4.model.ExchangeServiceAndExpression;
 import com.equinix.sdk.fabricv4.model.ExchangeServiceOrExpression;
 import com.equinix.sdk.fabricv4.model.ExchangeServicePropertyExpression;
@@ -38,7 +37,6 @@ import java.util.HashSet;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
-import java.util.Locale;
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
@@ -125,7 +123,7 @@ public class ExchangeServiceSearchExpression extends AbstractOpenApiSchema {
                         log.log(Level.FINER, "Input data matches schema 'ExchangeServiceAndExpression'");
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for ExchangeServiceAndExpression failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for ExchangeServiceAndExpression failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'ExchangeServiceAndExpression'", e);
                     }
                     // deserialize ExchangeServiceOrExpression
@@ -137,7 +135,7 @@ public class ExchangeServiceSearchExpression extends AbstractOpenApiSchema {
                         log.log(Level.FINER, "Input data matches schema 'ExchangeServiceOrExpression'");
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for ExchangeServiceOrExpression failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for ExchangeServiceOrExpression failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'ExchangeServiceOrExpression'", e);
                     }
                     // deserialize ExchangeServicePropertyExpression
@@ -149,7 +147,7 @@ public class ExchangeServiceSearchExpression extends AbstractOpenApiSchema {
                         log.log(Level.FINER, "Input data matches schema 'ExchangeServicePropertyExpression'");
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for ExchangeServicePropertyExpression failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for ExchangeServicePropertyExpression failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'ExchangeServicePropertyExpression'", e);
                     }
 
@@ -159,7 +157,7 @@ public class ExchangeServiceSearchExpression extends AbstractOpenApiSchema {
                         return ret;
                     }
 
-                    throw new IOException(String.format(Locale.ROOT, "Failed deserialization for ExchangeServiceSearchExpression: %d classes match result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", match, errorMessages, jsonElement.toString()));
+                    throw new IOException(String.format(java.util.Locale.ROOT, "Failed deserialization for ExchangeServiceSearchExpression: %d classes match result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", match, errorMessages, jsonElement.toString()));
                 }
             }.nullSafe();
         }
@@ -234,6 +232,7 @@ public class ExchangeServiceSearchExpression extends AbstractOpenApiSchema {
      * @return The actual instance of `ExchangeServiceAndExpression`
      * @throws ClassCastException if the instance is not `ExchangeServiceAndExpression`
      */
+    @SuppressWarnings("unchecked")
     public ExchangeServiceAndExpression getExchangeServiceAndExpression() throws ClassCastException {
         return (ExchangeServiceAndExpression)super.getActualInstance();
     }
@@ -245,6 +244,7 @@ public class ExchangeServiceSearchExpression extends AbstractOpenApiSchema {
      * @return The actual instance of `ExchangeServiceOrExpression`
      * @throws ClassCastException if the instance is not `ExchangeServiceOrExpression`
      */
+    @SuppressWarnings("unchecked")
     public ExchangeServiceOrExpression getExchangeServiceOrExpression() throws ClassCastException {
         return (ExchangeServiceOrExpression)super.getActualInstance();
     }
@@ -256,6 +256,7 @@ public class ExchangeServiceSearchExpression extends AbstractOpenApiSchema {
      * @return The actual instance of `ExchangeServicePropertyExpression`
      * @throws ClassCastException if the instance is not `ExchangeServicePropertyExpression`
      */
+    @SuppressWarnings("unchecked")
     public ExchangeServicePropertyExpression getExchangeServicePropertyExpression() throws ClassCastException {
         return (ExchangeServicePropertyExpression)super.getActualInstance();
     }
@@ -275,7 +276,7 @@ public class ExchangeServiceSearchExpression extends AbstractOpenApiSchema {
             ExchangeServiceAndExpression.validateJsonElement(jsonElement);
             validCount++;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for ExchangeServiceAndExpression failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for ExchangeServiceAndExpression failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         // validate the json string with ExchangeServiceOrExpression
@@ -283,7 +284,7 @@ public class ExchangeServiceSearchExpression extends AbstractOpenApiSchema {
             ExchangeServiceOrExpression.validateJsonElement(jsonElement);
             validCount++;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for ExchangeServiceOrExpression failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for ExchangeServiceOrExpression failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         // validate the json string with ExchangeServicePropertyExpression
@@ -291,11 +292,11 @@ public class ExchangeServiceSearchExpression extends AbstractOpenApiSchema {
             ExchangeServicePropertyExpression.validateJsonElement(jsonElement);
             validCount++;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for ExchangeServicePropertyExpression failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for ExchangeServicePropertyExpression failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         if (validCount != 1) {
-            throw new IOException(String.format(Locale.ROOT, "The JSON string is invalid for ExchangeServiceSearchExpression with oneOf schemas: ExchangeServiceAndExpression, ExchangeServiceOrExpression, ExchangeServicePropertyExpression. %d class(es) match the result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", validCount, errorMessages, jsonElement.toString()));
+            throw new IOException(String.format(java.util.Locale.ROOT, "The JSON string is invalid for ExchangeServiceSearchExpression with oneOf schemas: ExchangeServiceAndExpression, ExchangeServiceOrExpression, ExchangeServicePropertyExpression. %d class(es) match the result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", validCount, errorMessages, jsonElement.toString()));
         }
     }
 

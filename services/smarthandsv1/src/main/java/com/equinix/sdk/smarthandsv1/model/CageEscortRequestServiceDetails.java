@@ -12,7 +12,6 @@
 package com.equinix.sdk.smarthandsv1.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.google.gson.TypeAdapter;
 import com.google.gson.annotations.JsonAdapter;
 import com.google.gson.annotations.SerializedName;
@@ -41,7 +40,6 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
-import java.util.Locale;
 
 import com.equinix.sdk.smarthandsv1.JSON;
 
@@ -323,10 +321,7 @@ public class CageEscortRequestServiceDetails {
    * (except the first line).
    */
   private String toIndentedString(Object o) {
-    if (o == null) {
-      return "null";
-    }
-    return o.toString().replace("\n", "\n    ");
+    return o == null ? "null" : o.toString().replace("\n", "\n    ");
   }
 
 
@@ -350,27 +345,27 @@ public class CageEscortRequestServiceDetails {
   public static void validateJsonElement(JsonElement jsonElement) throws IOException {
       if (jsonElement == null) {
         if (!CageEscortRequestServiceDetails.openapiRequiredFields.isEmpty()) { // has required fields but JSON element is null
-          throw new IllegalArgumentException(String.format(Locale.ROOT, "The required field(s) %s in CageEscortRequestServiceDetails is not found in the empty JSON string", CageEscortRequestServiceDetails.openapiRequiredFields.toString()));
+          throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "The required field(s) %s in CageEscortRequestServiceDetails is not found in the empty JSON string", CageEscortRequestServiceDetails.openapiRequiredFields.toString()));
         }
       }
 
       // check to make sure all required properties/fields are present in the JSON string
       for (String requiredField : CageEscortRequestServiceDetails.openapiRequiredFields) {
         if (jsonElement.getAsJsonObject().get(requiredField) == null) {
-          throw new IllegalArgumentException(String.format(Locale.ROOT, "The required field `%s` is not found in the JSON string: %s", requiredField, jsonElement.toString()));
+          throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "The required field `%s` is not found in the JSON string: %s", requiredField, jsonElement.toString()));
         }
       }
         JsonObject jsonObj = jsonElement.getAsJsonObject();
       if (!jsonObj.get("durationVisit").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `durationVisit` to be a primitive type in the JSON string but got `%s`", jsonObj.get("durationVisit").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `durationVisit` to be a primitive type in the JSON string but got `%s`", jsonObj.get("durationVisit").toString()));
       }
       // validate the required field `durationVisit`
       DurationVisitEnum.validateJsonElement(jsonObj.get("durationVisit"));
       if (!jsonObj.get("scopeOfWork").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `scopeOfWork` to be a primitive type in the JSON string but got `%s`", jsonObj.get("scopeOfWork").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `scopeOfWork` to be a primitive type in the JSON string but got `%s`", jsonObj.get("scopeOfWork").toString()));
       }
       if (!jsonObj.get("workVisitOrderNumber").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `workVisitOrderNumber` to be a primitive type in the JSON string but got `%s`", jsonObj.get("workVisitOrderNumber").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `workVisitOrderNumber` to be a primitive type in the JSON string but got `%s`", jsonObj.get("workVisitOrderNumber").toString()));
       }
   }
 
@@ -431,7 +426,7 @@ public class CageEscortRequestServiceDetails {
                    else if (entry.getValue().getAsJsonPrimitive().isBoolean())
                      instance.putAdditionalProperty(entry.getKey(), entry.getValue().getAsBoolean());
                    else
-                     throw new IllegalArgumentException(String.format(Locale.ROOT, "The field `%s` has unknown primitive type. Value: %s", entry.getKey(), entry.getValue().toString()));
+                     throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "The field `%s` has unknown primitive type. Value: %s", entry.getKey(), entry.getValue().toString()));
                  } else if (entry.getValue().isJsonArray()) {
                      instance.putAdditionalProperty(entry.getKey(), gson.fromJson(entry.getValue(), List.class));
                  } else { // JSON object

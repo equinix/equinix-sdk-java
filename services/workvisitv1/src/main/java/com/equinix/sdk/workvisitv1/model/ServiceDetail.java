@@ -12,7 +12,6 @@
 package com.equinix.sdk.workvisitv1.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.equinix.sdk.workvisitv1.model.ServiceDetailSchedule;
 import com.equinix.sdk.workvisitv1.model.Visitor;
 import com.google.gson.TypeAdapter;
@@ -45,7 +44,6 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
-import java.util.Locale;
 
 import com.equinix.sdk.workvisitv1.JSON;
 
@@ -271,10 +269,7 @@ public class ServiceDetail {
    * (except the first line).
    */
   private String toIndentedString(Object o) {
-    if (o == null) {
-      return "null";
-    }
-    return o.toString().replace("\n", "\n    ");
+    return o == null ? "null" : o.toString().replace("\n", "\n    ");
   }
 
 
@@ -298,32 +293,32 @@ public class ServiceDetail {
   public static void validateJsonElement(JsonElement jsonElement) throws IOException {
       if (jsonElement == null) {
         if (!ServiceDetail.openapiRequiredFields.isEmpty()) { // has required fields but JSON element is null
-          throw new IllegalArgumentException(String.format(Locale.ROOT, "The required field(s) %s in ServiceDetail is not found in the empty JSON string", ServiceDetail.openapiRequiredFields.toString()));
+          throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "The required field(s) %s in ServiceDetail is not found in the empty JSON string", ServiceDetail.openapiRequiredFields.toString()));
         }
       }
 
       // check to make sure all required properties/fields are present in the JSON string
       for (String requiredField : ServiceDetail.openapiRequiredFields) {
         if (jsonElement.getAsJsonObject().get(requiredField) == null) {
-          throw new IllegalArgumentException(String.format(Locale.ROOT, "The required field `%s` is not found in the JSON string: %s", requiredField, jsonElement.toString()));
+          throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "The required field `%s` is not found in the JSON string: %s", requiredField, jsonElement.toString()));
         }
       }
         JsonObject jsonObj = jsonElement.getAsJsonObject();
       if ((jsonObj.get("additionalDetails") != null && !jsonObj.get("additionalDetails").isJsonNull()) && !jsonObj.get("additionalDetails").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `additionalDetails` to be a primitive type in the JSON string but got `%s`", jsonObj.get("additionalDetails").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `additionalDetails` to be a primitive type in the JSON string but got `%s`", jsonObj.get("additionalDetails").toString()));
       }
       // validate the required field `schedule`
       ServiceDetailSchedule.validateJsonElement(jsonObj.get("schedule"));
-      // ensure the json data is an array
-      if (!jsonObj.get("visitors").isJsonArray()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `visitors` to be an array in the JSON string but got `%s`", jsonObj.get("visitors").toString()));
+      if (jsonObj.get("visitors") != null) {
+        if (!jsonObj.get("visitors").isJsonArray()) {
+          throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `visitors` to be an array in the JSON string but got `%s`", jsonObj.get("visitors").toString()));
+        }
+        JsonArray jsonArrayvisitors = jsonObj.getAsJsonArray("visitors");
+        // validate the required field `visitors` (array)
+        for (int i = 0; i < jsonArrayvisitors.size(); i++) {
+          Visitor.validateJsonElement(jsonArrayvisitors.get(i));
+        }
       }
-
-      JsonArray jsonArrayvisitors = jsonObj.getAsJsonArray("visitors");
-      // validate the required field `visitors` (array)
-      for (int i = 0; i < jsonArrayvisitors.size(); i++) {
-        Visitor.validateJsonElement(jsonArrayvisitors.get(i));
-      };
   }
 
   public static class CustomTypeAdapterFactory implements TypeAdapterFactory {
@@ -383,7 +378,7 @@ public class ServiceDetail {
                    else if (entry.getValue().getAsJsonPrimitive().isBoolean())
                      instance.putAdditionalProperty(entry.getKey(), entry.getValue().getAsBoolean());
                    else
-                     throw new IllegalArgumentException(String.format(Locale.ROOT, "The field `%s` has unknown primitive type. Value: %s", entry.getKey(), entry.getValue().toString()));
+                     throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "The field `%s` has unknown primitive type. Value: %s", entry.getKey(), entry.getValue().toString()));
                  } else if (entry.getValue().isJsonArray()) {
                      instance.putAdditionalProperty(entry.getKey(), gson.fromJson(entry.getValue(), List.class));
                  } else { // JSON object

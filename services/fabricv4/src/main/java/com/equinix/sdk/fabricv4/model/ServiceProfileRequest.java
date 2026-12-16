@@ -12,7 +12,6 @@
 package com.equinix.sdk.fabricv4.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.equinix.sdk.fabricv4.model.CustomField;
 import com.equinix.sdk.fabricv4.model.MarketingInfo;
 import com.equinix.sdk.fabricv4.model.Project;
@@ -902,6 +901,10 @@ public class ServiceProfileRequest {
       }
       if ((jsonObj.get("projectId") != null && !jsonObj.get("projectId").isJsonNull()) && !jsonObj.get("projectId").isJsonPrimitive()) {
         throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `projectId` to be a primitive type in the JSON string but got `%s`", jsonObj.get("projectId").toString()));
+      }
+      // validate the optional field `lastMileConfig`
+      if (jsonObj.get("lastMileConfig") != null && !jsonObj.get("lastMileConfig").isJsonNull()) {
+        ServiceProfileLastMileConfig.validateJsonElement(jsonObj.get("lastMileConfig"));
       }
   }
 

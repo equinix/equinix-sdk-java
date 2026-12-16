@@ -2,7 +2,7 @@
 
 Billing APIs
 - API version: 2.0
-  - Generator version: 7.16.0
+  - Generator version: 7.22.0
 
 The Billing API allows users to view summarized and detailed versions of invoices and credit memos. Users can filter the responses based on date range, account numbers, and transaction IDs. The user's permission is applied to retrieve the invoice summary, and invoice details will be from the past 12 months.
 

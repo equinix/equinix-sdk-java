@@ -12,7 +12,6 @@
 package com.equinix.sdk.fabricv4.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.equinix.sdk.fabricv4.model.InternetAccessPeeringIpv4Request;
 import com.equinix.sdk.fabricv4.model.InternetAccessPeeringIpv6Request;
 import com.google.gson.TypeAdapter;

@@ -2,7 +2,7 @@
 
 Work Visit
 - API version: 1.0
-  - Generator version: 7.16.0
+  - Generator version: 7.22.0
 
 Schedule a Work Visit by providing the IBX and cage you will need access to, the dates and times of the visit, and some basic information about the visitors who will be arriving at the site. Work visits have a maximum duration of two weeks. If a visitor needs to be on-site for more than two weeks please add them as a user with IBX access.
 

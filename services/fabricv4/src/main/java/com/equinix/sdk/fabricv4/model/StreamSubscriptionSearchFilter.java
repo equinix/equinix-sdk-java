@@ -12,7 +12,6 @@
 package com.equinix.sdk.fabricv4.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.equinix.sdk.fabricv4.model.StreamSubscriptionSearchOrFilter;
 import com.equinix.sdk.fabricv4.model.StreamSubscriptionSearchSimpleExpression;
 import com.google.gson.TypeAdapter;
@@ -37,7 +36,6 @@ import java.util.HashSet;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
-import java.util.Locale;
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
@@ -117,7 +115,7 @@ public class StreamSubscriptionSearchFilter extends AbstractOpenApiSchema {
                         return ret;
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for StreamSubscriptionSearchSimpleExpression failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for StreamSubscriptionSearchSimpleExpression failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'StreamSubscriptionSearchSimpleExpression'", e);
                     }
                     // deserialize StreamSubscriptionSearchOrFilter
@@ -130,11 +128,11 @@ public class StreamSubscriptionSearchFilter extends AbstractOpenApiSchema {
                         return ret;
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for StreamSubscriptionSearchOrFilter failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for StreamSubscriptionSearchOrFilter failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'StreamSubscriptionSearchOrFilter'", e);
                     }
 
-                    throw new IOException(String.format(Locale.ROOT, "Failed deserialization for StreamSubscriptionSearchFilter: no class matches result, expected at least 1. Detailed failure message for anyOf schemas: %s. JSON: %s", errorMessages, jsonElement.toString()));
+                    throw new IOException(String.format(java.util.Locale.ROOT, "Failed deserialization for StreamSubscriptionSearchFilter: no class matches result, expected at least 1. Detailed failure message for anyOf schemas: %s. JSON: %s", errorMessages, jsonElement.toString()));
                 }
             }.nullSafe();
         }
@@ -232,7 +230,7 @@ public class StreamSubscriptionSearchFilter extends AbstractOpenApiSchema {
             StreamSubscriptionSearchSimpleExpression.validateJsonElement(jsonElement);
             return;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for StreamSubscriptionSearchSimpleExpression failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for StreamSubscriptionSearchSimpleExpression failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         // validate the json string with StreamSubscriptionSearchOrFilter
@@ -240,10 +238,10 @@ public class StreamSubscriptionSearchFilter extends AbstractOpenApiSchema {
             StreamSubscriptionSearchOrFilter.validateJsonElement(jsonElement);
             return;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for StreamSubscriptionSearchOrFilter failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for StreamSubscriptionSearchOrFilter failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
-        throw new IOException(String.format(Locale.ROOT, "The JSON string is invalid for StreamSubscriptionSearchFilter with anyOf schemas: StreamSubscriptionSearchOrFilter, StreamSubscriptionSearchSimpleExpression. no class match the result, expected at least 1. Detailed failure message for anyOf schemas: %s. JSON: %s", errorMessages, jsonElement.toString()));
+        throw new IOException(String.format(java.util.Locale.ROOT, "The JSON string is invalid for StreamSubscriptionSearchFilter with anyOf schemas: StreamSubscriptionSearchOrFilter, StreamSubscriptionSearchSimpleExpression. no class match the result, expected at least 1. Detailed failure message for anyOf schemas: %s. JSON: %s", errorMessages, jsonElement.toString()));
     }
 
     /**

@@ -12,7 +12,6 @@
 package com.equinix.sdk.fabricv4.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.equinix.sdk.fabricv4.model.ApiConfig;
 import com.equinix.sdk.fabricv4.model.AuthenticationKey;
 import com.equinix.sdk.fabricv4.model.ServiceProfileAccessPointTypeCOLO;
@@ -43,7 +42,6 @@ import java.util.HashSet;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
-import java.util.Locale;
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
@@ -123,7 +121,7 @@ public class ServiceProfileAccessPointType extends AbstractOpenApiSchema {
                         log.log(Level.FINER, "Input data matches schema 'ServiceProfileAccessPointTypeCOLO'");
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for ServiceProfileAccessPointTypeCOLO failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for ServiceProfileAccessPointTypeCOLO failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'ServiceProfileAccessPointTypeCOLO'", e);
                     }
                     // deserialize ServiceProfileAccessPointTypeVD
@@ -135,7 +133,7 @@ public class ServiceProfileAccessPointType extends AbstractOpenApiSchema {
                         log.log(Level.FINER, "Input data matches schema 'ServiceProfileAccessPointTypeVD'");
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for ServiceProfileAccessPointTypeVD failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for ServiceProfileAccessPointTypeVD failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'ServiceProfileAccessPointTypeVD'", e);
                     }
 
@@ -145,7 +143,7 @@ public class ServiceProfileAccessPointType extends AbstractOpenApiSchema {
                         return ret;
                     }
 
-                    throw new IOException(String.format(Locale.ROOT, "Failed deserialization for ServiceProfileAccessPointType: %d classes match result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", match, errorMessages, jsonElement.toString()));
+                    throw new IOException(String.format(java.util.Locale.ROOT, "Failed deserialization for ServiceProfileAccessPointType: %d classes match result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", match, errorMessages, jsonElement.toString()));
                 }
             }.nullSafe();
         }
@@ -214,6 +212,7 @@ public class ServiceProfileAccessPointType extends AbstractOpenApiSchema {
      * @return The actual instance of `ServiceProfileAccessPointTypeCOLO`
      * @throws ClassCastException if the instance is not `ServiceProfileAccessPointTypeCOLO`
      */
+    @SuppressWarnings("unchecked")
     public ServiceProfileAccessPointTypeCOLO getServiceProfileAccessPointTypeCOLO() throws ClassCastException {
         return (ServiceProfileAccessPointTypeCOLO)super.getActualInstance();
     }
@@ -225,6 +224,7 @@ public class ServiceProfileAccessPointType extends AbstractOpenApiSchema {
      * @return The actual instance of `ServiceProfileAccessPointTypeVD`
      * @throws ClassCastException if the instance is not `ServiceProfileAccessPointTypeVD`
      */
+    @SuppressWarnings("unchecked")
     public ServiceProfileAccessPointTypeVD getServiceProfileAccessPointTypeVD() throws ClassCastException {
         return (ServiceProfileAccessPointTypeVD)super.getActualInstance();
     }
@@ -244,7 +244,7 @@ public class ServiceProfileAccessPointType extends AbstractOpenApiSchema {
             ServiceProfileAccessPointTypeCOLO.validateJsonElement(jsonElement);
             validCount++;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for ServiceProfileAccessPointTypeCOLO failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for ServiceProfileAccessPointTypeCOLO failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         // validate the json string with ServiceProfileAccessPointTypeVD
@@ -252,11 +252,11 @@ public class ServiceProfileAccessPointType extends AbstractOpenApiSchema {
             ServiceProfileAccessPointTypeVD.validateJsonElement(jsonElement);
             validCount++;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for ServiceProfileAccessPointTypeVD failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for ServiceProfileAccessPointTypeVD failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         if (validCount != 1) {
-            throw new IOException(String.format(Locale.ROOT, "The JSON string is invalid for ServiceProfileAccessPointType with oneOf schemas: ServiceProfileAccessPointTypeCOLO, ServiceProfileAccessPointTypeVD. %d class(es) match the result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", validCount, errorMessages, jsonElement.toString()));
+            throw new IOException(String.format(java.util.Locale.ROOT, "The JSON string is invalid for ServiceProfileAccessPointType with oneOf schemas: ServiceProfileAccessPointTypeCOLO, ServiceProfileAccessPointTypeVD. %d class(es) match the result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", validCount, errorMessages, jsonElement.toString()));
         }
     }
 

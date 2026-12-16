@@ -2,7 +2,7 @@
 
 Trouble Ticket
 - API version: 1.0
-  - Generator version: 7.16.0
+  - Generator version: 7.22.0
 
 If you are experiencing an issue that is impacting your service, please enter your information and submit a trouble ticket. If this issue is not impacting your service, please submit a Smart Hands request.
 

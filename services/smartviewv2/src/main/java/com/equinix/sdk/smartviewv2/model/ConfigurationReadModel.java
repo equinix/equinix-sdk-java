@@ -12,7 +12,6 @@
 package com.equinix.sdk.smartviewv2.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.google.gson.TypeAdapter;
 import com.google.gson.annotations.JsonAdapter;
 import com.google.gson.annotations.SerializedName;
@@ -41,7 +40,6 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
-import java.util.Locale;
 
 import com.equinix.sdk.smartviewv2.JSON;
 
@@ -427,10 +425,7 @@ public class ConfigurationReadModel {
    * (except the first line).
    */
   private String toIndentedString(Object o) {
-    if (o == null) {
-      return "null";
-    }
-    return o.toString().replace("\n", "\n    ");
+    return o == null ? "null" : o.toString().replace("\n", "\n    ");
   }
 
 
@@ -454,35 +449,35 @@ public class ConfigurationReadModel {
   public static void validateJsonElement(JsonElement jsonElement) throws IOException {
       if (jsonElement == null) {
         if (!ConfigurationReadModel.openapiRequiredFields.isEmpty()) { // has required fields but JSON element is null
-          throw new IllegalArgumentException(String.format(Locale.ROOT, "The required field(s) %s in ConfigurationReadModel is not found in the empty JSON string", ConfigurationReadModel.openapiRequiredFields.toString()));
+          throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "The required field(s) %s in ConfigurationReadModel is not found in the empty JSON string", ConfigurationReadModel.openapiRequiredFields.toString()));
         }
       }
         JsonObject jsonObj = jsonElement.getAsJsonObject();
       if ((jsonObj.get("thresholdValue") != null && !jsonObj.get("thresholdValue").isJsonNull()) && !jsonObj.get("thresholdValue").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `thresholdValue` to be a primitive type in the JSON string but got `%s`", jsonObj.get("thresholdValue").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `thresholdValue` to be a primitive type in the JSON string but got `%s`", jsonObj.get("thresholdValue").toString()));
       }
       if ((jsonObj.get("thresholdValueDisplayName") != null && !jsonObj.get("thresholdValueDisplayName").isJsonNull()) && !jsonObj.get("thresholdValueDisplayName").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `thresholdValueDisplayName` to be a primitive type in the JSON string but got `%s`", jsonObj.get("thresholdValueDisplayName").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `thresholdValueDisplayName` to be a primitive type in the JSON string but got `%s`", jsonObj.get("thresholdValueDisplayName").toString()));
       }
       if ((jsonObj.get("unitOfMeasurement") != null && !jsonObj.get("unitOfMeasurement").isJsonNull()) && !jsonObj.get("unitOfMeasurement").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `unitOfMeasurement` to be a primitive type in the JSON string but got `%s`", jsonObj.get("unitOfMeasurement").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `unitOfMeasurement` to be a primitive type in the JSON string but got `%s`", jsonObj.get("unitOfMeasurement").toString()));
       }
       if ((jsonObj.get("thresholdType") != null && !jsonObj.get("thresholdType").isJsonNull()) && !jsonObj.get("thresholdType").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `thresholdType` to be a primitive type in the JSON string but got `%s`", jsonObj.get("thresholdType").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `thresholdType` to be a primitive type in the JSON string but got `%s`", jsonObj.get("thresholdType").toString()));
       }
       // validate the optional field `thresholdType`
       if (jsonObj.get("thresholdType") != null && !jsonObj.get("thresholdType").isJsonNull()) {
         ThresholdTypeEnum.validateJsonElement(jsonObj.get("thresholdType"));
       }
       if ((jsonObj.get("conditionName") != null && !jsonObj.get("conditionName").isJsonNull()) && !jsonObj.get("conditionName").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `conditionName` to be a primitive type in the JSON string but got `%s`", jsonObj.get("conditionName").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `conditionName` to be a primitive type in the JSON string but got `%s`", jsonObj.get("conditionName").toString()));
       }
       // validate the optional field `conditionName`
       if (jsonObj.get("conditionName") != null && !jsonObj.get("conditionName").isJsonNull()) {
         ConditionNameEnum.validateJsonElement(jsonObj.get("conditionName"));
       }
       if ((jsonObj.get("configurationVersion") != null && !jsonObj.get("configurationVersion").isJsonNull()) && !jsonObj.get("configurationVersion").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `configurationVersion` to be a primitive type in the JSON string but got `%s`", jsonObj.get("configurationVersion").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `configurationVersion` to be a primitive type in the JSON string but got `%s`", jsonObj.get("configurationVersion").toString()));
       }
   }
 
@@ -543,7 +538,7 @@ public class ConfigurationReadModel {
                    else if (entry.getValue().getAsJsonPrimitive().isBoolean())
                      instance.putAdditionalProperty(entry.getKey(), entry.getValue().getAsBoolean());
                    else
-                     throw new IllegalArgumentException(String.format(Locale.ROOT, "The field `%s` has unknown primitive type. Value: %s", entry.getKey(), entry.getValue().toString()));
+                     throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "The field `%s` has unknown primitive type. Value: %s", entry.getKey(), entry.getValue().toString()));
                  } else if (entry.getValue().isJsonArray()) {
                      instance.putAdditionalProperty(entry.getKey(), gson.fromJson(entry.getValue(), List.class));
                  } else { // JSON object

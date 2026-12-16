@@ -2,7 +2,7 @@
 
 Cross Connect
 - API version: 2.0
-  - Generator version: 7.16.0
+  - Generator version: 7.22.0
 
 A Cross Connect is a physical cable connection that uses a coaxial, fiber or sometimes copper cable to connect customers equipment directly to other customers equipment inside Equinix data centers. Since cross connects transmit data point-to-point between computing systems inside our facility, they are not susceptible to the latency or congestion problems of the public Internet and can be relied upon to operate at consistently high speeds.
 

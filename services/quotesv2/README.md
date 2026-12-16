@@ -2,7 +2,7 @@
 
 Quote APIs
 - API version: 2.0
-  - Generator version: 7.16.0
+  - Generator version: 7.22.0
 
 Quote API allow users to retrieve detailed information about their Equinix quote. Users can use this API to get line level product and service pricing. In additional, users can also obtain important information such as quote expiry date and terms of use. Note that only quotes from the past 12 months will be returned.
 

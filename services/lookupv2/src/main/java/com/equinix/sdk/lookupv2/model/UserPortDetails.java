@@ -12,7 +12,6 @@
 package com.equinix.sdk.lookupv2.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.equinix.sdk.lookupv2.model.ConnectionServices;
 import com.google.gson.TypeAdapter;
 import com.google.gson.annotations.JsonAdapter;
@@ -43,7 +42,6 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
-import java.util.Locale;
 
 import com.equinix.sdk.lookupv2.JSON;
 
@@ -261,10 +259,7 @@ public class UserPortDetails {
    * (except the first line).
    */
   private String toIndentedString(Object o) {
-    if (o == null) {
-      return "null";
-    }
-    return o.toString().replace("\n", "\n    ");
+    return o == null ? "null" : o.toString().replace("\n", "\n    ");
   }
 
 
@@ -288,22 +283,22 @@ public class UserPortDetails {
   public static void validateJsonElement(JsonElement jsonElement) throws IOException {
       if (jsonElement == null) {
         if (!UserPortDetails.openapiRequiredFields.isEmpty()) { // has required fields but JSON element is null
-          throw new IllegalArgumentException(String.format(Locale.ROOT, "The required field(s) %s in UserPortDetails is not found in the empty JSON string", UserPortDetails.openapiRequiredFields.toString()));
+          throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "The required field(s) %s in UserPortDetails is not found in the empty JSON string", UserPortDetails.openapiRequiredFields.toString()));
         }
       }
         JsonObject jsonObj = jsonElement.getAsJsonObject();
       if ((jsonObj.get("serialNumber") != null && !jsonObj.get("serialNumber").isJsonNull()) && !jsonObj.get("serialNumber").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `serialNumber` to be a primitive type in the JSON string but got `%s`", jsonObj.get("serialNumber").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `serialNumber` to be a primitive type in the JSON string but got `%s`", jsonObj.get("serialNumber").toString()));
       }
       // validate the optional field `connectionServicesName`
       if (jsonObj.get("connectionServicesName") != null && !jsonObj.get("connectionServicesName").isJsonNull()) {
         ConnectionServices.validateJsonElement(jsonObj.get("connectionServicesName"));
       }
       if ((jsonObj.get("zSideProviderName") != null && !jsonObj.get("zSideProviderName").isJsonNull()) && !jsonObj.get("zSideProviderName").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `zSideProviderName` to be a primitive type in the JSON string but got `%s`", jsonObj.get("zSideProviderName").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `zSideProviderName` to be a primitive type in the JSON string but got `%s`", jsonObj.get("zSideProviderName").toString()));
       }
       if ((jsonObj.get("circuitId") != null && !jsonObj.get("circuitId").isJsonNull()) && !jsonObj.get("circuitId").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `circuitId` to be a primitive type in the JSON string but got `%s`", jsonObj.get("circuitId").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `circuitId` to be a primitive type in the JSON string but got `%s`", jsonObj.get("circuitId").toString()));
       }
   }
 
@@ -364,7 +359,7 @@ public class UserPortDetails {
                    else if (entry.getValue().getAsJsonPrimitive().isBoolean())
                      instance.putAdditionalProperty(entry.getKey(), entry.getValue().getAsBoolean());
                    else
-                     throw new IllegalArgumentException(String.format(Locale.ROOT, "The field `%s` has unknown primitive type. Value: %s", entry.getKey(), entry.getValue().toString()));
+                     throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "The field `%s` has unknown primitive type. Value: %s", entry.getKey(), entry.getValue().toString()));
                  } else if (entry.getValue().isJsonArray()) {
                      instance.putAdditionalProperty(entry.getKey(), gson.fromJson(entry.getValue(), List.class));
                  } else { // JSON object
