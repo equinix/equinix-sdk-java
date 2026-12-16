@@ -1,0 +1,75 @@
+# Folly configuration for the Fabric integration tests.
+# Responses for search and list calls are fixed, because Folly does not build them from the resource store.
+specs: ./specs
+
+tokens:
+  - operation: POST /oauth2/v1/token
+requireToken: true
+
+fixed:
+  - operation: GET /fabric/v4/metros/{metroCode}
+    body: { code: SV, name: Silicon Valley, region: AMER, country: US }
+  - operation: GET /fabric/v4/routerPackages/{routerPackageCode}
+    body: { code: STANDARD, description: Standard package, totalIPv4RoutesMax: 4000, totalIPv6RoutesMax: 4000 }
+  - operation: GET /fabric/v4/routers/{routerId}/actions
+    body:
+      data: [{ type: ROUTE_TABLE_ENTRY_UPDATE, state: SUCCEEDED, uuid: 3a4b5c6d-7e8f-4a0b-9c1d-2e3f4a5b6c7d, changeLog: { createdDateTime: "2026-01-01T00:00:00.000Z" } }]
+      pagination: { offset: 0, limit: 20, total: 1 }
+  - operation: POST /fabric/v4/routers/search
+    body:
+      data: [{ type: XF_ROUTER, uuid: 1f2e3d4c-5b6a-4978-8695-a4b3c2d1e0f1, name: panthers-test-java-sdk, state: PROVISIONED, location: { metroCode: DC } }]
+      pagination: { offset: 0, limit: 20, total: 1 }
+  - operation: POST /fabric/v4/ports/search
+    body:
+      data:
+        - { type: XF_PORT, uuid: c791f8cb-5cc9-cc90-8ce0-306a5c00a4e1, name: folly-DC-Dot1q-1, state: ACTIVE, encapsulation: { type: DOT1Q }, location: { metroCode: DC, metroName: Washington, region: AMER, ibx: DC1 } }
+        - { type: XF_PORT, uuid: c791f8cb-5cc9-cc90-8ce0-306a5c00a4e2, name: folly-DC-Dot1q-2, state: ACTIVE, encapsulation: { type: DOT1Q }, location: { metroCode: DC, metroName: Washington, region: AMER, ibx: DC1 } }
+        - { type: XF_PORT, uuid: c791f8cb-5cc9-cc90-8ce0-306a5c00a4e3, name: folly-SV-Dot1q-1, state: ACTIVE, encapsulation: { type: DOT1Q }, location: { metroCode: SV, metroName: Silicon Valley, region: AMER, ibx: SV1 } }
+        - { type: XF_PORT, uuid: c791f8cb-5cc9-cc90-8ce0-306a5c00a4e4, name: folly-SV-Dot1q-2, state: ACTIVE, encapsulation: { type: DOT1Q }, location: { metroCode: SV, metroName: Silicon Valley, region: AMER, ibx: SV1 } }
+      pagination: { offset: 0, limit: 100, total: 4 }
+  - operation: GET /fabric/v4/serviceProfiles
+    body:
+      data: [{ type: L2_PROFILE, uuid: 5fa8d5f2-4b0e-4d1a-9a55-1d2f5a5c0a01, name: folly-sp, state: ACTIVE, visibility: PUBLIC, metros: [{ code: SV, name: Silicon Valley }], accessPointTypeConfigs: [{ type: COLO, supportedBandwidths: [50, 100, 200, 500], allowRemoteConnections: true, connectionLabel: Connection }] }, { type: L2_PROFILE, uuid: 5fa8d5f2-4b0e-4d1a-9a55-1d2f5a5c0a02, name: folly-sp-2, state: ACTIVE, visibility: PUBLIC, metros: [{ code: SV, name: Silicon Valley }], accessPointTypeConfigs: [{ type: COLO, supportedBandwidths: [50, 100, 200, 500], allowRemoteConnections: true, connectionLabel: Connection }] }]
+      pagination: { offset: 0, limit: 10, total: 2 }
+  - operation: POST /fabric/v4/serviceProfiles/search
+    body:
+      data: [{ type: L2_PROFILE, uuid: 5fa8d5f2-4b0e-4d1a-9a55-1d2f5a5c0a01, name: folly-sp, state: ACTIVE, visibility: PUBLIC, metros: [{ code: SV, name: Silicon Valley }], accessPointTypeConfigs: [{ type: COLO, supportedBandwidths: [50, 100, 200, 500], allowRemoteConnections: true, connectionLabel: Connection }] }, { type: L2_PROFILE, uuid: 5fa8d5f2-4b0e-4d1a-9a55-1d2f5a5c0a02, name: folly-sp-2, state: ACTIVE, visibility: PUBLIC, metros: [{ code: SV, name: Silicon Valley }], accessPointTypeConfigs: [{ type: COLO, supportedBandwidths: [50, 100, 200, 500], allowRemoteConnections: true, connectionLabel: Connection }] }]
+      pagination: { offset: 0, limit: 20, total: 2 }
+  - operation: GET /fabric/v4/serviceProfiles/{serviceProfileId}/metros
+    body:
+      data: [{ code: SV, name: Silicon Valley }]
+      pagination: { offset: 0, limit: 10, total: 1 }
+  - operation: POST /fabric/v4/connections/search
+    body: {"data": [{"href": "https://api.equinix.com/fabric/v4/connections/3a58dd05-f46d-4b1d-a154-2e85c396ea62", "type": "EVPL_VC", "uuid": "3a58dd05-f46d-4b1d-a154-2e85c396ea62", "name": "My-Layer2-Connection", "bandwidth": 1000, "direction": "OUTGOING", "isRemote": true, "redundancy": {"priority": "PRIMARY", "group": "7cf39156-9dec-40f7-a254-9bb401342e83"}, "aSide": {"accessPoint": {"type": "COLO", "uuid": "b840a1db-5639-639f-97e0-328a5c00a874", "name": "exmapple-access-point-name-aside", "port": {"href": "https://api.equinix.com/fabric/v4/ports/a00cef6f-8e35-4794-9ff9-665e084e4e6d", "uuid": "a00cef6f-8e35-4794-9ff9-665e084e4e6d"}}, "linkProtocol": {"type": "DOT1Q", "vlanTag": 1001}}, "zSide": {"accessPoint": {"type": "SP", "uuid": "b840a1db-5639-639f-97e0-328a5c00a875", "name": "exmapple-access-point-name-zside", "profile": {"href": "https://api.equinix.com/fabric/v4/serviceProfiles/22d4e853-ef33-4ff0-b5b2-a2b1d5dfa50c", "uuid": "22d4e853-ef33-4ff0-b5b2-a2b1d5dfa50c"}, "location": {"metroCode": "MX", "metroName": "Mexico City", "sellerRegion": "us-west-1"}}}, "routingProtocols": [{"type": "EBGP", "seqId": "03f7294b-42ce-42b6-9cc8-1e1b46d8183a", "state": "ACTIVE", "customerAsn": 65500, "providerAsn": 65000, "bgpAuthKey": "testAuthKey", "ipv4": {"customerPeerIp": "169.254.255.2/30", "providerPeerIp": "169.254.255.1/30"}}], "operation": {"providerStatus": "AVAILABLE", "equinixStatus": "PROVISIONED", "maintenanceStatus": "SCHEDULED", "lockEnabled": true}, "changeLog": {"createdDateTime": "2020-05-21T10:30:00Z", "updatedDateTime": "2020-05-21T10:30:00Z"}, "project": {"projectId": "2c10d60e-29c1-4721-ad1a-b531f4e04717"}, "state": "ACTIVE"}], "pagination": {"offset": 0, "limit": 5, "total": 1}}
+
+resources:
+  - name: connection
+    collection: POST /fabric/v4/connections
+    onCreate: { state: ACTIVE, operation: { equinixStatus: PROVISIONED, providerStatus: AVAILABLE } }
+    lifecycle:
+      ACTIVE: { onDelete: DEPROVISIONED }
+  - name: service-profile
+    collection: POST /fabric/v4/serviceProfiles
+    onCreate: { state: ACTIVE }
+    lifecycle:
+      ACTIVE: { onDelete: DELETED }
+  - name: routing-protocol
+    collection: POST /fabric/v4/connections/{connectionId}/routingProtocols
+    onCreate: { state: PROVISIONING }
+    lifecycle:
+      PROVISIONING: { after: { reads: 1 }, to: PROVISIONED }
+      PROVISIONED: { onDelete: DEPROVISIONING }
+      DEPROVISIONING: { after: { reads: 1 }, to: DEPROVISIONED }
+  - name: ip-block
+    collection: POST /fabric/v4/ipBlocks
+    onCreate: { state: ACTIVE }
+    lifecycle:
+      ACTIVE: { onDelete: DELETING }
+      DELETING: { after: { reads: 1 }, to: DELETED }
+  - name: internet-access-service
+    collection: POST /fabric/v4/internetAccessServices
+    onCreate: { state: PROVISIONING, href: https://api.equinix.com/fabric/v4/internetAccessServices/folly }
+    lifecycle:
+      PROVISIONING: { after: { reads: 1 }, to: PROVISIONED }
+      PROVISIONED: { onDelete: DEPROVISIONING }
+      DEPROVISIONING: { after: { reads: 1 }, to: DEPROVISIONED }

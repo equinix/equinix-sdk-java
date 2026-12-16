@@ -1,0 +1,57 @@
+{
+  "users": [
+    {
+      "name": "fcr",
+      "client_id": "folly-client-id",
+      "client_secret": "folly-client-secret",
+      "accountNumber": "201257",
+      "accountNumberEIA": "201257",
+      "projectId": "33ec651f-cc99-48e0-94d3-47466899cdc7",
+      "iaProfileUuid": "6a1e3e4c-2c61-4c1d-8a0e-9c1b0b7f6a10",
+      "ports": [
+        {
+          "uuid": "c791f8cb-5cc9-cc90-8ce0-306a5c00a4ee",
+          "name": "folly-port-1",
+          "type": "XF_PORT",
+          "encapsulation": "DOT1Q",
+          "location": {
+            "metroCode": "SV",
+            "metroName": "Silicon Valley",
+            "region": "AMER",
+            "ibx": "SV1"
+          }
+        },
+        {
+          "uuid": "c791f8cb-5cc9-cc90-8ce0-306a5c00a4ef",
+          "name": "folly-port-2",
+          "type": "XF_PORT",
+          "encapsulation": "DOT1Q",
+          "location": {
+            "metroCode": "SV",
+            "metroName": "Silicon Valley",
+            "region": "AMER",
+            "ibx": "SV1"
+          }
+        }
+      ],
+      "virtualDevices": [
+        {
+          "uuid": "6f1b9d2a-3b7c-4e55-8d5a-0c2f5e8a9b11",
+          "name": "folly-device",
+          "orderNumber": "1-123456"
+        }
+      ]
+    },
+    {
+      "name": "fnv",
+      "client_id": "folly-client-id",
+      "client_secret": "folly-client-secret",
+      "accountNumber": "201257",
+      "projectId": "33ec651f-cc99-48e0-94d3-47466899cdc7",
+      "ports": [],
+      "virtualDevices": [],
+      "accountNumberEIA": "201257",
+      "iaProfileUuid": "6a1e3e4c-2c61-4c1d-8a0e-9c1b0b7f6a10"
+    }
+  ]
+}
