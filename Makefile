@@ -14,11 +14,12 @@ CRI=docker # nerdctl
 OPENAPI_GENERATOR=${CRI} run --rm -u ${CURRENT_UID}:${CURRENT_GID} -v $(CURDIR):/workdir -w /workdir ${OPENAPI_IMAGE}
 
 SPEC_BASE_DIR=spec/services
-# Common templates are in templates/. Only fabricv4 has service-specific templates. It can replace
-# a common template with a file of the same relative path in templates/services/fabricv4/. Code
-# generation merges both into a temporary directory for each service, and the generator reads that
-# directory. Do not add service-specific templates for other services.
+# Common templates are in templates/. A service in SERVICES_WITH_TEMPLATES can replace a common
+# template with a file of the same relative path in templates/services/<service>/. Code generation
+# merges both into a temporary directory for each service, and the generator reads that directory.
+# Do not add services to this list. New services must use the common templates.
 SHARED_TEMPLATE_DIR=templates
+SERVICES_WITH_TEMPLATES=fabricv4
 TEMPLATE_BUILD_DIR=build/templates
 CODE_BASE_DIR=services
 
@@ -67,7 +68,7 @@ ifneq ($(NEEDS_SERVICE),)
   CODE_DIR=${CODE_BASE_DIR}/${PACKAGE_NAME}
   SERVICE_TEMPLATE_DIR=${SHARED_TEMPLATE_DIR}/services/${PACKAGE_NAME}
   ifneq ($(wildcard $(SERVICE_TEMPLATE_DIR)),)
-    ifneq ($(service),fabricv4)
+    ifeq ($(filter $(service),$(SERVICES_WITH_TEMPLATES)),)
       $(error Service-specific templates are not supported for '$(service)'. Add common templates to $(SHARED_TEMPLATE_DIR) instead)
     endif
   endif
