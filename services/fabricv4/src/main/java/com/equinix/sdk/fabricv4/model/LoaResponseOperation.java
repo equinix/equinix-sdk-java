@@ -48,7 +48,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * LoaResponseOperation
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class LoaResponseOperation {
   public static final String SERIALIZED_NAME_CONSUMERS_COUNT = "consumersCount";
   @SerializedName(SERIALIZED_NAME_CONSUMERS_COUNT)

@@ -48,7 +48,7 @@ import com.equinix.sdk.shipmentsv1.JSON;
 /**
  * ClientErrorType
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ClientErrorType {
   public static final String SERIALIZED_NAME_CODE = "code";
   @SerializedName(SERIALIZED_NAME_CODE)

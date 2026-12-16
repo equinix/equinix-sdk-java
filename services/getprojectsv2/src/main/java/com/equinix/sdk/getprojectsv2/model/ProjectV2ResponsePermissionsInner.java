@@ -50,7 +50,7 @@ import com.equinix.sdk.getprojectsv2.JSON;
 /**
  * ProjectV2ResponsePermissionsInner
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ProjectV2ResponsePermissionsInner {
   public static final String SERIALIZED_NAME_ACTIONS = "actions";
   @SerializedName(SERIALIZED_NAME_ACTIONS)

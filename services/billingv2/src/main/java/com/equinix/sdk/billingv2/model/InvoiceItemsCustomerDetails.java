@@ -49,7 +49,7 @@ import com.equinix.sdk.billingv2.JSON;
 /**
  * InvoiceItemsCustomerDetails
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class InvoiceItemsCustomerDetails {
   public static final String SERIALIZED_NAME_ACCOUNT_NAME = "accountName";
   @SerializedName(SERIALIZED_NAME_ACCOUNT_NAME)

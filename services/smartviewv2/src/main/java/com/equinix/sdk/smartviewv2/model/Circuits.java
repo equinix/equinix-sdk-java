@@ -48,7 +48,7 @@ import com.equinix.sdk.smartviewv2.JSON;
 /**
  * Circuits
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class Circuits {
   /**
    * Gets or Sets name

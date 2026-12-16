@@ -49,7 +49,7 @@ import com.equinix.sdk.workvisitsv2.JSON;
 /**
  * WorkvisitsAdditionalInfo
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class WorkvisitsAdditionalInfo {
   public static final String SERIALIZED_NAME_VISIT_START_DATE_TIME = "visitStartDateTime";
   @SerializedName(SERIALIZED_NAME_VISIT_START_DATE_TIME)

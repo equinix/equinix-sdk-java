@@ -52,7 +52,7 @@ import com.equinix.sdk.stsv1.JSON;
 /**
  * Represents a trust relationship with an OpenID Connect Identity Provider.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class OIDCProvider {
   public static final String SERIALIZED_NAME_JWKS = "jwks";
   @SerializedName(SERIALIZED_NAME_JWKS)

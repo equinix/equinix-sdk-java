@@ -49,7 +49,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * Bandwidth utilization statistics (octet counters-based)
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class BandwidthUtilization {
   /**
    * Aggregated data transfer capacity. Possible values- Mbps, megabits (1 million bits) per second; Gbps, gigabits (1 billion bits) per second.

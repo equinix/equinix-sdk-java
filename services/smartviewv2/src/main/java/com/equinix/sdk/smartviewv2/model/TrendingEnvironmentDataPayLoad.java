@@ -51,7 +51,7 @@ import com.equinix.sdk.smartviewv2.JSON;
 /**
  * TrendingEnvironmentDataPayLoad
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class TrendingEnvironmentDataPayLoad {
   public static final String SERIALIZED_NAME_IBX = "ibx";
   @SerializedName(SERIALIZED_NAME_IBX)

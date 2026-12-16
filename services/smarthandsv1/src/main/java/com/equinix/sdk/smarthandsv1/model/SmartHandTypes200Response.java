@@ -51,7 +51,7 @@ import com.equinix.sdk.smarthandsv1.JSON;
 /**
  * SmartHandTypes200Response
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class SmartHandTypes200Response {
   public static final String SERIALIZED_NAME_SMARTHANDS = "smarthands";
   @SerializedName(SERIALIZED_NAME_SMARTHANDS)

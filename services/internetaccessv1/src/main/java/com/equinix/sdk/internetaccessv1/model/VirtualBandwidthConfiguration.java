@@ -48,7 +48,7 @@ import com.equinix.sdk.internetaccessv1.JSON;
 /**
  * VirtualBandwidthConfiguration
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class VirtualBandwidthConfiguration {
   /**
    * Gets or Sets useCase

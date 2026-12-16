@@ -48,7 +48,7 @@ import com.equinix.sdk.internetaccessv1.JSON;
 /**
  * IpBlockAddressingPlans
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class IpBlockAddressingPlans {
   public static final String SERIALIZED_NAME_SIZE = "size";
   @SerializedName(SERIALIZED_NAME_SIZE)

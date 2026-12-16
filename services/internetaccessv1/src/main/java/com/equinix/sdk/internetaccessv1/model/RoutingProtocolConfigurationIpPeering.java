@@ -49,7 +49,7 @@ import com.equinix.sdk.internetaccessv1.JSON;
 /**
  * RoutingProtocolConfigurationIpPeering
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class RoutingProtocolConfigurationIpPeering {
   public static final String SERIALIZED_NAME_VRRP_ENABLED = "vrrpEnabled";
   @SerializedName(SERIALIZED_NAME_VRRP_ENABLED)

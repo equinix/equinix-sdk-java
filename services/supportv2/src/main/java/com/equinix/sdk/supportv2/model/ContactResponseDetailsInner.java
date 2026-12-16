@@ -48,7 +48,7 @@ import com.equinix.sdk.supportv2.JSON;
 /**
  * ContactResponseDetailsInner
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ContactResponseDetailsInner {
   /**
    * Communication type.

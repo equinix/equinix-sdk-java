@@ -49,7 +49,7 @@ import com.equinix.sdk.securecabinetv1.JSON;
 /**
  * Order details.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class OrderItem {
   public static final String SERIALIZED_NAME_DRAW_CAPACITY = "drawCapacity";
   @SerializedName(SERIALIZED_NAME_DRAW_CAPACITY)

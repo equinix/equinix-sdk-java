@@ -52,7 +52,7 @@ import com.equinix.sdk.internetaccessv1.JSON;
 /**
  * PriceSummary
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class PriceSummary {
   public static final String SERIALIZED_NAME_CHARGES = "charges";
   @SerializedName(SERIALIZED_NAME_CHARGES)

@@ -52,7 +52,7 @@ import com.equinix.sdk.networkedgev1.JSON;
 /**
  * Pricing details response
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class PriceResponse {
   public static final String SERIALIZED_NAME_BILLING_COMMENCEMENT_DATE_TIME = "billingCommencementDateTime";
   @SerializedName(SERIALIZED_NAME_BILLING_COMMENCEMENT_DATE_TIME)

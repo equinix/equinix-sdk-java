@@ -50,7 +50,7 @@ import com.equinix.sdk.crossconnectsv2.JSON;
 /**
  * ZSideWithPatchPanel
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ZSideWithPatchPanel {
   public static final String SERIALIZED_NAME_CONNECTOR_TYPE = "connectorType";
   @SerializedName(SERIALIZED_NAME_CONNECTOR_TYPE)

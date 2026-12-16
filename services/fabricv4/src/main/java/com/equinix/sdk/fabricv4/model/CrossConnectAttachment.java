@@ -49,7 +49,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * Cross Connect Attachment.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class CrossConnectAttachment {
   public static final String SERIALIZED_NAME_ATTACHMENT_ID = "attachmentId";
   @SerializedName(SERIALIZED_NAME_ATTACHMENT_ID)

@@ -48,7 +48,7 @@ import com.equinix.sdk.smartviewv2.JSON;
 /**
  * ConfigurationReadModel
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ConfigurationReadModel {
   public static final String SERIALIZED_NAME_THRESHOLD_VALUE = "thresholdValue";
   @SerializedName(SERIALIZED_NAME_THRESHOLD_VALUE)

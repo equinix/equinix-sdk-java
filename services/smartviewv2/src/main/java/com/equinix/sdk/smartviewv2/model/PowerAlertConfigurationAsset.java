@@ -48,7 +48,7 @@ import com.equinix.sdk.smartviewv2.JSON;
 /**
  * An asset included in a power alert configuration
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class PowerAlertConfigurationAsset {
   public static final String SERIALIZED_NAME_ASSET_ID = "assetId";
   @SerializedName(SERIALIZED_NAME_ASSET_ID)

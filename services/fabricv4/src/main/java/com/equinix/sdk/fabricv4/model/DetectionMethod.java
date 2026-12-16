@@ -48,7 +48,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * DetectionMethod
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class DetectionMethod {
   /**
    * * THRESHOLD - Alert when a metric crosses a defined threshold by user. * OUTLIER - Intelligent Alert that has an outlier behavior. This option is currently supported for metro latency metric. 

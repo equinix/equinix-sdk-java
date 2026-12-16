@@ -51,7 +51,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * Represents a note added to a LOA by an  authorized user from either the issuer or requestor organization 
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class LoaNoteDetails {
   /**
    * Indicates which party added the note. &lt;br&gt; ISSUER — note was added by a user from the issuer organization. &lt;br&gt; REQUESTOR — note was added by a user from the requestor organization. 

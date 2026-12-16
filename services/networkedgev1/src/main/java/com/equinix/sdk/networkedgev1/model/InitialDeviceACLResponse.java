@@ -49,7 +49,7 @@ import com.equinix.sdk.networkedgev1.JSON;
 /**
  * InitialDeviceACLResponse
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class InitialDeviceACLResponse {
   public static final String SERIALIZED_NAME_ACL_TEMPLATE = "aclTemplate";
   @SerializedName(SERIALIZED_NAME_ACL_TEMPLATE)

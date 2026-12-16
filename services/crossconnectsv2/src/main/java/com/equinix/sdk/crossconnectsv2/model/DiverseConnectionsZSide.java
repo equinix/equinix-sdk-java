@@ -50,7 +50,7 @@ import com.equinix.sdk.crossconnectsv2.JSON;
 /**
  * DiverseConnectionsZSide
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class DiverseConnectionsZSide {
   public static final String SERIALIZED_NAME_PATCH_PANEL = "patchPanel";
   @SerializedName(SERIALIZED_NAME_PATCH_PANEL)

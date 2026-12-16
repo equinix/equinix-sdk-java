@@ -48,7 +48,7 @@ import com.equinix.sdk.diloav1.JSON;
 /**
  * Additional information for error.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class AdditionalInfo {
   public static final String SERIALIZED_NAME_REASON = "reason";
   @SerializedName(SERIALIZED_NAME_REASON)

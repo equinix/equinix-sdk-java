@@ -48,7 +48,7 @@ import com.equinix.sdk.orderhistoryv1.JSON;
 /**
  * Sort
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class Sort {
   /**
    * ORDERING_CONTACT sort is applicable on ordering contact last name.

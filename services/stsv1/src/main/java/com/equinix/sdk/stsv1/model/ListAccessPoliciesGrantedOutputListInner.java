@@ -48,7 +48,7 @@ import com.equinix.sdk.stsv1.JSON;
 /**
  * ListAccessPoliciesGrantedOutputListInner
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ListAccessPoliciesGrantedOutputListInner {
   public static final String SERIALIZED_NAME_ACCESS_POLICY_ID = "accessPolicyId";
   @SerializedName(SERIALIZED_NAME_ACCESS_POLICY_ID)

@@ -48,7 +48,7 @@ import com.equinix.sdk.crossconnectsv2.JSON;
 /**
  * ZSideWithLOA
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ZSideWithLOA {
   public static final String SERIALIZED_NAME_LOA_ATTACHMENT_ID = "loaAttachmentId";
   @SerializedName(SERIALIZED_NAME_LOA_ATTACHMENT_ID)

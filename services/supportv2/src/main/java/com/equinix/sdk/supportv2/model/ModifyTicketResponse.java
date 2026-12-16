@@ -48,7 +48,7 @@ import com.equinix.sdk.supportv2.JSON;
 /**
  * ModifyTicketResponse
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ModifyTicketResponse {
   public static final String SERIALIZED_NAME_TICKET_ID = "ticketId";
   @SerializedName(SERIALIZED_NAME_TICKET_ID)

@@ -48,7 +48,7 @@ import com.equinix.sdk.smarthandsv1.JSON;
 /**
  * SmarthandType
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class SmarthandType {
   /**
    * Smarthand Type

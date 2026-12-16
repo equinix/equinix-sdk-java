@@ -14,8 +14,13 @@ CRI=docker # nerdctl
 OPENAPI_GENERATOR=${CRI} run --rm -u ${CURRENT_UID}:${CURRENT_GID} -v $(CURDIR):/workdir -w /workdir ${OPENAPI_IMAGE}
 
 SPEC_BASE_DIR=spec/services
-# Every service uses the shared templates. Only fabricv4 has service-specific templates.
+# Common templates are in templates/. A service in SERVICES_WITH_TEMPLATES can replace a common
+# template with a file of the same relative path in templates/services/<service>/. Code generation
+# merges both into a temporary directory for each service, and the generator reads that directory.
+# Do not add services to this list. New services must use the common templates.
 SHARED_TEMPLATE_DIR=templates
+SERVICES_WITH_TEMPLATES=fabricv4
+TEMPLATE_BUILD_DIR=build/templates
 CODE_BASE_DIR=services
 
 # Each service has a settings file at config/services/<service>.mk.
@@ -48,7 +53,6 @@ ifneq ($(NEEDS_SERVICE),)
   #   SPEC_URL                      required. URL of the OpenAPI spec file.
   #   SPEC_FILE                     local file name of the spec. Default: openapi.yaml.
   #   CODEGEN_EXTRA_ARGS            extra arguments for openapi-generator.
-  #   TEMPLATE_DIR                  only fabricv4 sets this. All other services use the shared templates.
   include $(SERVICE_CONFIG_DIR)/$(service).mk
 
   ifeq ($(strip $(SPEC_URL)),)
@@ -62,12 +66,13 @@ ifneq ($(NEEDS_SERVICE),)
 
   PACKAGE_NAME=${service}
   CODE_DIR=${CODE_BASE_DIR}/${PACKAGE_NAME}
-  TEMPLATE_DIR ?= ${SHARED_TEMPLATE_DIR}
-  ifneq ($(TEMPLATE_DIR),$(SHARED_TEMPLATE_DIR))
-    ifneq ($(service),fabricv4)
-      $(error Service-specific templates are not supported for '$(service)'. Add shared templates to $(SHARED_TEMPLATE_DIR) instead)
+  SERVICE_TEMPLATE_DIR=${SHARED_TEMPLATE_DIR}/services/${PACKAGE_NAME}
+  ifneq ($(wildcard $(SERVICE_TEMPLATE_DIR)),)
+    ifeq ($(filter $(service),$(SERVICES_WITH_TEMPLATES)),)
+      $(error Service-specific templates are not supported for '$(service)'. Add common templates to $(SHARED_TEMPLATE_DIR) instead)
     endif
   endif
+  MERGED_TEMPLATE_DIR=${TEMPLATE_BUILD_DIR}/${PACKAGE_NAME}
   SPEC_FETCHED_DIR=${SPEC_BASE_DIR}/${PACKAGE_NAME}/oas3.fetched
   SPEC_PATCH_DIR=${SPEC_BASE_DIR}/${PACKAGE_NAME}/patches
   SPEC_PATCHED_DIR=${SPEC_BASE_DIR}/${PACKAGE_NAME}/oas3.patched
@@ -150,7 +155,13 @@ patch-post:
 clean:
 	rm -rf $(CODE_DIR)
 
+# Build the template directory for the service: the common templates first, then the
+# service-specific templates on top. A service file replaces the common file with the same path.
 codegen:
+	rm -rf ${MERGED_TEMPLATE_DIR}
+	mkdir -p ${MERGED_TEMPLATE_DIR}
+	find ${SHARED_TEMPLATE_DIR} -mindepth 1 -maxdepth 1 ! -name services -exec cp -R {} ${MERGED_TEMPLATE_DIR}/ \;
+	if [ -d ${SERVICE_TEMPLATE_DIR} ]; then cp -R ${SERVICE_TEMPLATE_DIR}/. ${MERGED_TEMPLATE_DIR}/; fi
 	${OPENAPI_GENERATOR} generate -g java \
 		${CODEGEN_EXTRA_ARGS} \
 		--http-user-agent "${USER_AGENT}" \
@@ -160,7 +171,7 @@ codegen:
 		-p apiPackage="com.equinix.sdk.${PACKAGE_NAME}.api" \
 		-p modelPackage="com.equinix.sdk.${PACKAGE_NAME}.model" \
 		-i ${SPEC_INPUT_DIR}/${SPEC_FILE} \
-		-t ${TEMPLATE_DIR} \
+		-t ${MERGED_TEMPLATE_DIR} \
 		-c config/openapi-generator.json \
 		-o ${CODE_DIR} \
 		--git-repo-id ${GIT_REPO} \

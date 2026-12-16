@@ -49,7 +49,7 @@ import com.equinix.sdk.diloav1.JSON;
 /**
  * Product interface
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class CreateProduct {
   /**
    * Product type.

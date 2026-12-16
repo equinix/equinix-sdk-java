@@ -49,7 +49,7 @@ import com.equinix.sdk.networkedgev1.JSON;
 /**
  * An object that has the analysis of services associated with the backup or services added to the device since the backup.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class RestoreBackupInfoVerboseServices {
   public static final String SERIALIZED_NAME_SERVICE_NAME = "serviceName";
   @SerializedName(SERIALIZED_NAME_SERVICE_NAME)

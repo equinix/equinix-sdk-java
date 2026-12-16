@@ -48,7 +48,7 @@ import com.equinix.sdk.ticketsv2.JSON;
 /**
  * Provide Billing Tickets product specific details to support faster trouble resolution.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class BILLING0010XXXX {
   public static final String SERIALIZED_NAME_INVOICE_ID = "invoiceId";
   @SerializedName(SERIALIZED_NAME_INVOICE_ID)

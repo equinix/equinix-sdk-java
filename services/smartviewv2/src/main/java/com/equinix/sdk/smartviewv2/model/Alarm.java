@@ -53,7 +53,7 @@ import com.equinix.sdk.smartviewv2.JSON;
 /**
  * message data
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class Alarm {
   public static final String SERIALIZED_NAME_STREAM_ID = "streamId";
   @SerializedName(SERIALIZED_NAME_STREAM_ID)

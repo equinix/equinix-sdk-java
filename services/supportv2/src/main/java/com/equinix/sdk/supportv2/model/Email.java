@@ -49,7 +49,7 @@ import com.equinix.sdk.supportv2.JSON;
 /**
  * Email conversation attached to the case. e.g. email conversation with a technician, email conversation with a customer, etc...
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class Email {
   public static final String SERIALIZED_NAME_ID = "id";
   @SerializedName(SERIALIZED_NAME_ID)

@@ -49,7 +49,7 @@ import com.equinix.sdk.securecabinetv1.JSON;
 /**
  * AcCircuitConfig
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class AcCircuitConfig {
   public static final String SERIALIZED_NAME_VOLTAGE = "voltage";
   @SerializedName(SERIALIZED_NAME_VOLTAGE)

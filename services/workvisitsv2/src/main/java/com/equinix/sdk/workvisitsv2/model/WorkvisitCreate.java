@@ -54,7 +54,7 @@ import com.equinix.sdk.workvisitsv2.JSON;
 /**
  * WorkvisitCreate
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class WorkvisitCreate {
   public static final String SERIALIZED_NAME_DESCRIPTION = "description";
   @SerializedName(SERIALIZED_NAME_DESCRIPTION)

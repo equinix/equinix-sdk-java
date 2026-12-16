@@ -48,7 +48,7 @@ import com.equinix.sdk.diloav1.JSON;
 /**
  * An element describing the current document&#39;s relationship to a designated external resource.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class Link {
   /**
    * Attribute describing the relationship (&#39;rel&#39;) of the linked resource to its associated document.

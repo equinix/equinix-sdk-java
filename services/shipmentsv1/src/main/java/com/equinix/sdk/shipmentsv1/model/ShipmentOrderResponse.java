@@ -48,7 +48,7 @@ import com.equinix.sdk.shipmentsv1.JSON;
 /**
  * ShipmentOrderResponse
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ShipmentOrderResponse {
   public static final String SERIALIZED_NAME_ORDER_REFERENCE_ID = "OrderReferenceId";
   @SerializedName(SERIALIZED_NAME_ORDER_REFERENCE_ID)

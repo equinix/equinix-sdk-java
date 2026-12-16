@@ -48,7 +48,7 @@ import com.equinix.sdk.internetaccessv1.JSON;
 /**
  * PortConnectivitySource
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class PortConnectivitySource {
   /**
    * Type of Port Connectivity Source, where COLO corresponds to the port owned by the Customer 

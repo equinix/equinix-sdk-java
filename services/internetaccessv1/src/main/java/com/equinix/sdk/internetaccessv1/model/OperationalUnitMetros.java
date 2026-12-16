@@ -48,7 +48,7 @@ import com.equinix.sdk.internetaccessv1.JSON;
 /**
  * OperationalUnitMetros
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class OperationalUnitMetros {
   public static final String SERIALIZED_NAME_METRO_CODE = "metroCode";
   @SerializedName(SERIALIZED_NAME_METRO_CODE)

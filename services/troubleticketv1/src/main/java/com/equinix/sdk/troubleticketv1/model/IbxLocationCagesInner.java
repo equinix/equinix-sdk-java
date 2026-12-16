@@ -50,7 +50,7 @@ import com.equinix.sdk.troubleticketv1.JSON;
 /**
  * IbxLocationCagesInner
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class IbxLocationCagesInner {
   public static final String SERIALIZED_NAME_CAGE = "cage";
   @SerializedName(SERIALIZED_NAME_CAGE)

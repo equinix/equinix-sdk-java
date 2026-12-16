@@ -48,7 +48,7 @@ import com.equinix.sdk.diloav1.JSON;
 /**
  * CreatePatchPanelPort
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class CreatePatchPanelPort {
   public static final String SERIALIZED_NAME_CONNECTOR_TYPE = "connectorType";
   @SerializedName(SERIALIZED_NAME_CONNECTOR_TYPE)

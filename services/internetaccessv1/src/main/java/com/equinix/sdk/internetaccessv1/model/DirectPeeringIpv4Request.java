@@ -50,7 +50,7 @@ import com.equinix.sdk.internetaccessv1.JSON;
 /**
  * DirectPeeringIpv4Request
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class DirectPeeringIpv4Request {
   public static final String SERIALIZED_NAME_EQUINIX_PEER_IPS = "equinixPeerIps";
   @SerializedName(SERIALIZED_NAME_EQUINIX_PEER_IPS)

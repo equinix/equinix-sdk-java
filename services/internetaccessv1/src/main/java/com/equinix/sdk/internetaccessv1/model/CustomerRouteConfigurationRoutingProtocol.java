@@ -49,7 +49,7 @@ import com.equinix.sdk.internetaccessv1.JSON;
 /**
  * One of properties ipv4 and ipv6 will be always present in routing protocol object.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class CustomerRouteConfigurationRoutingProtocol {
   /**
    * Gets or Sets type

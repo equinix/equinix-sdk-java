@@ -55,7 +55,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * Connection type-specific operational data
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ConnectionOperation {
   public static final String SERIALIZED_NAME_PROVIDER_STATUS = "providerStatus";
   @SerializedName(SERIALIZED_NAME_PROVIDER_STATUS)

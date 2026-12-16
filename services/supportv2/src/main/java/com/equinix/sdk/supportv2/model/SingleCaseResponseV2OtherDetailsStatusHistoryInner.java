@@ -50,7 +50,7 @@ import com.equinix.sdk.supportv2.JSON;
 /**
  * SingleCaseResponseV2OtherDetailsStatusHistoryInner
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class SingleCaseResponseV2OtherDetailsStatusHistoryInner {
   public static final String SERIALIZED_NAME_STATUS = "status";
   @SerializedName(SERIALIZED_NAME_STATUS)

@@ -50,7 +50,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * MetricDatapointsInner
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class MetricDatapointsInner {
   public static final String SERIALIZED_NAME_END_DATE_TIME = "endDateTime";
   @SerializedName(SERIALIZED_NAME_END_DATE_TIME)

@@ -49,7 +49,7 @@ import com.equinix.sdk.securecabinetv1.JSON;
 /**
  * Dimensions
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class Dimensions {
   public static final String SERIALIZED_NAME_WIDTH = "width";
   @SerializedName(SERIALIZED_NAME_WIDTH)

@@ -51,7 +51,7 @@ import com.equinix.sdk.supportv2.JSON;
 /**
  * ModifyCase
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ModifyCase {
   public static final String SERIALIZED_NAME_TEXT = "text";
   @SerializedName(SERIALIZED_NAME_TEXT)

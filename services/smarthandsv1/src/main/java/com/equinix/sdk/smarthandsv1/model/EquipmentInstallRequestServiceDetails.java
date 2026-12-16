@@ -48,7 +48,7 @@ import com.equinix.sdk.smarthandsv1.JSON;
 /**
  * EquipmentInstallRequestServiceDetails
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class EquipmentInstallRequestServiceDetails {
   public static final String SERIALIZED_NAME_DEVICE_LOCATION = "deviceLocation";
   @SerializedName(SERIALIZED_NAME_DEVICE_LOCATION)

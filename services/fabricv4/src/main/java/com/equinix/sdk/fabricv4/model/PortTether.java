@@ -48,7 +48,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * Port physical connection
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class PortTether {
   public static final String SERIALIZED_NAME_CROSS_CONNECT_ID = "crossConnectId";
   @SerializedName(SERIALIZED_NAME_CROSS_CONNECT_ID)

@@ -49,7 +49,7 @@ import com.equinix.sdk.networkedgev1.JSON;
 /**
  * DeviceRebootResponse
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class DeviceRebootResponse {
   public static final String SERIALIZED_NAME_DEVICE_U_U_I_D = "deviceUUID";
   @SerializedName(SERIALIZED_NAME_DEVICE_U_U_I_D)

@@ -49,7 +49,7 @@ import com.equinix.sdk.shipmentsv1.JSON;
 /**
  * The \&quot;amount\&quot; attribute denotes how much money the Purchase Order contains. This \&quot;amount\&quot; is measured in the currency type listed in the customer&#39;s account.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class Price {
   public static final String SERIALIZED_NAME_AMOUNT = "amount";
   @SerializedName(SERIALIZED_NAME_AMOUNT)

@@ -49,7 +49,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * Connection redundancy configuration
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ConnectionRedundancy {
   public static final String SERIALIZED_NAME_GROUP = "group";
   @SerializedName(SERIALIZED_NAME_GROUP)

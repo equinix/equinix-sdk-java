@@ -48,7 +48,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * Z-Side demarcation point. &lt;br&gt; Specify the destination patch panel and ports. &lt;br&gt; Specify cageUniqueSpaceId and cabinetUniqueSpaceId to identify the destination space. 
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class CrossConnectZSideRequestDemarcationPoint {
   public static final String SERIALIZED_NAME_PATCH_PANEL_ID = "patchPanelId";
   @SerializedName(SERIALIZED_NAME_PATCH_PANEL_ID)

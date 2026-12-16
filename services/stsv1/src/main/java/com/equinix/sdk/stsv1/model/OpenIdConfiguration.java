@@ -50,7 +50,7 @@ import com.equinix.sdk.stsv1.JSON;
 /**
  * An OpenID Connect discovery document (RFC 8414).
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class OpenIdConfiguration {
   public static final String SERIALIZED_NAME_ISSUER = "issuer";
   @SerializedName(SERIALIZED_NAME_ISSUER)

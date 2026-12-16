@@ -55,7 +55,7 @@ import com.equinix.sdk.supportv2.JSON;
 /**
  * Additional details of the case, such as category, status history and product line items.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class SingleCaseResponseV2OtherDetails {
   public static final String SERIALIZED_NAME_CONTACT_U_C_M_I_D = "contactUCMID";
   @SerializedName(SERIALIZED_NAME_CONTACT_U_C_M_I_D)

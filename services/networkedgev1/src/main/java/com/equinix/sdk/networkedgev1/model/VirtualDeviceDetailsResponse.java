@@ -58,7 +58,7 @@ import com.equinix.sdk.networkedgev1.JSON;
 /**
  * Detailed virtual device information
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class VirtualDeviceDetailsResponse {
   public static final String SERIALIZED_NAME_ACCOUNT_NAME = "accountName";
   @SerializedName(SERIALIZED_NAME_ACCOUNT_NAME)

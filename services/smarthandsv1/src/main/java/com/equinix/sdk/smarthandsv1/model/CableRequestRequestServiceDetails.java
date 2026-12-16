@@ -48,7 +48,7 @@ import com.equinix.sdk.smarthandsv1.JSON;
 /**
  * Please fill out the Media Type, Connector Type and Length (Specify in cm or ft) for each jumper cable and attach it to the form or complete scope of work text box when &#39;Quantity&#39; is greater than 1. You may mix jumper types but if you require more than 10 cables, the site will contact you for scheduling of your request based on parts and availability. Please select the best option for your scheduling needs. If &#39;Quantity&#39; is 1, then below &#39;Media Type&#39;, &#39;Connector Type&#39; and &#39;Length (feet/cm)&#39; objects are mandatory.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class CableRequestRequestServiceDetails {
   /**
    * Media Type.

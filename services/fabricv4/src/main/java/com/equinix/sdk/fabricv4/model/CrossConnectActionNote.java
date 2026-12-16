@@ -49,7 +49,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * Note supplied by the customer when responding to an action.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class CrossConnectActionNote {
   public static final String SERIALIZED_NAME_PARENT_NOTE = "parentNote";
   @SerializedName(SERIALIZED_NAME_PARENT_NOTE)

@@ -48,7 +48,7 @@ import com.equinix.sdk.accesstokenv1.JSON;
 /**
  * Oauth2TokenRequest
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class Oauth2TokenRequest {
   public static final String SERIALIZED_NAME_USER_NAME = "user_name";
   @SerializedName(SERIALIZED_NAME_USER_NAME)

@@ -50,7 +50,7 @@ import com.equinix.sdk.networkedgev1.JSON;
 /**
  * Details of the nodes in a cluster
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ClusterNodeDetails {
   public static final String SERIALIZED_NAME_NODE0 = "node0";
   @SerializedName(SERIALIZED_NAME_NODE0)

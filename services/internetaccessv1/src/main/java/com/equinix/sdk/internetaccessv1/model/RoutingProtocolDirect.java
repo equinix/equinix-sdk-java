@@ -58,7 +58,7 @@ import com.equinix.sdk.internetaccessv1.JSON;
 /**
  * RoutingProtocolDirect
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class RoutingProtocolDirect extends RoutingProtocolReadModel {
   public RoutingProtocolDirect() {
   }

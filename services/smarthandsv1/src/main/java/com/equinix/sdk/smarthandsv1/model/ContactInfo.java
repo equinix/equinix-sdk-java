@@ -48,7 +48,7 @@ import com.equinix.sdk.smarthandsv1.JSON;
 /**
  * Use this model to build contact object. Ordering and notification contacts are are always equinix registered contacts and we only expect username and rest of the details will be looked up. It is important to know that when username is provided all other attributes apart from contactType will be ignored 
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ContactInfo {
   /**
    * Contact Type, possible values are ORDERING, NOTIFICATION, TECHNICAL

@@ -49,7 +49,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * A-Side configuration. Always a patch panel port from your cage. 
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class OpticalConnectASideRequest {
   public static final String SERIALIZED_NAME_DEMARCATION_POINT = "demarcationPoint";
   @SerializedName(SERIALIZED_NAME_DEMARCATION_POINT)

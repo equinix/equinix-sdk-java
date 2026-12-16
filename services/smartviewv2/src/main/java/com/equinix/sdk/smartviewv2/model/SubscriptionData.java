@@ -57,7 +57,7 @@ import com.equinix.sdk.smartviewv2.JSON;
 /**
  * SubscriptionData
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class SubscriptionData {
   public static final String SERIALIZED_NAME_ALARM_MESSAGE_DATA = "alarmMessageData";
   @SerializedName(SERIALIZED_NAME_ALARM_MESSAGE_DATA)

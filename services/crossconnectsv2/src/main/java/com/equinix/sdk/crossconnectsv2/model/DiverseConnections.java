@@ -50,7 +50,7 @@ import com.equinix.sdk.crossconnectsv2.JSON;
 /**
  * Diversified cross connect or redundant cross connect for the availability. If its a new redundant connection, A-Side and Z-Side is mandatory. If it is existing connection, Cross Connect serial number and type is mandatory.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class DiverseConnections {
   /**
    * Redundant connection with existing connections or new connections

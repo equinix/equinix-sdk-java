@@ -50,7 +50,7 @@ import com.equinix.sdk.networkedgev1.JSON;
 /**
  * Detailed interface statistics
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class InterfaceStatsDetailObject {
   public static final String SERIALIZED_NAME_START_DATE_TIME = "startDateTime";
   @SerializedName(SERIALIZED_NAME_START_DATE_TIME)

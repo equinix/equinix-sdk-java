@@ -63,7 +63,7 @@ import com.google.gson.JsonParseException;
 
 import com.equinix.sdk.crossconnectsv2.JSON;
 
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class Layer1CreateContactsInner extends AbstractOpenApiSchema {
     private static final Logger log = Logger.getLogger(Layer1CreateContactsInner.class.getName());
 

@@ -48,7 +48,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * Stream subscription sink settings
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class StreamSubscriptionSinkSetting {
   public static final String SERIALIZED_NAME_EVENT_INDEX = "eventIndex";
   @SerializedName(SERIALIZED_NAME_EVENT_INDEX)

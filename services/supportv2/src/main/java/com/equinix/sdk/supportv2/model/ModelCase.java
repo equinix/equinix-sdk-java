@@ -53,7 +53,7 @@ import com.equinix.sdk.supportv2.JSON;
 /**
  * A case is a record of an issue in the system.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ModelCase {
   public static final String SERIALIZED_NAME_CODE = "code";
   @SerializedName(SERIALIZED_NAME_CODE)

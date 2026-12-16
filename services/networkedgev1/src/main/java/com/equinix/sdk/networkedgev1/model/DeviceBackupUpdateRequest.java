@@ -48,7 +48,7 @@ import com.equinix.sdk.networkedgev1.JSON;
 /**
  * Request to update a device backup
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class DeviceBackupUpdateRequest {
   public static final String SERIALIZED_NAME_NAME = "name";
   @SerializedName(SERIALIZED_NAME_NAME)

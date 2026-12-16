@@ -48,7 +48,7 @@ import com.equinix.sdk.diloav1.JSON;
 /**
  * Private beta access request
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class PrivateBetaAccessRequest {
   public static final String SERIALIZED_NAME_EMAIL = "email";
   @SerializedName(SERIALIZED_NAME_EMAIL)

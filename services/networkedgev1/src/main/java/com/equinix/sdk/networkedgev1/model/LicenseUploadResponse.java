@@ -48,7 +48,7 @@ import com.equinix.sdk.networkedgev1.JSON;
 /**
  * LicenseUploadResponse
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class LicenseUploadResponse {
   public static final String SERIALIZED_NAME_FILE_ID = "fileId";
   @SerializedName(SERIALIZED_NAME_FILE_ID)

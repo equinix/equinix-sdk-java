@@ -51,7 +51,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * Connection link protocol,virtual device or network configuration
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ServiceTokenSide {
   public static final String SERIALIZED_NAME_ACCESS_POINT_SELECTORS = "accessPointSelectors";
   @SerializedName(SERIALIZED_NAME_ACCESS_POINT_SELECTORS)

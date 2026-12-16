@@ -49,7 +49,7 @@ import com.equinix.sdk.smarthandsv1.JSON;
 /**
  * Move Jumper Cable Service Details Object. Please fill out the Cable ID, Current Device (Name, Slot, Port) and New Device (Name, Slot, Port) details for each jumper cable and attach it to the form or complete scope of work text box when &#39;Quantity&#39; is greater than 1. You may mix jumper types but if you require more than 12 jumpers ran, the site will contact you for scheduling of your request based on parts and availability. Please select the best option for your scheduling needs. If &#39;Quantity&#39; is 1, then below &#39;currentDeviceDetails&#39; and &#39;newDeviceDetails&#39; objects are mandatory.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class MoveJumperCableRequestServiceDetails {
   /**
    * Quantity.

@@ -49,7 +49,7 @@ import com.equinix.sdk.smartviewv2.JSON;
 /**
  * Information about the user who created the configuration
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class AlertConfigurationReadModelCreator {
   public static final String SERIALIZED_NAME_ACCOUNT_NO = "accountNo";
   @SerializedName(SERIALIZED_NAME_ACCOUNT_NO)

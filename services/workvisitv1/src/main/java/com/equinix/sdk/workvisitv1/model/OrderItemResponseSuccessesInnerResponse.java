@@ -48,7 +48,7 @@ import com.equinix.sdk.workvisitv1.JSON;
 /**
  * OrderItemResponseSuccessesInnerResponse
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class OrderItemResponseSuccessesInnerResponse {
   public static final String SERIALIZED_NAME_ORDER_NUMBER = "OrderNumber";
   @SerializedName(SERIALIZED_NAME_ORDER_NUMBER)

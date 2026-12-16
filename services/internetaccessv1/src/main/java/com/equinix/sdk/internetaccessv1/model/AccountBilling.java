@@ -49,7 +49,7 @@ import com.equinix.sdk.internetaccessv1.JSON;
 /**
  * AccountBilling
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class AccountBilling {
   public static final String SERIALIZED_NAME_SIGNATURE_REQUIRED = "signatureRequired";
   @SerializedName(SERIALIZED_NAME_SIGNATURE_REQUIRED)

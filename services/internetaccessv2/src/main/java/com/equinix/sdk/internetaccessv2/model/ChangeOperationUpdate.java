@@ -49,7 +49,7 @@ import com.equinix.sdk.internetaccessv2.JSON;
 /**
  * Change operation data
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ChangeOperationUpdate {
   public static final String SERIALIZED_NAME_OP = "op";
   @SerializedName(SERIALIZED_NAME_OP)

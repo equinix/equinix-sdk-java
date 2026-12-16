@@ -52,7 +52,7 @@ import com.equinix.sdk.smartviewv2.JSON;
 /**
  * Asset Details includes Tag Points with Data for the asset
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class AssetDetails {
   public static final String SERIALIZED_NAME_ASSET_ID = "assetId";
   @SerializedName(SERIALIZED_NAME_ASSET_ID)

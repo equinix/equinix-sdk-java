@@ -48,7 +48,7 @@ import com.equinix.sdk.stsv1.JSON;
 /**
  * Input for listing the access policies granted to a subject token within a project.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ListPoliciesGrantedInput {
   public static final String SERIALIZED_NAME_PROJECT_ID = "projectId";
   @SerializedName(SERIALIZED_NAME_PROJECT_ID)

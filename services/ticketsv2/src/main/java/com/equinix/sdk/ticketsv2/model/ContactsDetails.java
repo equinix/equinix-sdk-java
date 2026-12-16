@@ -48,7 +48,7 @@ import com.equinix.sdk.ticketsv2.JSON;
 /**
  * Contact details.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ContactsDetails {
   /**
    * Communications Type.

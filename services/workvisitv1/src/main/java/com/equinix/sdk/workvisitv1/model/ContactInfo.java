@@ -49,7 +49,7 @@ import com.equinix.sdk.workvisitv1.JSON;
 /**
  * ContactInfo
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ContactInfo {
   /**
    * Contact Type, possible values are ORDERING, NOTIFICATION, TECHNICAL

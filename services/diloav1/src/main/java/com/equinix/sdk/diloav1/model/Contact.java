@@ -51,7 +51,7 @@ import com.equinix.sdk.diloav1.JSON;
 /**
  * Contact interface
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class Contact {
   /**
    * Notification messages category relevant to a given contact person.

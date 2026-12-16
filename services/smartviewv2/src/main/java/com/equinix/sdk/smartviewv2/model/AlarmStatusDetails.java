@@ -48,7 +48,7 @@ import com.equinix.sdk.smartviewv2.JSON;
 /**
  * status details
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class AlarmStatusDetails {
   public static final String SERIALIZED_NAME_ACKNOWLEDGED = "acknowledged";
   @SerializedName(SERIALIZED_NAME_ACKNOWLEDGED)

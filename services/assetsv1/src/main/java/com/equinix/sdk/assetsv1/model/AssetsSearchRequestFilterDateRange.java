@@ -49,7 +49,7 @@ import com.equinix.sdk.assetsv1.JSON;
 /**
  * Date range filter. The installed date should be within this data range.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class AssetsSearchRequestFilterDateRange {
   public static final String SERIALIZED_NAME_FROM_DATE = "fromDate";
   @SerializedName(SERIALIZED_NAME_FROM_DATE)

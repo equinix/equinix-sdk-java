@@ -51,7 +51,7 @@ import com.equinix.sdk.supportv2.JSON;
 /**
  * The resolved request payload schema for one ticket code. &#x60;schema&#x60; is a map of field name to FieldDefinition; &#x60;example&#x60; is one full sample request body matching that schema. Both the set of fields and their sample values vary by ticket code — this structure is generic across all codes, but its content is not. 
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class RequestSchemaResponse {
   public static final String SERIALIZED_NAME_CODE = "code";
   @SerializedName(SERIALIZED_NAME_CODE)

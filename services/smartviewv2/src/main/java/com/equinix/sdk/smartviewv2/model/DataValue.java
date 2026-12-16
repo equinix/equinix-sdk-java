@@ -52,7 +52,7 @@ import com.equinix.sdk.smartviewv2.JSON;
 /**
  * This object contains a single reading for the data point.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class DataValue {
   public static final String SERIALIZED_NAME_VALUE = "value";
   @SerializedName(SERIALIZED_NAME_VALUE)

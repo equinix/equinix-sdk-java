@@ -53,7 +53,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * Last-mile provider catalog details.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ServiceProfileLastMileProductCatalog {
   public static final String SERIALIZED_NAME_NAME = "name";
   @SerializedName(SERIALIZED_NAME_NAME)

@@ -51,7 +51,7 @@ import com.equinix.sdk.smarthandsv1.JSON;
 /**
  * Move Jumper Cable Service Details Object. Please fill out the Media Type, Connector Type, Cable ID(optional), &#39;Should Equinix provide you Tx/Rx light levels, Yes Or No?&#39;, Devices to Connect details for Device#1 (Name/Panel, Device Slot, Device Ports) and Device#2(Optional) (Name/Panel, Device Slot, Device Ports) details for each jumper cable and attach it to the form or complete scope of work text box when &#39;Quantity&#39; is greater than 1. If any device is being shipped to Equinix, please include the shipment number. You may mix jumper types but if you require more than 12 jumpers ran, the site will contact you for scheduling of your request based on parts and availability. Please select the best option for your scheduling needs. If ‘Quantity’ is 1, then ‘Jumper Type’, Media Type, Connector Type, &#39;Should Equinix provide you Tx/Rx light levels?&#39; and Device details are mandatory.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class RunJumperCableRequestServiceDetails {
   /**
    * Quantity.

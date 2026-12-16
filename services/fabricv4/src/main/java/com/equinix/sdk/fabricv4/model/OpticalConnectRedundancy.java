@@ -49,7 +49,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * Optical Connect redundancy configuration. &lt;br&gt; Required only for DUAL_DIVERSE connection. 
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class OpticalConnectRedundancy {
   /**
    * Role within the diverse pair. &lt;br&gt; PRIMARY - first connection of the pair. &lt;br&gt; SECONDARY - the diverse connection on a separate path. 

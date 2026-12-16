@@ -56,7 +56,7 @@ import com.equinix.sdk.ticketsv2.JSON;
 /**
  * A ticket is a record of an issue in a ticket management system.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class Tickets {
   public static final String SERIALIZED_NAME_CATEGORY = "category";
   @SerializedName(SERIALIZED_NAME_CATEGORY)

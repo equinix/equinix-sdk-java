@@ -55,7 +55,7 @@ import com.equinix.sdk.quotesv2.JSON;
 /**
  * QuoteResponse
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class QuoteResponse {
   public static final String SERIALIZED_NAME_QUOTE_ID = "quoteId";
   @SerializedName(SERIALIZED_NAME_QUOTE_ID)

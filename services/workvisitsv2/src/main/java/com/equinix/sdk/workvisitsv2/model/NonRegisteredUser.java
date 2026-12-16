@@ -51,7 +51,7 @@ import com.equinix.sdk.workvisitsv2.JSON;
 /**
  * Contact information of a non-registered contact, including contact details.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class NonRegisteredUser {
   public static final String SERIALIZED_NAME_FIRST_NAME = "firstName";
   @SerializedName(SERIALIZED_NAME_FIRST_NAME)

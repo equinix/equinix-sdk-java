@@ -56,7 +56,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * Action Data. &lt;br&gt; notes and attachments are applicable for XC_INFORMATION_UPDATE and XC_DEINSTALL. &lt;br&gt; schedule, services, liveTrafficConsentProvided, notifications and order are applicable for XC_DEINSTALL. &lt;br&gt; Each schedule, service, note and attachment carries the href and the uuid of the sub-resource it refers to. &lt;br&gt; Not applicable to the other action types. 
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class CrossConnectActionResponseData {
   public static final String SERIALIZED_NAME_NOTES = "notes";
   @SerializedName(SERIALIZED_NAME_NOTES)

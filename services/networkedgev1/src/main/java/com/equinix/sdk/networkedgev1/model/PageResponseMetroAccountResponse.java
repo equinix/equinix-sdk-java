@@ -52,7 +52,7 @@ import com.equinix.sdk.networkedgev1.JSON;
 /**
  * Paginated response for metro accounts
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class PageResponseMetroAccountResponse {
   public static final String SERIALIZED_NAME_ACCOUNT_CREATE_URL = "accountCreateUrl";
   @SerializedName(SERIALIZED_NAME_ACCOUNT_CREATE_URL)

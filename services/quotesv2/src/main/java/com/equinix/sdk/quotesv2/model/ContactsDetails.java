@@ -48,7 +48,7 @@ import com.equinix.sdk.quotesv2.JSON;
 /**
  * Contact information.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ContactsDetails {
   /**
    * Communications Type 

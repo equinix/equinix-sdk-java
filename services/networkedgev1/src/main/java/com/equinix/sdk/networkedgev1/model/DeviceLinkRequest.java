@@ -52,7 +52,7 @@ import com.equinix.sdk.networkedgev1.JSON;
 /**
  * DeviceLinkRequest
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class DeviceLinkRequest {
   public static final String SERIALIZED_NAME_GROUP_NAME = "groupName";
   @SerializedName(SERIALIZED_NAME_GROUP_NAME)

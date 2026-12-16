@@ -50,7 +50,7 @@ import com.equinix.sdk.shipmentsv2.JSON;
 /**
  * Purchase order required only when the Account PO Bareing
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class PurchaseOrder {
   /**
    * Type of the Purchase Order

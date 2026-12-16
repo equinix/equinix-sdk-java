@@ -49,7 +49,7 @@ import com.equinix.sdk.ticketsv2.JSON;
 /**
  * ENVIRONMENT0003XXXX
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ENVIRONMENT0003XXXX {
   public static final String SERIALIZED_NAME_CALL_FROM_CAGE = "callFromCage";
   @SerializedName(SERIALIZED_NAME_CALL_FROM_CAGE)

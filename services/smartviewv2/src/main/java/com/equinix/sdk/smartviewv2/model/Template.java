@@ -51,7 +51,7 @@ import com.equinix.sdk.smartviewv2.JSON;
 /**
  * template is a blueprint for an asset.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class Template {
   public static final String SERIALIZED_NAME_ASSETS = "assets";
   @SerializedName(SERIALIZED_NAME_ASSETS)

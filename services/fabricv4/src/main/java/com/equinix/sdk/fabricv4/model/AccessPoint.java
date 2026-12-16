@@ -64,7 +64,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * Access point object
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class AccessPoint {
   public static final String SERIALIZED_NAME_TYPE = "type";
   @SerializedName(SERIALIZED_NAME_TYPE)

@@ -50,7 +50,7 @@ import com.equinix.sdk.supportv2.JSON;
 /**
  * Present when &#x60;status&#x60; is &#x60;deprecated&#x60;; null otherwise.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class TicketCodeDeprecation {
   public static final String SERIALIZED_NAME_SUNSET_AT = "sunsetAt";
   @SerializedName(SERIALIZED_NAME_SUNSET_AT)

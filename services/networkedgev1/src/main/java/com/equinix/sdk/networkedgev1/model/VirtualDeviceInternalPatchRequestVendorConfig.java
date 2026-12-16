@@ -48,7 +48,7 @@ import com.equinix.sdk.networkedgev1.JSON;
 /**
  * vendor config properties
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class VirtualDeviceInternalPatchRequestVendorConfig {
   public static final String SERIALIZED_NAME_DISABLE_PASSWORD = "disablePassword";
   @SerializedName(SERIALIZED_NAME_DISABLE_PASSWORD)

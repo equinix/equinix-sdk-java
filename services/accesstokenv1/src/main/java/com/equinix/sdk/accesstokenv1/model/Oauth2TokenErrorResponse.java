@@ -48,7 +48,7 @@ import com.equinix.sdk.accesstokenv1.JSON;
 /**
  * Oauth2TokenErrorResponse
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class Oauth2TokenErrorResponse {
   public static final String SERIALIZED_NAME_ERROR_DOMAIN = "error_domain";
   @SerializedName(SERIALIZED_NAME_ERROR_DOMAIN)

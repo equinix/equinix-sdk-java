@@ -49,7 +49,7 @@ import com.equinix.sdk.internetaccessv2.JSON;
 /**
  * CustomerRouteIpv4Request
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class CustomerRouteIpv4Request {
   public static final String SERIALIZED_NAME_IP_BLOCK = "ipBlock";
   @SerializedName(SERIALIZED_NAME_IP_BLOCK)

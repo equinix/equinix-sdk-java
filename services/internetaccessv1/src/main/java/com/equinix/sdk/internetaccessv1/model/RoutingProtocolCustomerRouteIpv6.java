@@ -49,7 +49,7 @@ import com.equinix.sdk.internetaccessv1.JSON;
 /**
  * RoutingProtocolCustomerRouteIpv6
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class RoutingProtocolCustomerRouteIpv6 {
   public static final String SERIALIZED_NAME_IMPORT_POLICY = "importPolicy";
   @SerializedName(SERIALIZED_NAME_IMPORT_POLICY)

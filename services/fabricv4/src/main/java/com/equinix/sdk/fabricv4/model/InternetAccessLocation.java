@@ -49,7 +49,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * InternetAccessLocation
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class InternetAccessLocation {
   public static final String SERIALIZED_NAME_METRO_HREF = "metroHref";
   @SerializedName(SERIALIZED_NAME_METRO_HREF)

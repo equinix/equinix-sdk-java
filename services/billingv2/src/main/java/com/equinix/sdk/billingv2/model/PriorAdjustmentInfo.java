@@ -49,7 +49,7 @@ import com.equinix.sdk.billingv2.JSON;
 /**
  * PriorAdjustmentInfo
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class PriorAdjustmentInfo {
   public static final String SERIALIZED_NAME_TRANSACTION_ID = "transactionId";
   @SerializedName(SERIALIZED_NAME_TRANSACTION_ID)

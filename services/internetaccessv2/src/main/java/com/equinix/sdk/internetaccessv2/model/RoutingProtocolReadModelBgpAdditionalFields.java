@@ -51,7 +51,7 @@ import com.equinix.sdk.internetaccessv2.JSON;
 /**
  * BGP routing protocol
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class RoutingProtocolReadModelBgpAdditionalFields {
   public static final String SERIALIZED_NAME_CUSTOMER_ASN = "customerAsn";
   @SerializedName(SERIALIZED_NAME_CUSTOMER_ASN)

@@ -52,7 +52,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * IpBlockRegulations
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class IpBlockRegulations {
   public static final String SERIALIZED_NAME_ADDRESSING_PLANS = "addressingPlans";
   @SerializedName(SERIALIZED_NAME_ADDRESSING_PLANS)

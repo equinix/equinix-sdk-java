@@ -48,7 +48,7 @@ import com.equinix.sdk.networkedgev1.JSON;
 /**
  * Request to update additional bandwidth
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class AdditionalBandwidthRequest {
   public static final String SERIALIZED_NAME_ADDITIONAL_BANDWIDTH = "additionalBandwidth";
   @SerializedName(SERIALIZED_NAME_ADDITIONAL_BANDWIDTH)

@@ -48,7 +48,7 @@ import com.equinix.sdk.smarthandsv1.JSON;
 /**
  * PicturesDocumentRequestServiceDetails
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class PicturesDocumentRequestServiceDetails {
   /**
    * Who is providing the camera? If documentOnly is false, this field is mandatory.

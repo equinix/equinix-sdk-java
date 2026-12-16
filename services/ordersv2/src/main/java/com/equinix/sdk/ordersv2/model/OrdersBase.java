@@ -55,7 +55,7 @@ import com.equinix.sdk.ordersv2.JSON;
 /**
  * Orders Base is the properties or attributes which common for every order details
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class OrdersBase {
   public static final String SERIALIZED_NAME_ORDER_ID = "orderId";
   @SerializedName(SERIALIZED_NAME_ORDER_ID)

@@ -48,7 +48,7 @@ import com.equinix.sdk.diloav1.JSON;
 /**
  * A JSONPatch document as defined by RFC 6902
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class PatchDocument {
   /**
    * The operation to be performed

@@ -50,7 +50,7 @@ import com.equinix.sdk.lookupv2.JSON;
 /**
  * UserPortDetails
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class UserPortDetails {
   public static final String SERIALIZED_NAME_PORT_NUMBER = "portNumber";
   @SerializedName(SERIALIZED_NAME_PORT_NUMBER)

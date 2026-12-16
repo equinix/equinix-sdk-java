@@ -49,7 +49,7 @@ import com.equinix.sdk.troubleticketv1.JSON;
 /**
  * Use this object to pass all trouble related information.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class TroubleTicketOrderRequestServiceDetails {
   public static final String SERIALIZED_NAME_INCIDENT_DATE_TIME = "incidentDateTime";
   @SerializedName(SERIALIZED_NAME_INCIDENT_DATE_TIME)

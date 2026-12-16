@@ -48,7 +48,7 @@ import com.equinix.sdk.smarthandsv1.JSON;
 /**
  * Shipment Unpacking
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class LocatePackageRequestServiceDetails {
   public static final String SERIALIZED_NAME_SHIPMENT_ORDER_NUMBER = "shipmentOrderNumber";
   @SerializedName(SERIALIZED_NAME_SHIPMENT_ORDER_NUMBER)

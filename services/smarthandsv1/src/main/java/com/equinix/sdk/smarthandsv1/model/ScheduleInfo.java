@@ -49,7 +49,7 @@ import com.equinix.sdk.smarthandsv1.JSON;
 /**
  * Use this model to pass the scheduling option that best meets your needs. Please remember that additional approvals or fees may be required for expedited requests.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ScheduleInfo {
   /**
    * &lt;u&gt;STANDARD:&lt;/u&gt; &lt;br&gt;Choose this option and we will complete your request in the standard turnaround time pending install base readiness. Most requests are processed within 24 to 72 hours. Requests will be processed on a first come, first served basis unless they are expedited. RequestedStartDate and requestedCompletionDate ignored for standard scheduling &lt;br&gt;&lt;br&gt; &lt;u&gt;EXPEDITED:&lt;/u&gt; Choose this option and Equinix will prioritize your request and attempt to fulfill it as soon as reasonably possible. Additional fees may apply. RequestedCompletionDate is mandatory for expedite scheduling. RequestedStartDate is ignored for expedite scheduling. &lt;br&gt;&lt;br&gt; &lt;u&gt;SCHEDULED_MAINTENANCE:&lt;/u&gt; Choose this option to schedule a request for a specific date and time, including today. RequestedStartDate and requestedCompletionDate are mandatory for schedule maintenance

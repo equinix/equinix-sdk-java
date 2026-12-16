@@ -51,7 +51,7 @@ import com.equinix.sdk.networkedgev1.JSON;
 /**
  * Software version details
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class VersionDetails {
   public static final String SERIALIZED_NAME_CAUSE = "cause";
   @SerializedName(SERIALIZED_NAME_CAUSE)

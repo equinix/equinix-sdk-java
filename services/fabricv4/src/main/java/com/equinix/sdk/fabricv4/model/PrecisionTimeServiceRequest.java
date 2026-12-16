@@ -57,7 +57,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * Create Precision Time Service Request Schema.
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class PrecisionTimeServiceRequest {
   /**
    * Precision Time Service Type refers to the corresponding Protocol.

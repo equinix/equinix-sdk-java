@@ -51,7 +51,7 @@ import com.equinix.sdk.smartviewv2.JSON;
 /**
  * Assets to monitor, scoped by level type (CAGE, CABINET, CIRCUIT)
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class CreateAlertConfigurationCommandAssets {
   public static final String SERIALIZED_NAME_C_A_G_E = "CAGE";
   @SerializedName(SERIALIZED_NAME_C_A_G_E)

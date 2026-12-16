@@ -54,7 +54,7 @@ import com.equinix.sdk.crossconnectsv2.JSON;
 /**
  * A-Side source patch panel to establish connection to another customer. Connections Service , Media Type and Protocol Type is mandatory to establish new connection. 
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class ASide {
   public static final String SERIALIZED_NAME_PATCH_PANEL = "patchPanel";
   @SerializedName(SERIALIZED_NAME_PATCH_PANEL)

@@ -54,7 +54,7 @@ import com.equinix.sdk.fabricv4.JSON;
 /**
  * SubmitIpBlockRequestBody
  */
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.16.0")
+
 public class SubmitIpBlockRequestBody {
   public static final String SERIALIZED_NAME_LOCATION = "location";
   @SerializedName(SERIALIZED_NAME_LOCATION)
