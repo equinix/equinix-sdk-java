@@ -26,7 +26,7 @@ The `specs` directory is not in git.
 - **Token.** `POST /oauth2/v1/token` returns a new token. Every other request needs a token that Folly issued.
 - **Seeds and list rules.** The metros, the router packages, the ports, the service profiles, and one connection exist when Folly starts. The search and list operations return every stored resource: the seeds and the resources that the tests created. A search test therefore finds the resource that it created.
 - **Lifecycles.** Folly keeps the resources that the tests create. The states change as in the live API (for example a routing protocol is `PROVISIONING`, then `PROVISIONED` after one read).
-- **Fixed response.** The list of the metros of a service profile has a fixed answer, because the spec has no path for one metro of a profile. `fixed` is deprecated in Folly, and Folly logs a warning at start.
+- **Metros of a profile.** The list of the metros of a service profile comes from the `metros` property of the stored profile.
 
 ## Tests that the workflow does not run
 

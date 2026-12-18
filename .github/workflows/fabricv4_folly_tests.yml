@@ -21,7 +21,7 @@ concurrency:
 
 env:
   # Commit of https://github.com/equinix-labs/folly that the configuration was written for.
-  FOLLY_REF: 8e3a1733c0254b5af031aaa367de525671b5f9de
+  FOLLY_REF: 64548e1be47c2eeb4e2409702c3a3c14d24baf3a
   FOLLY_PORT: '4010'
   TEST_DIR: equinix-openapi-fabric-tests
 
