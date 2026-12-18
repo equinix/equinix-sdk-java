@@ -21,7 +21,7 @@ concurrency:
 
 env:
   # Commit of https://github.com/equinix-labs/folly that the configuration was written for.
-  FOLLY_REF: 9a0a54aa5e08be8e92a9fbc59458415f8da015f9
+  FOLLY_REF: 8e3a1733c0254b5af031aaa367de525671b5f9de
   FOLLY_PORT: '4010'
   TEST_DIR: equinix-openapi-fabric-tests
 
@@ -71,8 +71,6 @@ jobs:
             jdk: 21
           - class: ServiceProfilesApiTest
             jdk: 21
-            # Folly cannot seed service profiles yet, so the profile in the list has no item to read.
-            exclude: '!ServiceProfilesApiTest#getServiceProfile'
           # InternetAccessApiTest is not in the list. The spec documents 202 for the create operation of
           # an Internet Access service, but the test expects 201, and every other test depends on the create.
 

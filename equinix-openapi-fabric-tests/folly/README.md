@@ -24,9 +24,9 @@ The `specs` directory is not in git.
 ## How Folly answers
 
 - **Token.** `POST /oauth2/v1/token` returns a new token. Every other request needs a token that Folly issued.
-- **Seeds and list rules.** The ports and one connection exist when Folly starts. The search and list operations return every stored resource: the seeds and the resources that the tests created. A search test therefore finds the resource that it created.
+- **Seeds and list rules.** The metros, the router packages, the ports, the service profiles, and one connection exist when Folly starts. The search and list operations return every stored resource: the seeds and the resources that the tests created. A search test therefore finds the resource that it created.
 - **Lifecycles.** Folly keeps the resources that the tests create. The states change as in the live API (for example a routing protocol is `PROVISIONING`, then `PROVISIONED` after one read).
-- **Fixed responses (temporary).** Five reads have a fixed answer: the metro by code, the router package by code, and the three list operations of service profiles. Folly cannot seed these yet (see below). `fixed` is deprecated in Folly, and Folly logs a warning at start.
+- **Fixed response.** The list of the metros of a service profile has a fixed answer, because the spec has no path for one metro of a profile. `fixed` is deprecated in Folly, and Folly logs a warning at start.
 
 ## Tests that the workflow does not run
 
@@ -34,11 +34,9 @@ The `specs` directory is not in git.
 |---|---|
 | `InternetAccessApiTest` (all) | The OpenAPI spec documents the status 202 for `createEiaService`. The test expects 201. The other tests need the service that the first test creates. |
 | `ConnectionsApiTest#updateConnectionByUuid` | The test expects 202 for the PATCH. Folly answers 200. |
-| `ServiceProfilesApiTest#getServiceProfile` | Folly does not accept seeds for service profiles: the read response of the spec has the media type `application/json; charset=UTF-8`, and the check of the seed does not accept it. The tests read a profile from a list that is fixed. |
 
-The exclusions are in the `matrix` of the workflow. To run one of these tests again, remove it from the `exclude` value after Folly supports it.
+Folly answers with the status codes that the spec documents. The exclusions are in the `matrix` of the workflow. To run one of these tests again, change the test or the spec so that the status codes agree.
 
 ## Known differences from the live API
 
 - Tests that wait for a connection to reach `DELETED` read `operation.equinixStatus`. Folly changes only the top-level `state`, so these waits run to their time limit and print a message. They do not fail the test.
-- The service profile lists are fixed, so a service profile that a test creates is not in them.
