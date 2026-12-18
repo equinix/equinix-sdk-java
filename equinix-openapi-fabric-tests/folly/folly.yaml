@@ -11,12 +11,6 @@ requireToken: true
 
 scenarios: ./scenarios
 
-# The list of the metros of a service profile has no resource path of its own, so it has a fixed response.
-# It names the metro of the seeded profiles (SV) and the metro that the tests give to the profiles they create (SY).
-fixed:
-  - operation: GET /fabric/v4/serviceProfiles/{serviceProfileId}/metros
-    body: {"data": [{"code": "SV", "name": "Silicon Valley"}, {"code": "SY", "name": "Sydney"}], "pagination": {"offset": 0, "limit": 10, "total": 2}}
-
 resources:
   - name: metro
     item: /fabric/v4/metros/{metroCode}
@@ -66,6 +60,8 @@ resources:
         return: all
       - operation: POST /fabric/v4/serviceProfiles/search
         return: all
+      - operation: GET /fabric/v4/serviceProfiles/{serviceProfileId}/metros
+        from: /metros
 
   - name: connection
     collection: POST /fabric/v4/connections
