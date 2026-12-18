@@ -1,0 +1,19 @@
+# An Internet Access service, with the IP block that it uses.
+name: internet-access
+resources:
+  ipBlock:
+    collection: POST /fabric/v4/ipBlocks
+    onCreate: { state: ACTIVE }
+    lifecycle:
+      ACTIVE: { onDelete: DELETING }
+      DELETING: { after: { reads: 1 }, to: DELETED }
+  service:
+    collection: POST /fabric/v4/internetAccessServices
+    onCreate: { state: PROVISIONING, href: https://api.equinix.com/fabric/v4/internetAccessServices/folly }
+    lifecycle:
+      PROVISIONING: { after: { reads: 1 }, to: PROVISIONED }
+      PROVISIONED: { onDelete: DEPROVISIONING }
+      DEPROVISIONING: { after: { reads: 1 }, to: DEPROVISIONED }
+lists:
+  - operation: POST /fabric/v4/internetAccessServices/search
+    return: [$service]
