@@ -1,0 +1,75 @@
+# Folly configuration for the Fabric integration tests.
+# Reference data (metros, router packages, ports, service profiles, and one connection) is seeded.
+# Search and list operations return every stored resource: the seeds and the resources that the tests created.
+# Resources that have seeds keep their lifecycle here. The scenario files in ./scenarios describe the other
+# resources that the tests create (routing protocols, IP blocks, and Internet Access services).
+specs: ./specs
+
+tokens:
+  - operation: POST /oauth2/v1/token
+requireToken: true
+
+scenarios: ./scenarios
+
+resources:
+  - name: metro
+    item: /fabric/v4/metros/{metroCode}
+    seed:
+      - body: {"href": "https://api.equinix.com/v4/fabric/metros/SV", "type": "XF_METRO", "code": "SV", "region": "AMER", "name": "Silicon Valley"}
+
+  - name: router-package
+    item: /fabric/v4/routerPackages/{routerPackageCode}
+    key: code
+    seed:
+      - body: {"code": "STANDARD", "description": "Standard package", "totalIPv4RoutesMax": 4000, "totalIPv6RoutesMax": 4000}
+
+  - name: port
+    collection: POST /fabric/v4/ports
+    seed:
+      - body: {"href": "https://api.equinix.com/fabric/v4/ports/c791f8cb-5cc9-cc90-8ce0-306a5c00a4e1", "type": "XF_PORT", "uuid": "c791f8cb-5cc9-cc90-8ce0-306a5c00a4e1", "name": "folly-DC-Dot1q-1", "physicalPortsSpeed": 10000, "physicalPortsType": "10GBASE_LR", "connectivitySourceType": "COLO", "project": {"projectId": "333cd592-1709-4238-bb0d-2c2b41896aa1"}, "package": {"code": "STANDARD"}, "state": "ACTIVE", "cvpId": "1616554", "operation": {"connectionCount": 0, "evplVCCount": 0, "accessVCCount": 0}, "account": {"accountNumber": 200559, "accountName": "gen-l2-qa-01-auto-200559", "orgId": 90946, "organizationName": "gen-l2-qa-01-auto-200551.", "ucmId": "500DFED2-EBDB-480d-896C-C7870E52D0D8", "globalCustId": "0017i000011X242AAC"}, "changeLog": {"createdBy": "vvyugovskiy-IMPORT_JOB", "createdDateTime": "2021-06-16T01:46:52Z", "updatedBy": "Order-to-activation", "updatedDateTime": "2025-04-07T23:03:08.900Z"}, "bandwidth": 10000, "availableBandwidth": 10000, "usedBandwidth": 0, "location": {"metroCode": "DC", "metroName": "Washington", "region": "AMER", "ibx": "DC1"}, "device": {"name": "sit-tb1-ty-a2.lab", "redundancy": {"priority": "SECONDARY"}}, "demarcationPointIbx": "TY4", "tetherIbx": "TY4", "redundancy": {"priority": "SECONDARY"}, "encapsulation": {"type": "DOT1Q", "tagProtocolId": "0x8100"}, "lagEnabled": false, "settings": {"buyout": false}, "physicalPorts": [{"type": "XF_PHYSICAL_PORT", "id": 1362185, "state": "TO_BE_ADDED", "uuid": "01892489-ce9b-7f25-b1f5-d32a5ac6a423", "tether": {"crossConnectId": "ECX.05.00001836", "cabinetNumber": "Demarc", "systemName": "TY4:01:002181", "patchPanel": "PP:1240:1089399", "patchPanelPortA": "7", "patchPanelPortB": "8", "ibx": "TY4"}, "demarcationPoint": {"patchPanel": "PP:Demarc:00002181", "patchPanelName": "PP:Demarc:00002181", "patchPanelPortA": "5", "patchPanelPortB": "6", "ibx": "TY4"}, "operation": {"operationalStatus": "UP"}}]}
+      - body: {"href": "https://api.equinix.com/fabric/v4/ports/c791f8cb-5cc9-cc90-8ce0-306a5c00a4e2", "type": "XF_PORT", "uuid": "c791f8cb-5cc9-cc90-8ce0-306a5c00a4e2", "name": "folly-DC-Dot1q-2", "physicalPortsSpeed": 10000, "physicalPortsType": "10GBASE_LR", "connectivitySourceType": "COLO", "project": {"projectId": "333cd592-1709-4238-bb0d-2c2b41896aa1"}, "package": {"code": "STANDARD"}, "state": "ACTIVE", "cvpId": "1616554", "operation": {"connectionCount": 0, "evplVCCount": 0, "accessVCCount": 0}, "account": {"accountNumber": 200559, "accountName": "gen-l2-qa-01-auto-200559", "orgId": 90946, "organizationName": "gen-l2-qa-01-auto-200551.", "ucmId": "500DFED2-EBDB-480d-896C-C7870E52D0D8", "globalCustId": "0017i000011X242AAC"}, "changeLog": {"createdBy": "vvyugovskiy-IMPORT_JOB", "createdDateTime": "2021-06-16T01:46:52Z", "updatedBy": "Order-to-activation", "updatedDateTime": "2025-04-07T23:03:08.900Z"}, "bandwidth": 10000, "availableBandwidth": 10000, "usedBandwidth": 0, "location": {"metroCode": "DC", "metroName": "Washington", "region": "AMER", "ibx": "DC1"}, "device": {"name": "sit-tb1-ty-a2.lab", "redundancy": {"priority": "SECONDARY"}}, "demarcationPointIbx": "TY4", "tetherIbx": "TY4", "redundancy": {"priority": "SECONDARY"}, "encapsulation": {"type": "DOT1Q", "tagProtocolId": "0x8100"}, "lagEnabled": false, "settings": {"buyout": false}, "physicalPorts": [{"type": "XF_PHYSICAL_PORT", "id": 1362185, "state": "TO_BE_ADDED", "uuid": "01892489-ce9b-7f25-b1f5-d32a5ac6a423", "tether": {"crossConnectId": "ECX.05.00001836", "cabinetNumber": "Demarc", "systemName": "TY4:01:002181", "patchPanel": "PP:1240:1089399", "patchPanelPortA": "7", "patchPanelPortB": "8", "ibx": "TY4"}, "demarcationPoint": {"patchPanel": "PP:Demarc:00002181", "patchPanelName": "PP:Demarc:00002181", "patchPanelPortA": "5", "patchPanelPortB": "6", "ibx": "TY4"}, "operation": {"operationalStatus": "UP"}}]}
+      - body: {"href": "https://api.equinix.com/fabric/v4/ports/c791f8cb-5cc9-cc90-8ce0-306a5c00a4e3", "type": "XF_PORT", "uuid": "c791f8cb-5cc9-cc90-8ce0-306a5c00a4e3", "name": "folly-SV-Dot1q-3", "physicalPortsSpeed": 10000, "physicalPortsType": "10GBASE_LR", "connectivitySourceType": "COLO", "project": {"projectId": "333cd592-1709-4238-bb0d-2c2b41896aa1"}, "package": {"code": "STANDARD"}, "state": "ACTIVE", "cvpId": "1616554", "operation": {"connectionCount": 0, "evplVCCount": 0, "accessVCCount": 0}, "account": {"accountNumber": 200559, "accountName": "gen-l2-qa-01-auto-200559", "orgId": 90946, "organizationName": "gen-l2-qa-01-auto-200551.", "ucmId": "500DFED2-EBDB-480d-896C-C7870E52D0D8", "globalCustId": "0017i000011X242AAC"}, "changeLog": {"createdBy": "vvyugovskiy-IMPORT_JOB", "createdDateTime": "2021-06-16T01:46:52Z", "updatedBy": "Order-to-activation", "updatedDateTime": "2025-04-07T23:03:08.900Z"}, "bandwidth": 10000, "availableBandwidth": 10000, "usedBandwidth": 0, "location": {"metroCode": "SV", "metroName": "Silicon Valley", "region": "AMER", "ibx": "SV1"}, "device": {"name": "sit-tb1-ty-a2.lab", "redundancy": {"priority": "SECONDARY"}}, "demarcationPointIbx": "TY4", "tetherIbx": "TY4", "redundancy": {"priority": "SECONDARY"}, "encapsulation": {"type": "DOT1Q", "tagProtocolId": "0x8100"}, "lagEnabled": false, "settings": {"buyout": false}, "physicalPorts": [{"type": "XF_PHYSICAL_PORT", "id": 1362185, "state": "TO_BE_ADDED", "uuid": "01892489-ce9b-7f25-b1f5-d32a5ac6a423", "tether": {"crossConnectId": "ECX.05.00001836", "cabinetNumber": "Demarc", "systemName": "TY4:01:002181", "patchPanel": "PP:1240:1089399", "patchPanelPortA": "7", "patchPanelPortB": "8", "ibx": "TY4"}, "demarcationPoint": {"patchPanel": "PP:Demarc:00002181", "patchPanelName": "PP:Demarc:00002181", "patchPanelPortA": "5", "patchPanelPortB": "6", "ibx": "TY4"}, "operation": {"operationalStatus": "UP"}}]}
+      - body: {"href": "https://api.equinix.com/fabric/v4/ports/c791f8cb-5cc9-cc90-8ce0-306a5c00a4e4", "type": "XF_PORT", "uuid": "c791f8cb-5cc9-cc90-8ce0-306a5c00a4e4", "name": "folly-SV-Dot1q-4", "physicalPortsSpeed": 10000, "physicalPortsType": "10GBASE_LR", "connectivitySourceType": "COLO", "project": {"projectId": "333cd592-1709-4238-bb0d-2c2b41896aa1"}, "package": {"code": "STANDARD"}, "state": "ACTIVE", "cvpId": "1616554", "operation": {"connectionCount": 0, "evplVCCount": 0, "accessVCCount": 0}, "account": {"accountNumber": 200559, "accountName": "gen-l2-qa-01-auto-200559", "orgId": 90946, "organizationName": "gen-l2-qa-01-auto-200551.", "ucmId": "500DFED2-EBDB-480d-896C-C7870E52D0D8", "globalCustId": "0017i000011X242AAC"}, "changeLog": {"createdBy": "vvyugovskiy-IMPORT_JOB", "createdDateTime": "2021-06-16T01:46:52Z", "updatedBy": "Order-to-activation", "updatedDateTime": "2025-04-07T23:03:08.900Z"}, "bandwidth": 10000, "availableBandwidth": 10000, "usedBandwidth": 0, "location": {"metroCode": "SV", "metroName": "Silicon Valley", "region": "AMER", "ibx": "SV1"}, "device": {"name": "sit-tb1-ty-a2.lab", "redundancy": {"priority": "SECONDARY"}}, "demarcationPointIbx": "TY4", "tetherIbx": "TY4", "redundancy": {"priority": "SECONDARY"}, "encapsulation": {"type": "DOT1Q", "tagProtocolId": "0x8100"}, "lagEnabled": false, "settings": {"buyout": false}, "physicalPorts": [{"type": "XF_PHYSICAL_PORT", "id": 1362185, "state": "TO_BE_ADDED", "uuid": "01892489-ce9b-7f25-b1f5-d32a5ac6a423", "tether": {"crossConnectId": "ECX.05.00001836", "cabinetNumber": "Demarc", "systemName": "TY4:01:002181", "patchPanel": "PP:1240:1089399", "patchPanelPortA": "7", "patchPanelPortB": "8", "ibx": "TY4"}, "demarcationPoint": {"patchPanel": "PP:Demarc:00002181", "patchPanelName": "PP:Demarc:00002181", "patchPanelPortA": "5", "patchPanelPortB": "6", "ibx": "TY4"}, "operation": {"operationalStatus": "UP"}}]}
+    lists:
+      - operation: POST /fabric/v4/ports/search
+        return: all
+
+  - name: router
+    collection: POST /fabric/v4/routers
+    lists:
+      - operation: POST /fabric/v4/routers/search
+        return: all
+
+  - name: router-action
+    collection: POST /fabric/v4/routers/{routerId}/actions
+    onCreate: { state: SUCCEEDED }
+    lists:
+      - operation: GET /fabric/v4/routers/{routerId}/actions
+        return: all
+
+  - name: service-profile
+    collection: POST /fabric/v4/serviceProfiles
+    onCreate: { state: ACTIVE }
+    lifecycle:
+      ACTIVE: { onDelete: DELETED }
+    seed:
+      - body: {"state": "ACTIVE", "account": {"organizationName": "testSeller-270010"}, "changeLog": {"createdBy": "fusiontestseller", "createdByFullName": "fusiontestSeller fusiontestSeller", "createdByEmail": "fusiontestSeller@equinix.com", "createdDateTime": "2022-04-12T19:06:57.940Z", "updatedBy": "fusiontestseller", "updatedByFullName": "fusiontestSeller fusiontestSeller", "updatedByEmail": "fusiontestSeller@equinix.com", "updatedDateTime": "2022-04-12T19:11:04.017Z"}, "href": "https://api.equinix.com/fabric/v4/serviceProfiles/5fa8d5f2-4b0e-4d1a-9a55-1d2f5a5c0a01", "type": "L2_PROFILE", "name": "folly-sp-1", "uuid": "5fa8d5f2-4b0e-4d1a-9a55-1d2f5a5c0a01", "description": "Sample_description", "visibility": "PUBLIC", "allowedEmails": ["test@equinix.com", "testagain@equinix.com"], "accessPointTypeConfigs": [{"type": "COLO", "uuid": "f20c49cd-b022-4aeb-b3e4-49db4389aff3", "supportedBandwidths": [50, 100, 200, 500], "allowRemoteConnections": false, "allowCustomBandwidth": true, "allowBandwidthAutoApproval": false, "linkProtocolConfig": {"encapsulationStrategy": "CTAGED", "reuseVlanSTag": false, "encapsulation": "DOT1Q"}, "enableAutoGenerateServiceKey": false, "connectionRedundancyRequired": false, "selectiveRedundancy": false, "apiConfig": {"apiAvailable": false, "bandwidthFromApi": false}, "connectionLabel": "true1", "authenticationKey": {"required": false, "label": "Service Key"}}], "marketingInfo": {"promotion": true}, "metros": [{"code": "SV", "name": "Silicon Valley"}], "selfProfile": true}
+      - body: {"state": "ACTIVE", "account": {"organizationName": "testSeller-270010"}, "changeLog": {"createdBy": "fusiontestseller", "createdByFullName": "fusiontestSeller fusiontestSeller", "createdByEmail": "fusiontestSeller@equinix.com", "createdDateTime": "2022-04-12T19:06:57.940Z", "updatedBy": "fusiontestseller", "updatedByFullName": "fusiontestSeller fusiontestSeller", "updatedByEmail": "fusiontestSeller@equinix.com", "updatedDateTime": "2022-04-12T19:11:04.017Z"}, "href": "https://api.equinix.com/fabric/v4/serviceProfiles/5fa8d5f2-4b0e-4d1a-9a55-1d2f5a5c0a02", "type": "L2_PROFILE", "name": "folly-sp-2", "uuid": "5fa8d5f2-4b0e-4d1a-9a55-1d2f5a5c0a02", "description": "Sample_description", "visibility": "PUBLIC", "allowedEmails": ["test@equinix.com", "testagain@equinix.com"], "accessPointTypeConfigs": [{"type": "COLO", "uuid": "f20c49cd-b022-4aeb-b3e4-49db4389aff3", "supportedBandwidths": [50, 100, 200, 500], "allowRemoteConnections": false, "allowCustomBandwidth": true, "allowBandwidthAutoApproval": false, "linkProtocolConfig": {"encapsulationStrategy": "CTAGED", "reuseVlanSTag": false, "encapsulation": "DOT1Q"}, "enableAutoGenerateServiceKey": false, "connectionRedundancyRequired": false, "selectiveRedundancy": false, "apiConfig": {"apiAvailable": false, "bandwidthFromApi": false}, "connectionLabel": "true1", "authenticationKey": {"required": false, "label": "Service Key"}}], "marketingInfo": {"promotion": true}, "metros": [{"code": "SV", "name": "Silicon Valley"}], "selfProfile": true}
+    lists:
+      - operation: GET /fabric/v4/serviceProfiles
+        return: all
+      - operation: POST /fabric/v4/serviceProfiles/search
+        return: all
+      - operation: GET /fabric/v4/serviceProfiles/{serviceProfileId}/metros
+        from: /metros
+
+  - name: connection
+    collection: POST /fabric/v4/connections
+    onCreate: { state: ACTIVE, operation: { equinixStatus: PROVISIONED, providerStatus: AVAILABLE } }
+    lifecycle:
+      ACTIVE: { onDelete: DEPROVISIONED }
+    seed:
+      - body: {"href": "https://api.equinix.com/fabric/v4/connections/3a58dd05-f46d-4b1d-a154-2e85c396ea62", "type": "EVPL_VC", "uuid": "3a58dd05-f46d-4b1d-a154-2e85c396ea62", "name": "My-Layer2-Connection", "bandwidth": 1000, "direction": "OUTGOING", "isRemote": true, "redundancy": {"priority": "PRIMARY", "group": "7cf39156-9dec-40f7-a254-9bb401342e83"}, "aSide": {"accessPoint": {"type": "COLO", "uuid": "b840a1db-5639-639f-97e0-328a5c00a874", "name": "exmapple-access-point-name-aside", "port": {"href": "https://api.equinix.com/fabric/v4/ports/a00cef6f-8e35-4794-9ff9-665e084e4e6d", "uuid": "a00cef6f-8e35-4794-9ff9-665e084e4e6d"}}, "linkProtocol": {"type": "DOT1Q", "vlanTag": 1001}}, "zSide": {"accessPoint": {"type": "SP", "uuid": "b840a1db-5639-639f-97e0-328a5c00a875", "name": "exmapple-access-point-name-zside", "profile": {"href": "https://api.equinix.com/fabric/v4/serviceProfiles/22d4e853-ef33-4ff0-b5b2-a2b1d5dfa50c", "uuid": "22d4e853-ef33-4ff0-b5b2-a2b1d5dfa50c"}, "location": {"metroCode": "MX", "metroName": "Mexico City", "sellerRegion": "us-west-1"}}}, "routingProtocols": [{"type": "EBGP", "seqId": "03f7294b-42ce-42b6-9cc8-1e1b46d8183a", "state": "ACTIVE", "customerAsn": 65500, "providerAsn": 65000, "bgpAuthKey": "testAuthKey", "ipv4": {"customerPeerIp": "169.254.255.2/30", "providerPeerIp": "169.254.255.1/30"}}], "operation": {"providerStatus": "AVAILABLE", "equinixStatus": "PROVISIONED", "maintenanceStatus": "SCHEDULED", "lockEnabled": true}, "changeLog": {"createdDateTime": "2020-05-21T10:30:00Z", "updatedDateTime": "2020-05-21T10:30:00Z"}, "project": {"projectId": "2c10d60e-29c1-4721-ad1a-b531f4e04717"}, "state": "ACTIVE"}
+    lists:
+      - operation: POST /fabric/v4/connections/search
+        return: all

@@ -1,0 +1,10 @@
+# A routing protocol of a connection. It is PROVISIONING until the first read, and it is removed in two steps.
+name: routing-protocol
+resources:
+  routingProtocol:
+    collection: POST /fabric/v4/connections/{connectionId}/routingProtocols
+    onCreate: { state: PROVISIONING }
+    lifecycle:
+      PROVISIONING: { after: { reads: 1 }, to: PROVISIONED }
+      PROVISIONED: { onDelete: DEPROVISIONING }
+      DEPROVISIONING: { after: { reads: 1 }, to: DEPROVISIONED }

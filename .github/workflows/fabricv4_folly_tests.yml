@@ -1,0 +1,146 @@
+name: Test Fabric SDK against Folly
+
+# Runs the Fabric integration tests against Folly, a mock of the Equinix APIs.
+# The tests need no secrets and no access to the UAT API.
+# Folly configuration and test data: equinix-openapi-fabric-tests/folly/
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'services/fabricv4/**'
+      - 'equinix-openapi-fabric-tests/**'
+      - '.github/workflows/fabricv4_folly_tests.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: fabricv4-folly-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  # Commit of https://github.com/equinix-labs/folly that the configuration was written for.
+  FOLLY_REF: 64548e1be47c2eeb4e2409702c3a3c14d24baf3a
+  FOLLY_PORT: '4010'
+  TEST_DIR: equinix-openapi-fabric-tests
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - name: Set up JDK 11
+        uses: actions/setup-java@cf277c60eb25467037889841efdb72551f06f6c3 # v4.9.1
+        with:
+          java-version: '11'
+          distribution: 'temurin'
+
+      - name: Install the Fabric SDK
+        run: mvn --batch-mode install -DskipTests -f services/fabricv4/pom.xml
+
+      - name: Cache local Maven repository
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/.m2/repository
+          key: ${{ runner.os }}-folly-maven-${{ hashFiles('**/pom.xml', 'services/fabricv4/src/**/*.java') }}
+
+  test:
+    needs: build
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        testConfig:
+          - class: CloudRoutersApiTest
+            jdk: 11
+          - class: ConnectionsApiTest
+            jdk: 11
+            # The spec documents 200 for the connection PATCH, but the test expects 202.
+            exclude: '!ConnectionsApiTest#updateConnectionByUuid'
+          - class: MetrosApiTest
+            jdk: 11
+          - class: NetworksApiTest
+            jdk: 17
+          - class: PortsApiTest
+            jdk: 17
+          - class: PricesApiTest
+            jdk: 17
+          - class: RoutingProtocolsApiTest
+            jdk: 21
+          - class: ServiceProfilesApiTest
+            jdk: 21
+          # InternetAccessApiTest is not in the list. The spec documents 202 for the create operation of
+          # an Internet Access service, but the test expects 201, and every other test depends on the create.
+
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - name: Check out Folly
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          repository: equinix-labs/folly
+          ref: ${{ env.FOLLY_REF }}
+          path: folly
+
+      - name: Set up Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: folly/.nvmrc
+          cache: npm
+          cache-dependency-path: folly/package-lock.json
+
+      - name: Build Folly
+        working-directory: folly
+        run: |
+          npm ci
+          npm run build
+
+      - name: Download the API descriptions
+        working-directory: folly
+        run: node dist/cli.js sync --out "$GITHUB_WORKSPACE/$TEST_DIR/folly/specs" --only fabricv4,accesstokenv1
+
+      - name: Start Folly
+        working-directory: folly
+        run: |
+          nohup node dist/cli.js serve \
+            --config "$GITHUB_WORKSPACE/$TEST_DIR/folly/folly.yaml" \
+            --port "$FOLLY_PORT" > "$RUNNER_TEMP/folly.log" 2>&1 &
+
+      - name: Wait for Folly
+        run: curl --silent --show-error --fail --retry 30 --retry-delay 1 --retry-connrefused "http://127.0.0.1:$FOLLY_PORT/__folly/health"
+
+      - name: Set up JDK ${{ matrix.testConfig.jdk }}
+        uses: actions/setup-java@cf277c60eb25467037889841efdb72551f06f6c3 # v4.9.1
+        with:
+          java-version: ${{ matrix.testConfig.jdk }}
+          distribution: 'temurin'
+
+      - name: Restore local Maven repository
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/.m2/repository
+          key: ${{ runner.os }}-folly-maven-${{ hashFiles('**/pom.xml', 'services/fabricv4/src/**/*.java') }}
+
+      - name: Tests
+        working-directory: ${{ env.TEST_DIR }}
+        env:
+          TEST_SELECTION: ${{ matrix.testConfig.class }}${{ matrix.testConfig.exclude && format(',{0}', matrix.testConfig.exclude) || '' }}
+        run: |
+          TEST_DATA_UAT_USERS="$(jq --compact-output . folly/users.json)" \
+          mvn --batch-mode test \
+            -Dtest="$TEST_SELECTION" \
+            -DenvUrl="http://127.0.0.1:$FOLLY_PORT" \
+            -Djava.version=${{ matrix.testConfig.jdk }} \
+            -Dmaven.compiler.source=${{ matrix.testConfig.jdk }} \
+            -Dmaven.compiler.target=${{ matrix.testConfig.jdk }}
+
+      - name: Upload test reports and Folly log
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: folly-${{ matrix.testConfig.class }}
+          path: |
+            ${{ env.TEST_DIR }}/target/surefire-reports
+            ${{ runner.temp }}/folly.log
