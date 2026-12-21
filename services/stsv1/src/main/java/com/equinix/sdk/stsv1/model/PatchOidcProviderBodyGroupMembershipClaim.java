@@ -12,7 +12,6 @@
 package com.equinix.sdk.stsv1.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.equinix.sdk.stsv1.model.PatchOidcProviderBodyGroupMembershipClaimOneOf;
 import com.google.gson.TypeAdapter;
 import com.google.gson.annotations.JsonAdapter;
@@ -34,7 +33,6 @@ import java.util.HashSet;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
-import java.util.Locale;
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
@@ -114,21 +112,21 @@ public class PatchOidcProviderBodyGroupMembershipClaim extends AbstractOpenApiSc
                         log.log(Level.FINER, "Input data matches schema 'PatchOidcProviderBodyGroupMembershipClaimOneOf'");
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for PatchOidcProviderBodyGroupMembershipClaimOneOf failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for PatchOidcProviderBodyGroupMembershipClaimOneOf failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'PatchOidcProviderBodyGroupMembershipClaimOneOf'", e);
                     }
                     // deserialize String
                     try {
                         // validate the JSON object to see if any exception is thrown
                         if (!jsonElement.getAsJsonPrimitive().isString()) {
-                            throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected json element to be of type String in the JSON string but got `%s`", jsonElement.toString()));
+                            throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected json element to be of type String in the JSON string but got `%s`", jsonElement.toString()));
                         }
                         actualAdapter = adapterString;
                         match++;
                         log.log(Level.FINER, "Input data matches schema 'String'");
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for String failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for String failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'String'", e);
                     }
 
@@ -138,7 +136,7 @@ public class PatchOidcProviderBodyGroupMembershipClaim extends AbstractOpenApiSc
                         return ret;
                     }
 
-                    throw new IOException(String.format(Locale.ROOT, "Failed deserialization for PatchOidcProviderBodyGroupMembershipClaim: %d classes match result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", match, errorMessages, jsonElement.toString()));
+                    throw new IOException(String.format(java.util.Locale.ROOT, "Failed deserialization for PatchOidcProviderBodyGroupMembershipClaim: %d classes match result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", match, errorMessages, jsonElement.toString()));
                 }
             }.nullSafe();
         }
@@ -207,6 +205,7 @@ public class PatchOidcProviderBodyGroupMembershipClaim extends AbstractOpenApiSc
      * @return The actual instance of `PatchOidcProviderBodyGroupMembershipClaimOneOf`
      * @throws ClassCastException if the instance is not `PatchOidcProviderBodyGroupMembershipClaimOneOf`
      */
+    @SuppressWarnings("unchecked")
     public PatchOidcProviderBodyGroupMembershipClaimOneOf getPatchOidcProviderBodyGroupMembershipClaimOneOf() throws ClassCastException {
         return (PatchOidcProviderBodyGroupMembershipClaimOneOf)super.getActualInstance();
     }
@@ -218,6 +217,7 @@ public class PatchOidcProviderBodyGroupMembershipClaim extends AbstractOpenApiSc
      * @return The actual instance of `String`
      * @throws ClassCastException if the instance is not `String`
      */
+    @SuppressWarnings("unchecked")
     public String getString() throws ClassCastException {
         return (String)super.getActualInstance();
     }
@@ -237,21 +237,21 @@ public class PatchOidcProviderBodyGroupMembershipClaim extends AbstractOpenApiSc
             PatchOidcProviderBodyGroupMembershipClaimOneOf.validateJsonElement(jsonElement);
             validCount++;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for PatchOidcProviderBodyGroupMembershipClaimOneOf failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for PatchOidcProviderBodyGroupMembershipClaimOneOf failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         // validate the json string with String
         try {
             if (!jsonElement.getAsJsonPrimitive().isString()) {
-                throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected json element to be of type String in the JSON string but got `%s`", jsonElement.toString()));
+                throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected json element to be of type String in the JSON string but got `%s`", jsonElement.toString()));
             }
             validCount++;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for String failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for String failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         if (validCount != 1) {
-            throw new IOException(String.format(Locale.ROOT, "The JSON string is invalid for PatchOidcProviderBodyGroupMembershipClaim with oneOf schemas: PatchOidcProviderBodyGroupMembershipClaimOneOf, String. %d class(es) match the result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", validCount, errorMessages, jsonElement.toString()));
+            throw new IOException(String.format(java.util.Locale.ROOT, "The JSON string is invalid for PatchOidcProviderBodyGroupMembershipClaim with oneOf schemas: PatchOidcProviderBodyGroupMembershipClaimOneOf, String. %d class(es) match the result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", validCount, errorMessages, jsonElement.toString()));
         }
     }
 

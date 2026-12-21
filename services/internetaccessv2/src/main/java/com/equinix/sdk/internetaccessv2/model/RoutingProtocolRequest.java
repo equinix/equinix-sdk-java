@@ -12,7 +12,6 @@
 package com.equinix.sdk.internetaccessv2.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.equinix.sdk.internetaccessv2.model.AsnRange;
 import com.equinix.sdk.internetaccessv2.model.BgpExportPolicy;
 import com.equinix.sdk.internetaccessv2.model.RoutingProtocolIpv4Request;
@@ -42,7 +41,6 @@ import java.util.HashSet;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
-import java.util.Locale;
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
@@ -129,7 +127,7 @@ public class RoutingProtocolRequest extends AbstractOpenApiSchema {
                         log.log(Level.FINER, "Input data matches schema 'RoutingProtocolRequestDirect'");
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for RoutingProtocolRequestDirect failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for RoutingProtocolRequestDirect failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'RoutingProtocolRequestDirect'", e);
                     }
                     // deserialize RoutingProtocolRequestStatic
@@ -141,7 +139,7 @@ public class RoutingProtocolRequest extends AbstractOpenApiSchema {
                         log.log(Level.FINER, "Input data matches schema 'RoutingProtocolRequestStatic'");
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for RoutingProtocolRequestStatic failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for RoutingProtocolRequestStatic failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'RoutingProtocolRequestStatic'", e);
                     }
                     // deserialize RoutingProtocolRequestBgp
@@ -153,7 +151,7 @@ public class RoutingProtocolRequest extends AbstractOpenApiSchema {
                         log.log(Level.FINER, "Input data matches schema 'RoutingProtocolRequestBgp'");
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for RoutingProtocolRequestBgp failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for RoutingProtocolRequestBgp failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'RoutingProtocolRequestBgp'", e);
                     }
 
@@ -163,7 +161,7 @@ public class RoutingProtocolRequest extends AbstractOpenApiSchema {
                         return ret;
                     }
 
-                    throw new IOException(String.format(Locale.ROOT, "Failed deserialization for RoutingProtocolRequest: %d classes match result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", match, errorMessages, jsonElement.toString()));
+                    throw new IOException(String.format(java.util.Locale.ROOT, "Failed deserialization for RoutingProtocolRequest: %d classes match result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", match, errorMessages, jsonElement.toString()));
                 }
             }.nullSafe();
         }
@@ -238,6 +236,7 @@ public class RoutingProtocolRequest extends AbstractOpenApiSchema {
      * @return The actual instance of `RoutingProtocolRequestDirect`
      * @throws ClassCastException if the instance is not `RoutingProtocolRequestDirect`
      */
+    @SuppressWarnings("unchecked")
     public RoutingProtocolRequestDirect getRoutingProtocolRequestDirect() throws ClassCastException {
         return (RoutingProtocolRequestDirect)super.getActualInstance();
     }
@@ -249,6 +248,7 @@ public class RoutingProtocolRequest extends AbstractOpenApiSchema {
      * @return The actual instance of `RoutingProtocolRequestStatic`
      * @throws ClassCastException if the instance is not `RoutingProtocolRequestStatic`
      */
+    @SuppressWarnings("unchecked")
     public RoutingProtocolRequestStatic getRoutingProtocolRequestStatic() throws ClassCastException {
         return (RoutingProtocolRequestStatic)super.getActualInstance();
     }
@@ -260,6 +260,7 @@ public class RoutingProtocolRequest extends AbstractOpenApiSchema {
      * @return The actual instance of `RoutingProtocolRequestBgp`
      * @throws ClassCastException if the instance is not `RoutingProtocolRequestBgp`
      */
+    @SuppressWarnings("unchecked")
     public RoutingProtocolRequestBgp getRoutingProtocolRequestBgp() throws ClassCastException {
         return (RoutingProtocolRequestBgp)super.getActualInstance();
     }
@@ -279,7 +280,7 @@ public class RoutingProtocolRequest extends AbstractOpenApiSchema {
             RoutingProtocolRequestDirect.validateJsonElement(jsonElement);
             validCount++;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for RoutingProtocolRequestDirect failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for RoutingProtocolRequestDirect failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         // validate the json string with RoutingProtocolRequestStatic
@@ -287,7 +288,7 @@ public class RoutingProtocolRequest extends AbstractOpenApiSchema {
             RoutingProtocolRequestStatic.validateJsonElement(jsonElement);
             validCount++;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for RoutingProtocolRequestStatic failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for RoutingProtocolRequestStatic failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         // validate the json string with RoutingProtocolRequestBgp
@@ -295,11 +296,11 @@ public class RoutingProtocolRequest extends AbstractOpenApiSchema {
             RoutingProtocolRequestBgp.validateJsonElement(jsonElement);
             validCount++;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for RoutingProtocolRequestBgp failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for RoutingProtocolRequestBgp failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         if (validCount != 1) {
-            throw new IOException(String.format(Locale.ROOT, "The JSON string is invalid for RoutingProtocolRequest with oneOf schemas: RoutingProtocolRequestBgp, RoutingProtocolRequestDirect, RoutingProtocolRequestStatic. %d class(es) match the result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", validCount, errorMessages, jsonElement.toString()));
+            throw new IOException(String.format(java.util.Locale.ROOT, "The JSON string is invalid for RoutingProtocolRequest with oneOf schemas: RoutingProtocolRequestBgp, RoutingProtocolRequestDirect, RoutingProtocolRequestStatic. %d class(es) match the result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", validCount, errorMessages, jsonElement.toString()));
         }
     }
 

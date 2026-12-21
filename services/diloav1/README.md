@@ -2,7 +2,7 @@
 
 Digital LOA API
 - API version: 1.0.0
-  - Generator version: 7.16.0
+  - Generator version: 7.22.0
 
 Digital LOA API
 

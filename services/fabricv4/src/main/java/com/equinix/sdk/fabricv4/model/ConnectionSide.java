@@ -12,7 +12,6 @@
 package com.equinix.sdk.fabricv4.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.equinix.sdk.fabricv4.model.AccessPoint;
 import com.equinix.sdk.fabricv4.model.ConnectionSideAdditionalInfo;
 import com.equinix.sdk.fabricv4.model.ServiceToken;

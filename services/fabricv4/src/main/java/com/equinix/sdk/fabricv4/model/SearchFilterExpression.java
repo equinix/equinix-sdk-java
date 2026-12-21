@@ -12,7 +12,6 @@
 package com.equinix.sdk.fabricv4.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.equinix.sdk.fabricv4.model.SearchAndExpression;
 import com.equinix.sdk.fabricv4.model.SearchOrExpression;
 import com.equinix.sdk.fabricv4.model.SearchSimpleExpression;
@@ -38,7 +37,6 @@ import java.util.HashSet;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
-import java.util.Locale;
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
@@ -125,7 +123,7 @@ public class SearchFilterExpression extends AbstractOpenApiSchema {
                         log.log(Level.FINER, "Input data matches schema 'SearchAndExpression'");
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for SearchAndExpression failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for SearchAndExpression failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'SearchAndExpression'", e);
                     }
                     // deserialize SearchOrExpression
@@ -137,7 +135,7 @@ public class SearchFilterExpression extends AbstractOpenApiSchema {
                         log.log(Level.FINER, "Input data matches schema 'SearchOrExpression'");
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for SearchOrExpression failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for SearchOrExpression failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'SearchOrExpression'", e);
                     }
                     // deserialize SearchSimpleExpression
@@ -149,7 +147,7 @@ public class SearchFilterExpression extends AbstractOpenApiSchema {
                         log.log(Level.FINER, "Input data matches schema 'SearchSimpleExpression'");
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for SearchSimpleExpression failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for SearchSimpleExpression failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'SearchSimpleExpression'", e);
                     }
 
@@ -159,7 +157,7 @@ public class SearchFilterExpression extends AbstractOpenApiSchema {
                         return ret;
                     }
 
-                    throw new IOException(String.format(Locale.ROOT, "Failed deserialization for SearchFilterExpression: %d classes match result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", match, errorMessages, jsonElement.toString()));
+                    throw new IOException(String.format(java.util.Locale.ROOT, "Failed deserialization for SearchFilterExpression: %d classes match result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", match, errorMessages, jsonElement.toString()));
                 }
             }.nullSafe();
         }
@@ -234,6 +232,7 @@ public class SearchFilterExpression extends AbstractOpenApiSchema {
      * @return The actual instance of `SearchAndExpression`
      * @throws ClassCastException if the instance is not `SearchAndExpression`
      */
+    @SuppressWarnings("unchecked")
     public SearchAndExpression getSearchAndExpression() throws ClassCastException {
         return (SearchAndExpression)super.getActualInstance();
     }
@@ -245,6 +244,7 @@ public class SearchFilterExpression extends AbstractOpenApiSchema {
      * @return The actual instance of `SearchOrExpression`
      * @throws ClassCastException if the instance is not `SearchOrExpression`
      */
+    @SuppressWarnings("unchecked")
     public SearchOrExpression getSearchOrExpression() throws ClassCastException {
         return (SearchOrExpression)super.getActualInstance();
     }
@@ -256,6 +256,7 @@ public class SearchFilterExpression extends AbstractOpenApiSchema {
      * @return The actual instance of `SearchSimpleExpression`
      * @throws ClassCastException if the instance is not `SearchSimpleExpression`
      */
+    @SuppressWarnings("unchecked")
     public SearchSimpleExpression getSearchSimpleExpression() throws ClassCastException {
         return (SearchSimpleExpression)super.getActualInstance();
     }
@@ -275,7 +276,7 @@ public class SearchFilterExpression extends AbstractOpenApiSchema {
             SearchAndExpression.validateJsonElement(jsonElement);
             validCount++;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for SearchAndExpression failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for SearchAndExpression failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         // validate the json string with SearchOrExpression
@@ -283,7 +284,7 @@ public class SearchFilterExpression extends AbstractOpenApiSchema {
             SearchOrExpression.validateJsonElement(jsonElement);
             validCount++;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for SearchOrExpression failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for SearchOrExpression failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         // validate the json string with SearchSimpleExpression
@@ -291,11 +292,11 @@ public class SearchFilterExpression extends AbstractOpenApiSchema {
             SearchSimpleExpression.validateJsonElement(jsonElement);
             validCount++;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for SearchSimpleExpression failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for SearchSimpleExpression failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         if (validCount != 1) {
-            throw new IOException(String.format(Locale.ROOT, "The JSON string is invalid for SearchFilterExpression with oneOf schemas: SearchAndExpression, SearchOrExpression, SearchSimpleExpression. %d class(es) match the result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", validCount, errorMessages, jsonElement.toString()));
+            throw new IOException(String.format(java.util.Locale.ROOT, "The JSON string is invalid for SearchFilterExpression with oneOf schemas: SearchAndExpression, SearchOrExpression, SearchSimpleExpression. %d class(es) match the result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", validCount, errorMessages, jsonElement.toString()));
         }
     }
 

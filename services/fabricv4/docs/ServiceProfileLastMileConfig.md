@@ -8,7 +8,7 @@ Last-mile configuration for the service profile.
 
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
-|**apiIntegration** | **ServiceProfileLastMileApiIntegration** |  |  [optional] |
+|**apiIntegration** | [**ServiceProfileLastMileApiIntegration**](ServiceProfileLastMileApiIntegration.md) |  |  [optional] |
 |**productCatalogs** | [**List&lt;ServiceProfileLastMileProductCatalog&gt;**](ServiceProfileLastMileProductCatalog.md) | Last-mile provider catalogs. |  [optional] |
 
 

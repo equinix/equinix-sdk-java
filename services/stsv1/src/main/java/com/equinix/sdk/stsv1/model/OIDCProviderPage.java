@@ -12,7 +12,6 @@
 package com.equinix.sdk.stsv1.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.equinix.sdk.stsv1.model.OIDCProvider;
 import com.google.gson.TypeAdapter;
 import com.google.gson.annotations.JsonAdapter;
@@ -44,7 +43,6 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
-import java.util.Locale;
 
 import com.equinix.sdk.stsv1.JSON;
 
@@ -146,10 +144,7 @@ public class OIDCProviderPage {
    * (except the first line).
    */
   private String toIndentedString(Object o) {
-    if (o == null) {
-      return "null";
-    }
-    return o.toString().replace("\n", "\n    ");
+    return o == null ? "null" : o.toString().replace("\n", "\n    ");
   }
 
 
@@ -173,7 +168,7 @@ public class OIDCProviderPage {
   public static void validateJsonElement(JsonElement jsonElement) throws IOException {
       if (jsonElement == null) {
         if (!OIDCProviderPage.openapiRequiredFields.isEmpty()) { // has required fields but JSON element is null
-          throw new IllegalArgumentException(String.format(Locale.ROOT, "The required field(s) %s in OIDCProviderPage is not found in the empty JSON string", OIDCProviderPage.openapiRequiredFields.toString()));
+          throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "The required field(s) %s in OIDCProviderPage is not found in the empty JSON string", OIDCProviderPage.openapiRequiredFields.toString()));
         }
       }
 
@@ -181,29 +176,29 @@ public class OIDCProviderPage {
       // check to see if the JSON string contains additional fields
       for (Map.Entry<String, JsonElement> entry : entries) {
         if (!OIDCProviderPage.openapiFields.contains(entry.getKey())) {
-          throw new IllegalArgumentException(String.format(Locale.ROOT, "The field `%s` in the JSON string is not defined in the `OIDCProviderPage` properties. JSON: %s", entry.getKey(), jsonElement.toString()));
+          throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "The field `%s` in the JSON string is not defined in the `OIDCProviderPage` properties. JSON: %s", entry.getKey(), jsonElement.toString()));
         }
       }
 
       // check to make sure all required properties/fields are present in the JSON string
       for (String requiredField : OIDCProviderPage.openapiRequiredFields) {
         if (jsonElement.getAsJsonObject().get(requiredField) == null) {
-          throw new IllegalArgumentException(String.format(Locale.ROOT, "The required field `%s` is not found in the JSON string: %s", requiredField, jsonElement.toString()));
+          throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "The required field `%s` is not found in the JSON string: %s", requiredField, jsonElement.toString()));
         }
       }
         JsonObject jsonObj = jsonElement.getAsJsonObject();
-      // ensure the json data is an array
-      if (!jsonObj.get("list").isJsonArray()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `list` to be an array in the JSON string but got `%s`", jsonObj.get("list").toString()));
+      if (jsonObj.get("list") != null) {
+        if (!jsonObj.get("list").isJsonArray()) {
+          throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `list` to be an array in the JSON string but got `%s`", jsonObj.get("list").toString()));
+        }
+        JsonArray jsonArray_list = jsonObj.getAsJsonArray("list");
+        // validate the required field `list` (array)
+        for (int i = 0; i < jsonArray_list.size(); i++) {
+          OIDCProvider.validateJsonElement(jsonArray_list.get(i));
+        }
       }
-
-      JsonArray jsonArray_list = jsonObj.getAsJsonArray("list");
-      // validate the required field `list` (array)
-      for (int i = 0; i < jsonArray_list.size(); i++) {
-        OIDCProvider.validateJsonElement(jsonArray_list.get(i));
-      };
       if ((jsonObj.get("nextPageToken") != null && !jsonObj.get("nextPageToken").isJsonNull()) && !jsonObj.get("nextPageToken").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `nextPageToken` to be a primitive type in the JSON string but got `%s`", jsonObj.get("nextPageToken").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `nextPageToken` to be a primitive type in the JSON string but got `%s`", jsonObj.get("nextPageToken").toString()));
       }
   }
 

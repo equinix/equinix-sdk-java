@@ -12,7 +12,6 @@
 package com.equinix.sdk.orderhistoryv1.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.equinix.sdk.orderhistoryv1.model.Filters;
 import com.equinix.sdk.orderhistoryv1.model.PageRequestModel;
 import com.equinix.sdk.orderhistoryv1.model.Sort;
@@ -46,7 +45,6 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
-import java.util.Locale;
 
 import com.equinix.sdk.orderhistoryv1.JSON;
 
@@ -342,10 +340,7 @@ public class Orderhistoryapirequest {
    * (except the first line).
    */
   private String toIndentedString(Object o) {
-    if (o == null) {
-      return "null";
-    }
-    return o.toString().replace("\n", "\n    ");
+    return o == null ? "null" : o.toString().replace("\n", "\n    ");
   }
 
 
@@ -369,7 +364,7 @@ public class Orderhistoryapirequest {
   public static void validateJsonElement(JsonElement jsonElement) throws IOException {
       if (jsonElement == null) {
         if (!Orderhistoryapirequest.openapiRequiredFields.isEmpty()) { // has required fields but JSON element is null
-          throw new IllegalArgumentException(String.format(Locale.ROOT, "The required field(s) %s in Orderhistoryapirequest is not found in the empty JSON string", Orderhistoryapirequest.openapiRequiredFields.toString()));
+          throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "The required field(s) %s in Orderhistoryapirequest is not found in the empty JSON string", Orderhistoryapirequest.openapiRequiredFields.toString()));
         }
       }
         JsonObject jsonObj = jsonElement.getAsJsonObject();
@@ -379,17 +374,17 @@ public class Orderhistoryapirequest {
       }
       // ensure the optional json data is an array if present
       if (jsonObj.get("source") != null && !jsonObj.get("source").isJsonNull() && !jsonObj.get("source").isJsonArray()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `source` to be an array in the JSON string but got `%s`", jsonObj.get("source").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `source` to be an array in the JSON string but got `%s`", jsonObj.get("source").toString()));
       }
       if ((jsonObj.get("q") != null && !jsonObj.get("q").isJsonNull()) && !jsonObj.get("q").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `q` to be a primitive type in the JSON string but got `%s`", jsonObj.get("q").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `q` to be a primitive type in the JSON string but got `%s`", jsonObj.get("q").toString()));
       }
       if (jsonObj.get("sorts") != null && !jsonObj.get("sorts").isJsonNull()) {
         JsonArray jsonArraysorts = jsonObj.getAsJsonArray("sorts");
         if (jsonArraysorts != null) {
           // ensure the json data is an array
           if (!jsonObj.get("sorts").isJsonArray()) {
-            throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `sorts` to be an array in the JSON string but got `%s`", jsonObj.get("sorts").toString()));
+            throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `sorts` to be an array in the JSON string but got `%s`", jsonObj.get("sorts").toString()));
           }
 
           // validate the optional field `sorts` (array)
@@ -461,7 +456,7 @@ public class Orderhistoryapirequest {
                    else if (entry.getValue().getAsJsonPrimitive().isBoolean())
                      instance.putAdditionalProperty(entry.getKey(), entry.getValue().getAsBoolean());
                    else
-                     throw new IllegalArgumentException(String.format(Locale.ROOT, "The field `%s` has unknown primitive type. Value: %s", entry.getKey(), entry.getValue().toString()));
+                     throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "The field `%s` has unknown primitive type. Value: %s", entry.getKey(), entry.getValue().toString()));
                  } else if (entry.getValue().isJsonArray()) {
                      instance.putAdditionalProperty(entry.getKey(), gson.fromJson(entry.getValue(), List.class));
                  } else { // JSON object

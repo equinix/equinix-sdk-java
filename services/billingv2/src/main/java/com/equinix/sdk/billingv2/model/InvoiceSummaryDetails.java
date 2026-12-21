@@ -12,7 +12,6 @@
 package com.equinix.sdk.billingv2.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.equinix.sdk.billingv2.model.CurrencyCode;
 import com.equinix.sdk.billingv2.model.InvoiceSummaryDetailsBillingContacts;
 import com.equinix.sdk.billingv2.model.InvoiceSummaryDetailsCustomerDetails;
@@ -51,7 +50,6 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
-import java.util.Locale;
 
 import com.equinix.sdk.billingv2.JSON;
 
@@ -727,10 +725,7 @@ public class InvoiceSummaryDetails {
    * (except the first line).
    */
   private String toIndentedString(Object o) {
-    if (o == null) {
-      return "null";
-    }
-    return o.toString().replace("\n", "\n    ");
+    return o == null ? "null" : o.toString().replace("\n", "\n    ");
   }
 
 
@@ -754,46 +749,46 @@ public class InvoiceSummaryDetails {
   public static void validateJsonElement(JsonElement jsonElement) throws IOException {
       if (jsonElement == null) {
         if (!InvoiceSummaryDetails.openapiRequiredFields.isEmpty()) { // has required fields but JSON element is null
-          throw new IllegalArgumentException(String.format(Locale.ROOT, "The required field(s) %s in InvoiceSummaryDetails is not found in the empty JSON string", InvoiceSummaryDetails.openapiRequiredFields.toString()));
+          throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "The required field(s) %s in InvoiceSummaryDetails is not found in the empty JSON string", InvoiceSummaryDetails.openapiRequiredFields.toString()));
         }
       }
         JsonObject jsonObj = jsonElement.getAsJsonObject();
       if ((jsonObj.get("transactionId") != null && !jsonObj.get("transactionId").isJsonNull()) && !jsonObj.get("transactionId").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `transactionId` to be a primitive type in the JSON string but got `%s`", jsonObj.get("transactionId").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `transactionId` to be a primitive type in the JSON string but got `%s`", jsonObj.get("transactionId").toString()));
       }
       if ((jsonObj.get("businessLegalEntity") != null && !jsonObj.get("businessLegalEntity").isJsonNull()) && !jsonObj.get("businessLegalEntity").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `businessLegalEntity` to be a primitive type in the JSON string but got `%s`", jsonObj.get("businessLegalEntity").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `businessLegalEntity` to be a primitive type in the JSON string but got `%s`", jsonObj.get("businessLegalEntity").toString()));
       }
       // validate the optional field `customerDetails`
       if (jsonObj.get("customerDetails") != null && !jsonObj.get("customerDetails").isJsonNull()) {
         InvoiceSummaryDetailsCustomerDetails.validateJsonElement(jsonObj.get("customerDetails"));
       }
       if ((jsonObj.get("transactionType") != null && !jsonObj.get("transactionType").isJsonNull()) && !jsonObj.get("transactionType").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `transactionType` to be a primitive type in the JSON string but got `%s`", jsonObj.get("transactionType").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `transactionType` to be a primitive type in the JSON string but got `%s`", jsonObj.get("transactionType").toString()));
       }
       // validate the optional field `transactionType`
       if (jsonObj.get("transactionType") != null && !jsonObj.get("transactionType").isJsonNull()) {
         TransactionTypeEnum.validateJsonElement(jsonObj.get("transactionType"));
       }
       if ((jsonObj.get("billingPurchaseOrder") != null && !jsonObj.get("billingPurchaseOrder").isJsonNull()) && !jsonObj.get("billingPurchaseOrder").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `billingPurchaseOrder` to be a primitive type in the JSON string but got `%s`", jsonObj.get("billingPurchaseOrder").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `billingPurchaseOrder` to be a primitive type in the JSON string but got `%s`", jsonObj.get("billingPurchaseOrder").toString()));
       }
       if ((jsonObj.get("billingCycle") != null && !jsonObj.get("billingCycle").isJsonNull()) && !jsonObj.get("billingCycle").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `billingCycle` to be a primitive type in the JSON string but got `%s`", jsonObj.get("billingCycle").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `billingCycle` to be a primitive type in the JSON string but got `%s`", jsonObj.get("billingCycle").toString()));
       }
       // validate the optional field `billingContacts`
       if (jsonObj.get("billingContacts") != null && !jsonObj.get("billingContacts").isJsonNull()) {
         InvoiceSummaryDetailsBillingContacts.validateJsonElement(jsonObj.get("billingContacts"));
       }
       if ((jsonObj.get("paymentTerms") != null && !jsonObj.get("paymentTerms").isJsonNull()) && !jsonObj.get("paymentTerms").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `paymentTerms` to be a primitive type in the JSON string but got `%s`", jsonObj.get("paymentTerms").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `paymentTerms` to be a primitive type in the JSON string but got `%s`", jsonObj.get("paymentTerms").toString()));
       }
       // validate the optional field `currencyCode`
       if (jsonObj.get("currencyCode") != null && !jsonObj.get("currencyCode").isJsonNull()) {
         CurrencyCode.validateJsonElement(jsonObj.get("currencyCode"));
       }
       if ((jsonObj.get("vatNumber") != null && !jsonObj.get("vatNumber").isJsonNull()) && !jsonObj.get("vatNumber").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `vatNumber` to be a primitive type in the JSON string but got `%s`", jsonObj.get("vatNumber").toString()));
+        throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `vatNumber` to be a primitive type in the JSON string but got `%s`", jsonObj.get("vatNumber").toString()));
       }
       // validate the optional field `paymentInstructions`
       if (jsonObj.get("paymentInstructions") != null && !jsonObj.get("paymentInstructions").isJsonNull()) {
@@ -804,7 +799,7 @@ public class InvoiceSummaryDetails {
         if (jsonArraytaxInfo != null) {
           // ensure the json data is an array
           if (!jsonObj.get("taxInfo").isJsonArray()) {
-            throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `taxInfo` to be an array in the JSON string but got `%s`", jsonObj.get("taxInfo").toString()));
+            throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `taxInfo` to be an array in the JSON string but got `%s`", jsonObj.get("taxInfo").toString()));
           }
 
           // validate the optional field `taxInfo` (array)
@@ -818,7 +813,7 @@ public class InvoiceSummaryDetails {
         if (jsonArraypriorAdjustmentInfo != null) {
           // ensure the json data is an array
           if (!jsonObj.get("priorAdjustmentInfo").isJsonArray()) {
-            throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `priorAdjustmentInfo` to be an array in the JSON string but got `%s`", jsonObj.get("priorAdjustmentInfo").toString()));
+            throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `priorAdjustmentInfo` to be an array in the JSON string but got `%s`", jsonObj.get("priorAdjustmentInfo").toString()));
           }
 
           // validate the optional field `priorAdjustmentInfo` (array)
@@ -886,7 +881,7 @@ public class InvoiceSummaryDetails {
                    else if (entry.getValue().getAsJsonPrimitive().isBoolean())
                      instance.putAdditionalProperty(entry.getKey(), entry.getValue().getAsBoolean());
                    else
-                     throw new IllegalArgumentException(String.format(Locale.ROOT, "The field `%s` has unknown primitive type. Value: %s", entry.getKey(), entry.getValue().toString()));
+                     throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "The field `%s` has unknown primitive type. Value: %s", entry.getKey(), entry.getValue().toString()));
                  } else if (entry.getValue().isJsonArray()) {
                      instance.putAdditionalProperty(entry.getKey(), gson.fromJson(entry.getValue(), List.class));
                  } else { // JSON object

@@ -2,7 +2,7 @@
 
 Network Edge APIs
 - API version: 1.0.0
-  - Generator version: 7.16.0
+  - Generator version: 7.22.0
 
 Network Edge (NE) is a platform for deploying and running virtual network services and appliances such as routers, load balancers, and firewalls on generic hardware. This eliminates the need for dedicated hardware, upfront capital expenditure (CapEx), and colocation space. Use these REST APIs to programmatically create virtual devices, add services, and manage your network infrastructure on the Equinix Platform.
 

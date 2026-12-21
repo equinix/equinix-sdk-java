@@ -2,7 +2,7 @@
 
 Tickets
 - API version: 2.0-beta
-  - Generator version: 7.16.0
+  - Generator version: 7.22.0
 
 Tickets should be entered for requests that require an immediate response based on interruption or loss of your service. If the service loss or interruption was caused by Equinix, it will not incur any charges. If the issue was not caused by Equinix, there will be additional Smart Hands charges.
 

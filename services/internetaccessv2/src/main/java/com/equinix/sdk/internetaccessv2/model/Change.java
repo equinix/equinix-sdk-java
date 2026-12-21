@@ -12,7 +12,6 @@
 package com.equinix.sdk.internetaccessv2.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.equinix.sdk.internetaccessv2.model.ChangeApproved;
 import com.equinix.sdk.internetaccessv2.model.ChangeCompleted;
 import com.equinix.sdk.internetaccessv2.model.ChangeFailed;
@@ -42,7 +41,6 @@ import java.util.HashSet;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
-import java.util.Locale;
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
@@ -150,7 +148,7 @@ public class Change extends AbstractOpenApiSchema {
                         log.log(Level.FINER, "Input data matches schema 'ChangeRequested'");
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for ChangeRequested failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for ChangeRequested failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'ChangeRequested'", e);
                     }
                     // deserialize ChangeSubmittedForApproval
@@ -162,7 +160,7 @@ public class Change extends AbstractOpenApiSchema {
                         log.log(Level.FINER, "Input data matches schema 'ChangeSubmittedForApproval'");
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for ChangeSubmittedForApproval failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for ChangeSubmittedForApproval failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'ChangeSubmittedForApproval'", e);
                     }
                     // deserialize ChangeApproved
@@ -174,7 +172,7 @@ public class Change extends AbstractOpenApiSchema {
                         log.log(Level.FINER, "Input data matches schema 'ChangeApproved'");
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for ChangeApproved failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for ChangeApproved failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'ChangeApproved'", e);
                     }
                     // deserialize ChangeRejected
@@ -186,7 +184,7 @@ public class Change extends AbstractOpenApiSchema {
                         log.log(Level.FINER, "Input data matches schema 'ChangeRejected'");
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for ChangeRejected failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for ChangeRejected failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'ChangeRejected'", e);
                     }
                     // deserialize ChangeCompleted
@@ -198,7 +196,7 @@ public class Change extends AbstractOpenApiSchema {
                         log.log(Level.FINER, "Input data matches schema 'ChangeCompleted'");
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for ChangeCompleted failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for ChangeCompleted failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'ChangeCompleted'", e);
                     }
                     // deserialize ChangeFailed
@@ -210,7 +208,7 @@ public class Change extends AbstractOpenApiSchema {
                         log.log(Level.FINER, "Input data matches schema 'ChangeFailed'");
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for ChangeFailed failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for ChangeFailed failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'ChangeFailed'", e);
                     }
 
@@ -220,7 +218,7 @@ public class Change extends AbstractOpenApiSchema {
                         return ret;
                     }
 
-                    throw new IOException(String.format(Locale.ROOT, "Failed deserialization for Change: %d classes match result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", match, errorMessages, jsonElement.toString()));
+                    throw new IOException(String.format(java.util.Locale.ROOT, "Failed deserialization for Change: %d classes match result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", match, errorMessages, jsonElement.toString()));
                 }
             }.nullSafe();
         }
@@ -313,6 +311,7 @@ public class Change extends AbstractOpenApiSchema {
      * @return The actual instance of `ChangeRequested`
      * @throws ClassCastException if the instance is not `ChangeRequested`
      */
+    @SuppressWarnings("unchecked")
     public ChangeRequested getChangeRequested() throws ClassCastException {
         return (ChangeRequested)super.getActualInstance();
     }
@@ -324,6 +323,7 @@ public class Change extends AbstractOpenApiSchema {
      * @return The actual instance of `ChangeSubmittedForApproval`
      * @throws ClassCastException if the instance is not `ChangeSubmittedForApproval`
      */
+    @SuppressWarnings("unchecked")
     public ChangeSubmittedForApproval getChangeSubmittedForApproval() throws ClassCastException {
         return (ChangeSubmittedForApproval)super.getActualInstance();
     }
@@ -335,6 +335,7 @@ public class Change extends AbstractOpenApiSchema {
      * @return The actual instance of `ChangeApproved`
      * @throws ClassCastException if the instance is not `ChangeApproved`
      */
+    @SuppressWarnings("unchecked")
     public ChangeApproved getChangeApproved() throws ClassCastException {
         return (ChangeApproved)super.getActualInstance();
     }
@@ -346,6 +347,7 @@ public class Change extends AbstractOpenApiSchema {
      * @return The actual instance of `ChangeRejected`
      * @throws ClassCastException if the instance is not `ChangeRejected`
      */
+    @SuppressWarnings("unchecked")
     public ChangeRejected getChangeRejected() throws ClassCastException {
         return (ChangeRejected)super.getActualInstance();
     }
@@ -357,6 +359,7 @@ public class Change extends AbstractOpenApiSchema {
      * @return The actual instance of `ChangeCompleted`
      * @throws ClassCastException if the instance is not `ChangeCompleted`
      */
+    @SuppressWarnings("unchecked")
     public ChangeCompleted getChangeCompleted() throws ClassCastException {
         return (ChangeCompleted)super.getActualInstance();
     }
@@ -368,6 +371,7 @@ public class Change extends AbstractOpenApiSchema {
      * @return The actual instance of `ChangeFailed`
      * @throws ClassCastException if the instance is not `ChangeFailed`
      */
+    @SuppressWarnings("unchecked")
     public ChangeFailed getChangeFailed() throws ClassCastException {
         return (ChangeFailed)super.getActualInstance();
     }
@@ -387,7 +391,7 @@ public class Change extends AbstractOpenApiSchema {
             ChangeRequested.validateJsonElement(jsonElement);
             validCount++;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for ChangeRequested failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for ChangeRequested failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         // validate the json string with ChangeSubmittedForApproval
@@ -395,7 +399,7 @@ public class Change extends AbstractOpenApiSchema {
             ChangeSubmittedForApproval.validateJsonElement(jsonElement);
             validCount++;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for ChangeSubmittedForApproval failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for ChangeSubmittedForApproval failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         // validate the json string with ChangeApproved
@@ -403,7 +407,7 @@ public class Change extends AbstractOpenApiSchema {
             ChangeApproved.validateJsonElement(jsonElement);
             validCount++;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for ChangeApproved failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for ChangeApproved failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         // validate the json string with ChangeRejected
@@ -411,7 +415,7 @@ public class Change extends AbstractOpenApiSchema {
             ChangeRejected.validateJsonElement(jsonElement);
             validCount++;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for ChangeRejected failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for ChangeRejected failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         // validate the json string with ChangeCompleted
@@ -419,7 +423,7 @@ public class Change extends AbstractOpenApiSchema {
             ChangeCompleted.validateJsonElement(jsonElement);
             validCount++;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for ChangeCompleted failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for ChangeCompleted failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         // validate the json string with ChangeFailed
@@ -427,11 +431,11 @@ public class Change extends AbstractOpenApiSchema {
             ChangeFailed.validateJsonElement(jsonElement);
             validCount++;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for ChangeFailed failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for ChangeFailed failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         if (validCount != 1) {
-            throw new IOException(String.format(Locale.ROOT, "The JSON string is invalid for Change with oneOf schemas: ChangeApproved, ChangeCompleted, ChangeFailed, ChangeRejected, ChangeRequested, ChangeSubmittedForApproval. %d class(es) match the result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", validCount, errorMessages, jsonElement.toString()));
+            throw new IOException(String.format(java.util.Locale.ROOT, "The JSON string is invalid for Change with oneOf schemas: ChangeApproved, ChangeCompleted, ChangeFailed, ChangeRejected, ChangeRequested, ChangeSubmittedForApproval. %d class(es) match the result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", validCount, errorMessages, jsonElement.toString()));
         }
     }
 

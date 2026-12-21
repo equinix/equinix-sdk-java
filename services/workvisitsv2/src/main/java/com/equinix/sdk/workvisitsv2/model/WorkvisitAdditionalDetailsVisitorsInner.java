@@ -12,7 +12,6 @@
 package com.equinix.sdk.workvisitsv2.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.equinix.sdk.workvisitsv2.model.NonRegisteredUserVisitor;
 import com.equinix.sdk.workvisitsv2.model.RegisteredUser;
 import com.equinix.sdk.workvisitsv2.model.VisitorContactsRequestDetails;
@@ -38,7 +37,6 @@ import java.util.HashSet;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
-import java.util.Locale;
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
@@ -118,7 +116,7 @@ public class WorkvisitAdditionalDetailsVisitorsInner extends AbstractOpenApiSche
                         return ret;
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for RegisteredUser failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for RegisteredUser failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'RegisteredUser'", e);
                     }
                     // deserialize NonRegisteredUserVisitor
@@ -131,11 +129,11 @@ public class WorkvisitAdditionalDetailsVisitorsInner extends AbstractOpenApiSche
                         return ret;
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for NonRegisteredUserVisitor failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for NonRegisteredUserVisitor failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'NonRegisteredUserVisitor'", e);
                     }
 
-                    throw new IOException(String.format(Locale.ROOT, "Failed deserialization for WorkvisitAdditionalDetailsVisitorsInner: no class matches result, expected at least 1. Detailed failure message for anyOf schemas: %s. JSON: %s", errorMessages, jsonElement.toString()));
+                    throw new IOException(String.format(java.util.Locale.ROOT, "Failed deserialization for WorkvisitAdditionalDetailsVisitorsInner: no class matches result, expected at least 1. Detailed failure message for anyOf schemas: %s. JSON: %s", errorMessages, jsonElement.toString()));
                 }
             }.nullSafe();
         }
@@ -233,7 +231,7 @@ public class WorkvisitAdditionalDetailsVisitorsInner extends AbstractOpenApiSche
             RegisteredUser.validateJsonElement(jsonElement);
             return;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for RegisteredUser failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for RegisteredUser failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         // validate the json string with NonRegisteredUserVisitor
@@ -241,10 +239,10 @@ public class WorkvisitAdditionalDetailsVisitorsInner extends AbstractOpenApiSche
             NonRegisteredUserVisitor.validateJsonElement(jsonElement);
             return;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for NonRegisteredUserVisitor failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for NonRegisteredUserVisitor failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
-        throw new IOException(String.format(Locale.ROOT, "The JSON string is invalid for WorkvisitAdditionalDetailsVisitorsInner with anyOf schemas: NonRegisteredUserVisitor, RegisteredUser. no class match the result, expected at least 1. Detailed failure message for anyOf schemas: %s. JSON: %s", errorMessages, jsonElement.toString()));
+        throw new IOException(String.format(java.util.Locale.ROOT, "The JSON string is invalid for WorkvisitAdditionalDetailsVisitorsInner with anyOf schemas: NonRegisteredUserVisitor, RegisteredUser. no class match the result, expected at least 1. Detailed failure message for anyOf schemas: %s. JSON: %s", errorMessages, jsonElement.toString()));
     }
 
     /**

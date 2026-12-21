@@ -12,7 +12,6 @@
 package com.equinix.sdk.smartviewv2.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.equinix.sdk.smartviewv2.model.AlarmMessageData;
 import com.equinix.sdk.smartviewv2.model.AlertMessageData;
 import com.equinix.sdk.smartviewv2.model.EnvironmentMessageData;
@@ -50,7 +49,6 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
-import java.util.Locale;
 
 import com.equinix.sdk.smartviewv2.JSON;
 
@@ -368,10 +366,7 @@ public class SubscriptionData {
    * (except the first line).
    */
   private String toIndentedString(Object o) {
-    if (o == null) {
-      return "null";
-    }
-    return o.toString().replace("\n", "\n    ");
+    return o == null ? "null" : o.toString().replace("\n", "\n    ");
   }
 
 
@@ -395,7 +390,7 @@ public class SubscriptionData {
   public static void validateJsonElement(JsonElement jsonElement) throws IOException {
       if (jsonElement == null) {
         if (!SubscriptionData.openapiRequiredFields.isEmpty()) { // has required fields but JSON element is null
-          throw new IllegalArgumentException(String.format(Locale.ROOT, "The required field(s) %s in SubscriptionData is not found in the empty JSON string", SubscriptionData.openapiRequiredFields.toString()));
+          throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "The required field(s) %s in SubscriptionData is not found in the empty JSON string", SubscriptionData.openapiRequiredFields.toString()));
         }
       }
         JsonObject jsonObj = jsonElement.getAsJsonObject();
@@ -404,7 +399,7 @@ public class SubscriptionData {
         if (jsonArrayalarmMessageData != null) {
           // ensure the json data is an array
           if (!jsonObj.get("alarmMessageData").isJsonArray()) {
-            throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `alarmMessageData` to be an array in the JSON string but got `%s`", jsonObj.get("alarmMessageData").toString()));
+            throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `alarmMessageData` to be an array in the JSON string but got `%s`", jsonObj.get("alarmMessageData").toString()));
           }
 
           // validate the optional field `alarmMessageData` (array)
@@ -418,7 +413,7 @@ public class SubscriptionData {
         if (jsonArrayalertMessageData != null) {
           // ensure the json data is an array
           if (!jsonObj.get("alertMessageData").isJsonArray()) {
-            throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `alertMessageData` to be an array in the JSON string but got `%s`", jsonObj.get("alertMessageData").toString()));
+            throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `alertMessageData` to be an array in the JSON string but got `%s`", jsonObj.get("alertMessageData").toString()));
           }
 
           // validate the optional field `alertMessageData` (array)
@@ -432,7 +427,7 @@ public class SubscriptionData {
         if (jsonArrayenvironmentMessageData != null) {
           // ensure the json data is an array
           if (!jsonObj.get("environmentMessageData").isJsonArray()) {
-            throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `environmentMessageData` to be an array in the JSON string but got `%s`", jsonObj.get("environmentMessageData").toString()));
+            throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `environmentMessageData` to be an array in the JSON string but got `%s`", jsonObj.get("environmentMessageData").toString()));
           }
 
           // validate the optional field `environmentMessageData` (array)
@@ -446,7 +441,7 @@ public class SubscriptionData {
         if (jsonArraymeteredPowerMessageData != null) {
           // ensure the json data is an array
           if (!jsonObj.get("meteredPowerMessageData").isJsonArray()) {
-            throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `meteredPowerMessageData` to be an array in the JSON string but got `%s`", jsonObj.get("meteredPowerMessageData").toString()));
+            throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `meteredPowerMessageData` to be an array in the JSON string but got `%s`", jsonObj.get("meteredPowerMessageData").toString()));
           }
 
           // validate the optional field `meteredPowerMessageData` (array)
@@ -460,7 +455,7 @@ public class SubscriptionData {
         if (jsonArraypowerMessageData != null) {
           // ensure the json data is an array
           if (!jsonObj.get("powerMessageData").isJsonArray()) {
-            throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `powerMessageData` to be an array in the JSON string but got `%s`", jsonObj.get("powerMessageData").toString()));
+            throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `powerMessageData` to be an array in the JSON string but got `%s`", jsonObj.get("powerMessageData").toString()));
           }
 
           // validate the optional field `powerMessageData` (array)
@@ -474,7 +469,7 @@ public class SubscriptionData {
         if (jsonArraytagPointMessageData != null) {
           // ensure the json data is an array
           if (!jsonObj.get("tagPointMessageData").isJsonArray()) {
-            throw new IllegalArgumentException(String.format(Locale.ROOT, "Expected the field `tagPointMessageData` to be an array in the JSON string but got `%s`", jsonObj.get("tagPointMessageData").toString()));
+            throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "Expected the field `tagPointMessageData` to be an array in the JSON string but got `%s`", jsonObj.get("tagPointMessageData").toString()));
           }
 
           // validate the optional field `tagPointMessageData` (array)
@@ -546,7 +541,7 @@ public class SubscriptionData {
                    else if (entry.getValue().getAsJsonPrimitive().isBoolean())
                      instance.putAdditionalProperty(entry.getKey(), entry.getValue().getAsBoolean());
                    else
-                     throw new IllegalArgumentException(String.format(Locale.ROOT, "The field `%s` has unknown primitive type. Value: %s", entry.getKey(), entry.getValue().toString()));
+                     throw new IllegalArgumentException(String.format(java.util.Locale.ROOT, "The field `%s` has unknown primitive type. Value: %s", entry.getKey(), entry.getValue().toString()));
                  } else if (entry.getValue().isJsonArray()) {
                      instance.putAdditionalProperty(entry.getKey(), gson.fromJson(entry.getValue(), List.class));
                  } else { // JSON object

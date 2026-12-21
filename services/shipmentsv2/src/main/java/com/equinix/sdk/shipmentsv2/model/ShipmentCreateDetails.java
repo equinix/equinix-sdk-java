@@ -12,7 +12,6 @@
 package com.equinix.sdk.shipmentsv2.model;
 
 import java.util.Objects;
-import java.util.Locale;
 import com.equinix.sdk.shipmentsv2.model.DeclaredValueCurrency;
 import com.equinix.sdk.shipmentsv2.model.InboundShipmentsCreate;
 import com.equinix.sdk.shipmentsv2.model.OutboundShipmentsCreate;
@@ -40,7 +39,6 @@ import java.util.HashSet;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
-import java.util.Locale;
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
@@ -120,7 +118,7 @@ public class ShipmentCreateDetails extends AbstractOpenApiSchema {
                         log.log(Level.FINER, "Input data matches schema 'InboundShipmentsCreate'");
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for InboundShipmentsCreate failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for InboundShipmentsCreate failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'InboundShipmentsCreate'", e);
                     }
                     // deserialize OutboundShipmentsCreate
@@ -132,7 +130,7 @@ public class ShipmentCreateDetails extends AbstractOpenApiSchema {
                         log.log(Level.FINER, "Input data matches schema 'OutboundShipmentsCreate'");
                     } catch (Exception e) {
                         // deserialization failed, continue
-                        errorMessages.add(String.format(Locale.ROOT, "Deserialization for OutboundShipmentsCreate failed with `%s`.", e.getMessage()));
+                        errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for OutboundShipmentsCreate failed with `%s`.", e.getMessage()));
                         log.log(Level.FINER, "Input data does not match schema 'OutboundShipmentsCreate'", e);
                     }
 
@@ -142,7 +140,7 @@ public class ShipmentCreateDetails extends AbstractOpenApiSchema {
                         return ret;
                     }
 
-                    throw new IOException(String.format(Locale.ROOT, "Failed deserialization for ShipmentCreateDetails: %d classes match result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", match, errorMessages, jsonElement.toString()));
+                    throw new IOException(String.format(java.util.Locale.ROOT, "Failed deserialization for ShipmentCreateDetails: %d classes match result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", match, errorMessages, jsonElement.toString()));
                 }
             }.nullSafe();
         }
@@ -211,6 +209,7 @@ public class ShipmentCreateDetails extends AbstractOpenApiSchema {
      * @return The actual instance of `InboundShipmentsCreate`
      * @throws ClassCastException if the instance is not `InboundShipmentsCreate`
      */
+    @SuppressWarnings("unchecked")
     public InboundShipmentsCreate getInboundShipmentsCreate() throws ClassCastException {
         return (InboundShipmentsCreate)super.getActualInstance();
     }
@@ -222,6 +221,7 @@ public class ShipmentCreateDetails extends AbstractOpenApiSchema {
      * @return The actual instance of `OutboundShipmentsCreate`
      * @throws ClassCastException if the instance is not `OutboundShipmentsCreate`
      */
+    @SuppressWarnings("unchecked")
     public OutboundShipmentsCreate getOutboundShipmentsCreate() throws ClassCastException {
         return (OutboundShipmentsCreate)super.getActualInstance();
     }
@@ -241,7 +241,7 @@ public class ShipmentCreateDetails extends AbstractOpenApiSchema {
             InboundShipmentsCreate.validateJsonElement(jsonElement);
             validCount++;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for InboundShipmentsCreate failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for InboundShipmentsCreate failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         // validate the json string with OutboundShipmentsCreate
@@ -249,11 +249,11 @@ public class ShipmentCreateDetails extends AbstractOpenApiSchema {
             OutboundShipmentsCreate.validateJsonElement(jsonElement);
             validCount++;
         } catch (Exception e) {
-            errorMessages.add(String.format(Locale.ROOT, "Deserialization for OutboundShipmentsCreate failed with `%s`.", e.getMessage()));
+            errorMessages.add(String.format(java.util.Locale.ROOT, "Deserialization for OutboundShipmentsCreate failed with `%s`.", e.getMessage()));
             // continue to the next one
         }
         if (validCount != 1) {
-            throw new IOException(String.format(Locale.ROOT, "The JSON string is invalid for ShipmentCreateDetails with oneOf schemas: InboundShipmentsCreate, OutboundShipmentsCreate. %d class(es) match the result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", validCount, errorMessages, jsonElement.toString()));
+            throw new IOException(String.format(java.util.Locale.ROOT, "The JSON string is invalid for ShipmentCreateDetails with oneOf schemas: InboundShipmentsCreate, OutboundShipmentsCreate. %d class(es) match the result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s", validCount, errorMessages, jsonElement.toString()));
         }
     }
 
